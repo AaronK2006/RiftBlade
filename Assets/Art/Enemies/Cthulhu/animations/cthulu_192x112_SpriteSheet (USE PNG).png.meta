@@ -1,0 +1,1872 @@
+fileFormatVersion: 2
+guid: 0f40d2b0ade3dea49824796f4a657ad3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4107958547951031601
+    second: cthulu_192x112_SpriteSheet (USE PNG)_0
+  - first:
+      213: 2803428017582614100
+    second: cthulu_192x112_SpriteSheet (USE PNG)_1
+  - first:
+      213: 1735642280531206031
+    second: cthulu_192x112_SpriteSheet (USE PNG)_2
+  - first:
+      213: -7668511651009260921
+    second: cthulu_192x112_SpriteSheet (USE PNG)_3
+  - first:
+      213: 4977764701167106163
+    second: cthulu_192x112_SpriteSheet (USE PNG)_4
+  - first:
+      213: 2581853214883284034
+    second: cthulu_192x112_SpriteSheet (USE PNG)_5
+  - first:
+      213: 8949088699955199511
+    second: cthulu_192x112_SpriteSheet (USE PNG)_6
+  - first:
+      213: -5137588456146080815
+    second: cthulu_192x112_SpriteSheet (USE PNG)_7
+  - first:
+      213: -4594138488867436040
+    second: cthulu_192x112_SpriteSheet (USE PNG)_8
+  - first:
+      213: 4482770966010065381
+    second: cthulu_192x112_SpriteSheet (USE PNG)_9
+  - first:
+      213: 3185545993661982490
+    second: cthulu_192x112_SpriteSheet (USE PNG)_10
+  - first:
+      213: 7846925251676523709
+    second: cthulu_192x112_SpriteSheet (USE PNG)_11
+  - first:
+      213: -8965708090386820640
+    second: cthulu_192x112_SpriteSheet (USE PNG)_12
+  - first:
+      213: 8334669894854515756
+    second: cthulu_192x112_SpriteSheet (USE PNG)_13
+  - first:
+      213: -4422101111382757990
+    second: cthulu_192x112_SpriteSheet (USE PNG)_14
+  - first:
+      213: -2180342974250750153
+    second: cthulu_192x112_SpriteSheet (USE PNG)_15
+  - first:
+      213: -6116799268321892570
+    second: cthulu_192x112_SpriteSheet (USE PNG)_16
+  - first:
+      213: -8484812120677480860
+    second: cthulu_192x112_SpriteSheet (USE PNG)_17
+  - first:
+      213: 7774281620512067933
+    second: cthulu_192x112_SpriteSheet (USE PNG)_18
+  - first:
+      213: -2994122322817326121
+    second: cthulu_192x112_SpriteSheet (USE PNG)_19
+  - first:
+      213: -4483231976567539227
+    second: cthulu_192x112_SpriteSheet (USE PNG)_20
+  - first:
+      213: 300230927200951012
+    second: cthulu_192x112_SpriteSheet (USE PNG)_21
+  - first:
+      213: 2390876570182189573
+    second: cthulu_192x112_SpriteSheet (USE PNG)_22
+  - first:
+      213: -8278509398689238446
+    second: cthulu_192x112_SpriteSheet (USE PNG)_23
+  - first:
+      213: 5054082729627802564
+    second: cthulu_192x112_SpriteSheet (USE PNG)_24
+  - first:
+      213: 8496420204384684739
+    second: cthulu_192x112_SpriteSheet (USE PNG)_25
+  - first:
+      213: 4355374698253225021
+    second: cthulu_192x112_SpriteSheet (USE PNG)_26
+  - first:
+      213: -2488236187291850601
+    second: cthulu_192x112_SpriteSheet (USE PNG)_27
+  - first:
+      213: 9075960108910539622
+    second: cthulu_192x112_SpriteSheet (USE PNG)_28
+  - first:
+      213: 5236240426558070344
+    second: cthulu_192x112_SpriteSheet (USE PNG)_29
+  - first:
+      213: 3403034314836543253
+    second: cthulu_192x112_SpriteSheet (USE PNG)_30
+  - first:
+      213: -845016034664183389
+    second: cthulu_192x112_SpriteSheet (USE PNG)_31
+  - first:
+      213: 4978183475138141861
+    second: cthulu_192x112_SpriteSheet (USE PNG)_32
+  - first:
+      213: -3558877851524231288
+    second: cthulu_192x112_SpriteSheet (USE PNG)_33
+  - first:
+      213: 3416196717335644750
+    second: cthulu_192x112_SpriteSheet (USE PNG)_34
+  - first:
+      213: -8117037549404034354
+    second: cthulu_192x112_SpriteSheet (USE PNG)_35
+  - first:
+      213: 8674891410085381123
+    second: cthulu_192x112_SpriteSheet (USE PNG)_36
+  - first:
+      213: -3153485382559997818
+    second: cthulu_192x112_SpriteSheet (USE PNG)_37
+  - first:
+      213: 5238689762557866498
+    second: cthulu_192x112_SpriteSheet (USE PNG)_38
+  - first:
+      213: -7482353637183086210
+    second: cthulu_192x112_SpriteSheet (USE PNG)_39
+  - first:
+      213: 7178149031348449983
+    second: cthulu_192x112_SpriteSheet (USE PNG)_40
+  - first:
+      213: -6879493421799429923
+    second: cthulu_192x112_SpriteSheet (USE PNG)_41
+  - first:
+      213: -4862609745421982263
+    second: cthulu_192x112_SpriteSheet (USE PNG)_42
+  - first:
+      213: -3562473188718740439
+    second: cthulu_192x112_SpriteSheet (USE PNG)_43
+  - first:
+      213: -2660116548563453338
+    second: cthulu_192x112_SpriteSheet (USE PNG)_44
+  - first:
+      213: -1634764960551704448
+    second: cthulu_192x112_SpriteSheet (USE PNG)_45
+  - first:
+      213: 3495371619119818728
+    second: cthulu_192x112_SpriteSheet (USE PNG)_46
+  - first:
+      213: -825167459309006838
+    second: cthulu_192x112_SpriteSheet (USE PNG)_47
+  - first:
+      213: 8201083767133099231
+    second: cthulu_192x112_SpriteSheet (USE PNG)_48
+  - first:
+      213: -1941983077373067263
+    second: cthulu_192x112_SpriteSheet (USE PNG)_49
+  - first:
+      213: -7719129577926624703
+    second: cthulu_192x112_SpriteSheet (USE PNG)_50
+  - first:
+      213: -588955056996995105
+    second: cthulu_192x112_SpriteSheet (USE PNG)_51
+  - first:
+      213: 2962588220916236488
+    second: cthulu_192x112_SpriteSheet (USE PNG)_52
+  - first:
+      213: 6892420767418420837
+    second: cthulu_192x112_SpriteSheet (USE PNG)_53
+  - first:
+      213: -4112619503541367822
+    second: cthulu_192x112_SpriteSheet (USE PNG)_54
+  - first:
+      213: 4001576865108242779
+    second: cthulu_192x112_SpriteSheet (USE PNG)_55
+  - first:
+      213: 4972922599225292731
+    second: cthulu_192x112_SpriteSheet (USE PNG)_56
+  - first:
+      213: 5896075028274494945
+    second: cthulu_192x112_SpriteSheet (USE PNG)_57
+  - first:
+      213: 834629158553449966
+    second: cthulu_192x112_SpriteSheet (USE PNG)_58
+  - first:
+      213: 1337398481732007441
+    second: cthulu_192x112_SpriteSheet (USE PNG)_59
+  - first:
+      213: -2492222115765205352
+    second: cthulu_192x112_SpriteSheet (USE PNG)_60
+  - first:
+      213: 4611437000138275422
+    second: cthulu_192x112_SpriteSheet (USE PNG)_61
+  - first:
+      213: 3212717254716670494
+    second: cthulu_192x112_SpriteSheet (USE PNG)_62
+  - first:
+      213: 4948082863122507606
+    second: cthulu_192x112_SpriteSheet (USE PNG)_63
+  - first:
+      213: 8545295956811128768
+    second: cthulu_192x112_SpriteSheet (USE PNG)_64
+  - first:
+      213: -7641740602261464855
+    second: cthulu_192x112_SpriteSheet (USE PNG)_65
+  - first:
+      213: 4540960847942456414
+    second: cthulu_192x112_SpriteSheet (USE PNG)_66
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_0
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 687
+        width: 62
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fca695d27799df6c0800000000000000
+      internalID: -4107958547951031601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_1
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 687
+        width: 62
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 456a365cde6c7e620800000000000000
+      internalID: 2803428017582614100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_2
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 687
+        width: 62
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8f1634557d361810800000000000000
+      internalID: 1735642280531206031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_3
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 687
+        width: 62
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78216ad6849f39590800000000000000
+      internalID: -7668511651009260921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_4
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 687
+        width: 62
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3783b845f92941540800000000000000
+      internalID: 4977764701167106163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_5
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 687
+        width: 62
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2448157d1d594d320800000000000000
+      internalID: 2581853214883284034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_6
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 687
+        width: 62
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71eba4022cc813c70800000000000000
+      internalID: 8949088699955199511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_7
+      rect:
+        serializedVersion: 2
+        x: 1407
+        y: 687
+        width: 62
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dbe34de48e93b8b0800000000000000
+      internalID: -5137588456146080815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_8
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 687
+        width: 62
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f94b1a92675e30c0800000000000000
+      internalID: -4594138488867436040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_9
+      rect:
+        serializedVersion: 2
+        x: 1791
+        y: 687
+        width: 62
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e1f67e5170063e30800000000000000
+      internalID: 4482770966010065381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_10
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 687
+        width: 62
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1724e71435553c20800000000000000
+      internalID: 3185545993661982490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_11
+      rect:
+        serializedVersion: 2
+        x: 2175
+        y: 687
+        width: 62
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbcc83d01f0e5ec60800000000000000
+      internalID: 7846925251676523709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_12
+      rect:
+        serializedVersion: 2
+        x: 2367
+        y: 687
+        width: 62
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e1d5a08ef7639380800000000000000
+      internalID: -8965708090386820640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_13
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 687
+        width: 62
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2c12f24c12baa370800000000000000
+      internalID: 8334669894854515756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_14
+      rect:
+        serializedVersion: 2
+        x: 2751
+        y: 687
+        width: 62
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9dab2fe77a81a2c0800000000000000
+      internalID: -4422101111382757990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_15
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 575
+        width: 62
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73fe34bed9dddb1e0800000000000000
+      internalID: -2180342974250750153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_16
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 575
+        width: 58
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 627ed414973cc1ba0800000000000000
+      internalID: -6116799268321892570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_17
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 575
+        width: 56
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4660719a454ef3a80800000000000000
+      internalID: -8484812120677480860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_18
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 575
+        width: 56
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d515876a1fbc3eb60800000000000000
+      internalID: 7774281620512067933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_19
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 575
+        width: 58
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d3e7666c9db276d0800000000000000
+      internalID: -2994122322817326121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_20
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 575
+        width: 62
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e9f40f354c58c1c0800000000000000
+      internalID: -4483231976567539227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_21
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 575
+        width: 63
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea16660072aa2400800000000000000
+      internalID: 300230927200951012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_22
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 575
+        width: 64
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 502838bb2991e2120800000000000000
+      internalID: 2390876570182189573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_23
+      rect:
+        serializedVersion: 2
+        x: 1598
+        y: 575
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25235653093dc1d80800000000000000
+      internalID: -8278509398689238446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_24
+      rect:
+        serializedVersion: 2
+        x: 1791
+        y: 575
+        width: 62
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cbd6e40775b32640800000000000000
+      internalID: 5054082729627802564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_25
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 575
+        width: 62
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ca0dc0f82959e570800000000000000
+      internalID: 8496420204384684739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_26
+      rect:
+        serializedVersion: 2
+        x: 2175
+        y: 575
+        width: 62
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3c8b195636617c30800000000000000
+      internalID: 4355374698253225021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_27
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 467
+        width: 97
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7986233fe52087dd0800000000000000
+      internalID: -2488236187291850601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_28
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 466
+        width: 106
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6637a3fe1a944fd70800000000000000
+      internalID: 9075960108910539622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_29
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 465
+        width: 96
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84e9887dcecdaa840800000000000000
+      internalID: 5236240426558070344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_30
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 467
+        width: 103
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5170c46eda10a3f20800000000000000
+      internalID: 3403034314836543253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_31
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 466
+        width: 76
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a90550c466e544f0800000000000000
+      internalID: -845016034664183389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_32
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 468
+        width: 95
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ae145ebe7f061540800000000000000
+      internalID: 4978183475138141861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_33
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 351
+        width: 64
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f84e423735c9ec0800000000000000
+      internalID: -3558877851524231288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_34
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 351
+        width: 65
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a85ab80d4c86f20800000000000000
+      internalID: 3416196717335644750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_35
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 351
+        width: 136
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecae34fca5d7a5f80800000000000000
+      internalID: -8117037549404034354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_36
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 351
+        width: 128
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3040a33a6c7636870800000000000000
+      internalID: 8674891410085381123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_37
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 351
+        width: 106
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 680ef10a0c19c34d0800000000000000
+      internalID: -3153485382559997818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_38
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 351
+        width: 55
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 202bcb1559093b840800000000000000
+      internalID: 5238689762557866498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_39
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 379
+        width: 44
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e71a9db9207592890800000000000000
+      internalID: -7482353637183086210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_40
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 375
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2b6563388ed9360800000000000000
+      internalID: 7178149031348449983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_41
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 351
+        width: 59
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd822079e212780a0800000000000000
+      internalID: -6879493421799429923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_42
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 239
+        width: 67
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c525c2233a848cb0800000000000000
+      internalID: -4862609745421982263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_43
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 239
+        width: 67
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92cf098728d8f8ec0800000000000000
+      internalID: -3562473188718740439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_44
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 239
+        width: 113
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66abcbdc71e551bd0800000000000000
+      internalID: -2660116548563453338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_45
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 239
+        width: 138
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0886f030ee52059e0800000000000000
+      internalID: -1634764960551704448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_46
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 239
+        width: 138
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e76e93e7fd028030800000000000000
+      internalID: 3495371619119818728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_47
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 239
+        width: 138
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a00dca3519a6c84f0800000000000000
+      internalID: -825167459309006838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_48
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 239
+        width: 137
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd4d0392c3a10d170800000000000000
+      internalID: 8201083767133099231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_49
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 239
+        width: 87
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 100cb512ea0bc05e0800000000000000
+      internalID: -1941983077373067263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_50
+      rect:
+        serializedVersion: 2
+        x: 1598
+        y: 239
+        width: 63
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14af87ceb8420e490800000000000000
+      internalID: -7719129577926624703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_51
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 127
+        width: 83
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdf260ffe7c93d7f0800000000000000
+      internalID: -588955056996995105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_52
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 127
+        width: 83
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c0087b5a4a3d1920800000000000000
+      internalID: 2962588220916236488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_53
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 127
+        width: 85
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56e008c9b2cc6af50800000000000000
+      internalID: 6892420767418420837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_54
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 127
+        width: 85
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fbc213e95a0de6c0800000000000000
+      internalID: -4112619503541367822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_55
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 127
+        width: 83
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b51b23225f4788730800000000000000
+      internalID: 4001576865108242779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_56
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 15
+        width: 83
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb7f55e91ce530540800000000000000
+      internalID: 4972922599225292731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_57
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 15
+        width: 86
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed3a5ddff013d150800000000000000
+      internalID: 5896075028274494945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_58
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 18
+        width: 69
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee5f2c23cc2359b00800000000000000
+      internalID: 834629158553449966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_59
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 15
+        width: 74
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11678c255d46f8210800000000000000
+      internalID: 1337398481732007441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_60
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 15
+        width: 71
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8964178a039d96dd0800000000000000
+      internalID: -2492222115765205352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_61
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 15
+        width: 71
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5ab559e48d1fff30800000000000000
+      internalID: 4611437000138275422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_62
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 15
+        width: 72
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e12c72b425dd59c20800000000000000
+      internalID: 3212717254716670494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_63
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 15
+        width: 78
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6576d9fd52f1ba440800000000000000
+      internalID: 4948082863122507606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_64
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 15
+        width: 78
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf1f46d56df69670800000000000000
+      internalID: 8545295956811128768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_65
+      rect:
+        serializedVersion: 2
+        x: 1787
+        y: 15
+        width: 83
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e89680f86513f590800000000000000
+      internalID: -7641740602261464855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cthulu_192x112_SpriteSheet (USE PNG)_66
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 15
+        width: 83
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e54119805dbb40f30800000000000000
+      internalID: 4540960847942456414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cthulu_192x112_SpriteSheet (USE PNG)_0: -4107958547951031601
+      cthulu_192x112_SpriteSheet (USE PNG)_1: 2803428017582614100
+      cthulu_192x112_SpriteSheet (USE PNG)_10: 3185545993661982490
+      cthulu_192x112_SpriteSheet (USE PNG)_11: 7846925251676523709
+      cthulu_192x112_SpriteSheet (USE PNG)_12: -8965708090386820640
+      cthulu_192x112_SpriteSheet (USE PNG)_13: 8334669894854515756
+      cthulu_192x112_SpriteSheet (USE PNG)_14: -4422101111382757990
+      cthulu_192x112_SpriteSheet (USE PNG)_15: -2180342974250750153
+      cthulu_192x112_SpriteSheet (USE PNG)_16: -6116799268321892570
+      cthulu_192x112_SpriteSheet (USE PNG)_17: -8484812120677480860
+      cthulu_192x112_SpriteSheet (USE PNG)_18: 7774281620512067933
+      cthulu_192x112_SpriteSheet (USE PNG)_19: -2994122322817326121
+      cthulu_192x112_SpriteSheet (USE PNG)_2: 1735642280531206031
+      cthulu_192x112_SpriteSheet (USE PNG)_20: -4483231976567539227
+      cthulu_192x112_SpriteSheet (USE PNG)_21: 300230927200951012
+      cthulu_192x112_SpriteSheet (USE PNG)_22: 2390876570182189573
+      cthulu_192x112_SpriteSheet (USE PNG)_23: -8278509398689238446
+      cthulu_192x112_SpriteSheet (USE PNG)_24: 5054082729627802564
+      cthulu_192x112_SpriteSheet (USE PNG)_25: 8496420204384684739
+      cthulu_192x112_SpriteSheet (USE PNG)_26: 4355374698253225021
+      cthulu_192x112_SpriteSheet (USE PNG)_27: -2488236187291850601
+      cthulu_192x112_SpriteSheet (USE PNG)_28: 9075960108910539622
+      cthulu_192x112_SpriteSheet (USE PNG)_29: 5236240426558070344
+      cthulu_192x112_SpriteSheet (USE PNG)_3: -7668511651009260921
+      cthulu_192x112_SpriteSheet (USE PNG)_30: 3403034314836543253
+      cthulu_192x112_SpriteSheet (USE PNG)_31: -845016034664183389
+      cthulu_192x112_SpriteSheet (USE PNG)_32: 4978183475138141861
+      cthulu_192x112_SpriteSheet (USE PNG)_33: -3558877851524231288
+      cthulu_192x112_SpriteSheet (USE PNG)_34: 3416196717335644750
+      cthulu_192x112_SpriteSheet (USE PNG)_35: -8117037549404034354
+      cthulu_192x112_SpriteSheet (USE PNG)_36: 8674891410085381123
+      cthulu_192x112_SpriteSheet (USE PNG)_37: -3153485382559997818
+      cthulu_192x112_SpriteSheet (USE PNG)_38: 5238689762557866498
+      cthulu_192x112_SpriteSheet (USE PNG)_39: -7482353637183086210
+      cthulu_192x112_SpriteSheet (USE PNG)_4: 4977764701167106163
+      cthulu_192x112_SpriteSheet (USE PNG)_40: 7178149031348449983
+      cthulu_192x112_SpriteSheet (USE PNG)_41: -6879493421799429923
+      cthulu_192x112_SpriteSheet (USE PNG)_42: -4862609745421982263
+      cthulu_192x112_SpriteSheet (USE PNG)_43: -3562473188718740439
+      cthulu_192x112_SpriteSheet (USE PNG)_44: -2660116548563453338
+      cthulu_192x112_SpriteSheet (USE PNG)_45: -1634764960551704448
+      cthulu_192x112_SpriteSheet (USE PNG)_46: 3495371619119818728
+      cthulu_192x112_SpriteSheet (USE PNG)_47: -825167459309006838
+      cthulu_192x112_SpriteSheet (USE PNG)_48: 8201083767133099231
+      cthulu_192x112_SpriteSheet (USE PNG)_49: -1941983077373067263
+      cthulu_192x112_SpriteSheet (USE PNG)_5: 2581853214883284034
+      cthulu_192x112_SpriteSheet (USE PNG)_50: -7719129577926624703
+      cthulu_192x112_SpriteSheet (USE PNG)_51: -588955056996995105
+      cthulu_192x112_SpriteSheet (USE PNG)_52: 2962588220916236488
+      cthulu_192x112_SpriteSheet (USE PNG)_53: 6892420767418420837
+      cthulu_192x112_SpriteSheet (USE PNG)_54: -4112619503541367822
+      cthulu_192x112_SpriteSheet (USE PNG)_55: 4001576865108242779
+      cthulu_192x112_SpriteSheet (USE PNG)_56: 4972922599225292731
+      cthulu_192x112_SpriteSheet (USE PNG)_57: 5896075028274494945
+      cthulu_192x112_SpriteSheet (USE PNG)_58: 834629158553449966
+      cthulu_192x112_SpriteSheet (USE PNG)_59: 1337398481732007441
+      cthulu_192x112_SpriteSheet (USE PNG)_6: 8949088699955199511
+      cthulu_192x112_SpriteSheet (USE PNG)_60: -2492222115765205352
+      cthulu_192x112_SpriteSheet (USE PNG)_61: 4611437000138275422
+      cthulu_192x112_SpriteSheet (USE PNG)_62: 3212717254716670494
+      cthulu_192x112_SpriteSheet (USE PNG)_63: 4948082863122507606
+      cthulu_192x112_SpriteSheet (USE PNG)_64: 8545295956811128768
+      cthulu_192x112_SpriteSheet (USE PNG)_65: -7641740602261464855
+      cthulu_192x112_SpriteSheet (USE PNG)_66: 4540960847942456414
+      cthulu_192x112_SpriteSheet (USE PNG)_7: -5137588456146080815
+      cthulu_192x112_SpriteSheet (USE PNG)_8: -4594138488867436040
+      cthulu_192x112_SpriteSheet (USE PNG)_9: 4482770966010065381
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

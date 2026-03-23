@@ -6,14 +6,17 @@ public class PlayerMovement : MonoBehaviour
     private static readonly int IsMoving = Animator.StringToHash("isMoving");
     private static readonly int IsHigher = Animator.StringToHash("isHigher");
     [SerializeField] private float moveSpeed = 3f;
+    [SerializeField] private GameObject changeMenu;
 
     private Rigidbody2D _rb;
     private Animator _animator;
     private SpriteRenderer _spriteRenderer;
     private Vector2 _movement;
+    private bool isHigher = false;
 
     private void Awake()
     {
+        changeMenu.SetActive(false);
         _rb = GetComponent<Rigidbody2D>();
         _animator = GetComponent<Animator>();
         _spriteRenderer = GetComponent<SpriteRenderer>();
@@ -24,14 +27,6 @@ public class PlayerMovement : MonoBehaviour
     {
         _movement.x = Input.GetAxisRaw("Horizontal");
         _movement.y = Input.GetAxisRaw("Vertical");
-
-        
-        bool isHigher = false;
-        //Temp state toggle using key
-        if (Input.GetKey(KeyCode.RightShift))
-        {
-            isHigher = !isHigher;
-        }
         _animator.SetBool(IsHigher, isHigher);
 
         bool isMoving = _movement.sqrMagnitude > 0.01f;
@@ -41,6 +36,13 @@ public class PlayerMovement : MonoBehaviour
             _spriteRenderer.flipX = false;
         else if (_movement.x < 0)
             _spriteRenderer.flipX = true;
+
+        if (Input.GetKeyUp(KeyCode.Tab))
+        {
+            isHigher = true;
+            changeMenu.SetActive(true);
+            Time.timeScale = 0f;
+        }
     }
 
     private void FixedUpdate()

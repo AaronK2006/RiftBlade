@@ -4,7 +4,8 @@ using UnityEngine;
 public class PlayerMovement : MonoBehaviour
 {
     private static readonly int IsMoving = Animator.StringToHash("isMoving");
-    [SerializeField] private float moveSpeed = 5f;
+    private static readonly int IsHigher = Animator.StringToHash("isHigher");
+    [SerializeField] private float moveSpeed = 3f;
 
     private Rigidbody2D _rb;
     private Animator _animator;
@@ -23,6 +24,15 @@ public class PlayerMovement : MonoBehaviour
     {
         _movement.x = Input.GetAxisRaw("Horizontal");
         _movement.y = Input.GetAxisRaw("Vertical");
+
+        
+        bool isHigher = false;
+        //Temp state toggle using key
+        if (Input.GetKey(KeyCode.RightShift))
+        {
+            isHigher = !isHigher;
+        }
+        _animator.SetBool(IsHigher, isHigher);
 
         bool isMoving = _movement.sqrMagnitude > 0.01f;
         _animator.SetBool(IsMoving, isMoving);

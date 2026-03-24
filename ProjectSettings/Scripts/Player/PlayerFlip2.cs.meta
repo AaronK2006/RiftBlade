@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 506adc18882307842a57c349eafdb71c
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 326696
+  packageName: Pixel World - Castles and Dungeons
+  packageVersion: 1.0
+  assetPath: Assets/PixelWorldCastle/Scripts/Player/PlayerFlip2.cs
+  uploadId: 773720

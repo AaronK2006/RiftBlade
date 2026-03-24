@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 750e7c056b1f30b4493fc9af531d015c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 326696
+  packageName: Pixel World - Castles and Dungeons
+  packageVersion: 1.0
+  assetPath: Assets/PixelWorldCastle/Animations/EliteRedGuard/ERGuard_Idle2.anim
+  uploadId: 773720

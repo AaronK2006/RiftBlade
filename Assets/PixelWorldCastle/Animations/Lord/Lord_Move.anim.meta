@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: aabee4244bb89f6429162c7224bb7fd2
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 326696
+  packageName: Pixel World - Castles and Dungeons
+  packageVersion: 1.0
+  assetPath: Assets/PixelWorldCastle/Animations/Lord/Lord_Move.anim
+  uploadId: 773720

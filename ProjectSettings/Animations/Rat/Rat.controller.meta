@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 027427aaeb3ad6243aae815ca280f415
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 326696
+  packageName: Pixel World - Castles and Dungeons
+  packageVersion: 1.0
+  assetPath: Assets/PixelWorldCastle/Animations/Rat/Rat.controller
+  uploadId: 773720

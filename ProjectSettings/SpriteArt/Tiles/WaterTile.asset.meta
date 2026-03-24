@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ea8e6c7855b63384085b76421f078abe
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 326696
+  packageName: Pixel World - Castles and Dungeons
+  packageVersion: 1.0
+  assetPath: Assets/PixelWorldCastle/SpriteArt/Tiles/WaterTile.asset
+  uploadId: 773720

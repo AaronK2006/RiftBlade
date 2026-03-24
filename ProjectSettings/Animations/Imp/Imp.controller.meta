@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 6b9eec782944ac841b02774c66ae8a2a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 326696
+  packageName: Pixel World - Castles and Dungeons
+  packageVersion: 1.0
+  assetPath: Assets/PixelWorldCastle/Animations/Imp/Imp.controller
+  uploadId: 773720

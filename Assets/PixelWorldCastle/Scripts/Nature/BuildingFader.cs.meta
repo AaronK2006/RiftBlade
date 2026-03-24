@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: bc0e3eaf3775c9e48a0b2e04eaa4fbad
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 326696
+  packageName: Pixel World - Castles and Dungeons
+  packageVersion: 1.0
+  assetPath: Assets/PixelWorldCastle/Scripts/Nature/BuildingFader.cs
+  uploadId: 773720

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: fb0ba5a2d37171a4eb787ba63fe3d939
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 326696
+  packageName: Pixel World - Castles and Dungeons
+  packageVersion: 1.0
+  assetPath: Assets/PixelWorldCastle/Scripts/EnemyPatrol2.prefab
+  uploadId: 773720

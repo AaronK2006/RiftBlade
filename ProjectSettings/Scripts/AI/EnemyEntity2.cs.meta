@@ -1,0 +1,24 @@
+fileFormatVersion: 2
+guid: 8f9d1bab2a3e3d942873bf91a71881a7
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - boxCollider: {instanceID: 0}
+  - anim: {instanceID: 0}
+  - Player: {fileID: 6737917348489666797, guid: 2cf527c0eb3a436409e9939d42002447,
+      type: 3}
+  - Enemy: {instanceID: 0}
+  - enemyPatrol2: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 326696
+  packageName: Pixel World - Castles and Dungeons
+  packageVersion: 1.0
+  assetPath: Assets/PixelWorldCastle/Scripts/AI/EnemyEntity2.cs
+  uploadId: 773720

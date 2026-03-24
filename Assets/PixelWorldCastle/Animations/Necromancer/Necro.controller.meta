@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: fa8c1f8cd699e9e4dbb09e860a37fe5c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 326696
+  packageName: Pixel World - Castles and Dungeons
+  packageVersion: 1.0
+  assetPath: Assets/PixelWorldCastle/Animations/Necromancer/Necro.controller
+  uploadId: 773720

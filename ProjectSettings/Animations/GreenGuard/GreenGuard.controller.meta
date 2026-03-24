@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 973513fa496e60c458f4fdfe2d9b62bb
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 326696
+  packageName: Pixel World - Castles and Dungeons
+  packageVersion: 1.0
+  assetPath: Assets/PixelWorldCastle/Animations/GreenGuard/GreenGuard.controller
+  uploadId: 773720

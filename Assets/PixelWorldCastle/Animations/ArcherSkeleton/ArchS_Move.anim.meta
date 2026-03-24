@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1031df3b4b091284bb28dc87df44715a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 326696
+  packageName: Pixel World - Castles and Dungeons
+  packageVersion: 1.0
+  assetPath: Assets/PixelWorldCastle/Animations/ArcherSkeleton/ArchS_Move.anim
+  uploadId: 773720

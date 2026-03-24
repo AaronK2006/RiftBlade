@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 414d3efa76f325642a76aebf98b084fd
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 326696
+  packageName: Pixel World - Castles and Dungeons
+  packageVersion: 1.0
+  assetPath: Assets/PixelWorldCastle/Animations/ArchGuard/ArchGuard_Attack.anim
+  uploadId: 773720

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5546e08cd2bd43f499150f4c3f252e9c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 326696
+  packageName: Pixel World - Castles and Dungeons
+  packageVersion: 1.0
+  assetPath: Assets/PixelWorldCastle/Animations/Lieutenant/Lieutenant.controller
+  uploadId: 773720

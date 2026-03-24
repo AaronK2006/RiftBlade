@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 5b0150b3a83022f4c82ba857b1a9798a
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 326696
+  packageName: Pixel World - Castles and Dungeons
+  packageVersion: 1.0
+  assetPath: Assets/PixelWorldCastle/Prefabs/SceneTransitionCastle.prefab
+  uploadId: 773720

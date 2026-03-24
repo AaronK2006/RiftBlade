@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d0792a02b5f89b849a5b0f12d0300608
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 326696
+  packageName: Pixel World - Castles and Dungeons
+  packageVersion: 1.0
+  assetPath: Assets/PixelWorldCastle/ProjectSettings/GraphicsSettings.asset
+  uploadId: 773720

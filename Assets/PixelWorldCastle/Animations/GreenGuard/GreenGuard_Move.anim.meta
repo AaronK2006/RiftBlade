@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ca42dc0b792ea6a4381b6ed4a65f8ee7
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 326696
+  packageName: Pixel World - Castles and Dungeons
+  packageVersion: 1.0
+  assetPath: Assets/PixelWorldCastle/Animations/GreenGuard/GreenGuard_Move.anim
+  uploadId: 773720

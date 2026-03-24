@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b0b31e03d684129489c289e50ff16770
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 326696
+  packageName: Pixel World - Castles and Dungeons
+  packageVersion: 1.0
+  assetPath: Assets/PixelWorldCastle/Animations/EliteRedGuard/ERGuard_Move.anim
+  uploadId: 773720

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: e160a5d06de4ca64f8143a91c2dac15c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 326696
+  packageName: Pixel World - Castles and Dungeons
+  packageVersion: 1.0
+  assetPath: Assets/PixelWorldCastle/Animations/ArcherSkeleton/ArchS.controller
+  uploadId: 773720

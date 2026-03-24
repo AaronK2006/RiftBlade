@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: f969a5a7e04e6a54495a0e4fa4201939
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - playerStorage: {fileID: 11400000, guid: a5f05b85d3a136147b5ca2481bd8d66d, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 326696
+  packageName: Pixel World - Castles and Dungeons
+  packageVersion: 1.0
+  assetPath: Assets/PixelWorldCastle/Scripts/ScriptableObjects/SceneTransition2.cs
+  uploadId: 773720

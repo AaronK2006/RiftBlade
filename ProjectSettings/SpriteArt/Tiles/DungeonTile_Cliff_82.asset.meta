@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ea51b7286e2485248b65902b09eefd0d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 326696
+  packageName: Pixel World - Castles and Dungeons
+  packageVersion: 1.0
+  assetPath: Assets/PixelWorldCastle/SpriteArt/Tiles/DungeonTile_Cliff_82.asset
+  uploadId: 773720

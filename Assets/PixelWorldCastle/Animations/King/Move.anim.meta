@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 07da9a23696f454428d1e60c45e63fd7
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 326696
+  packageName: Pixel World - Castles and Dungeons
+  packageVersion: 1.0
+  assetPath: Assets/PixelWorldCastle/Animations/King/Move.anim
+  uploadId: 773720

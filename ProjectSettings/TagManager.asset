@@ -2,13 +2,14 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!78 &1
 TagManager:
-  serializedVersion: 2
-  tags: []
+  serializedVersion: 3
+  tags:
+  - Attack
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - Ground
   - Water
   - UI
   - 
@@ -41,3 +42,23 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Background
+    uniqueID: 4142225379
+    locked: 0
+  - name: PreGround
+    uniqueID: 3710695549
+    locked: 0
+  - name: Ground
+    uniqueID: 4088916653
+    locked: 0
+  - name: Mountains
+    uniqueID: 729817049
+    locked: 0
+  - name: Bushels
+    uniqueID: 3236549701
+    locked: 0
+  - name: Pal
+    uniqueID: 1077652799
+    locked: 0
+  m_RenderingLayers:
+  - Default

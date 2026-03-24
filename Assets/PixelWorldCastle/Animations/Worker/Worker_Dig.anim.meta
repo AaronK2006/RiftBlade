@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 19c46278a0e069441bfc33b9f0c720ac
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 326696
+  packageName: Pixel World - Castles and Dungeons
+  packageVersion: 1.0
+  assetPath: Assets/PixelWorldCastle/Animations/Worker/Worker_Dig.anim
+  uploadId: 773720

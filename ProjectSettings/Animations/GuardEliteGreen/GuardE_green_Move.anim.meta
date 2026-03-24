@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 89d46400cb9d6854d95e43cbb3f9ec1c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 326696
+  packageName: Pixel World - Castles and Dungeons
+  packageVersion: 1.0
+  assetPath: Assets/PixelWorldCastle/Animations/GuardEliteGreen/GuardE_green_Move.anim
+  uploadId: 773720

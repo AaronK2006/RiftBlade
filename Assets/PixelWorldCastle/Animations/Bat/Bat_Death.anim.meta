@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f08af498de9062049ad8fc4fd6522cf5
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 326696
+  packageName: Pixel World - Castles and Dungeons
+  packageVersion: 1.0
+  assetPath: Assets/PixelWorldCastle/Animations/Bat/Bat_Death.anim
+  uploadId: 773720

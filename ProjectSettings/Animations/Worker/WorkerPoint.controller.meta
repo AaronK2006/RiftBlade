@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 78ddd149b41b3fa42a60c5d1bd1e4a7e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 326696
+  packageName: Pixel World - Castles and Dungeons
+  packageVersion: 1.0
+  assetPath: Assets/PixelWorldCastle/Animations/Worker/WorkerPoint.controller
+  uploadId: 773720

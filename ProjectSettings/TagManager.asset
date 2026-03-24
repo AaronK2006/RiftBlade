@@ -3,8 +3,7 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 3
-  tags:
-  - Attack
+  tags: []
   layers:
   - Default
   - TransparentFX
@@ -59,6 +58,8 @@ TagManager:
     locked: 0
   - name: Pal
     uniqueID: 1077652799
+  - name: Player
+    uniqueID: 3643314283
     locked: 0
   m_RenderingLayers:
   - Default

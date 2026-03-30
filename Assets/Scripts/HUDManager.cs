@@ -6,6 +6,7 @@ public class HUDManager : MonoBehaviour
     [Header("HP Bar")]
     public Image hpBarImage;
     public Sprite[] hpBarFrames;
+    [SerializeField] private PlayerMovement player;
 
     private int maxHP = 7;
     private int currentHP = 7;
@@ -17,9 +18,16 @@ public class HUDManager : MonoBehaviour
 
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.DownArrow))
+        if (Input.GetKeyDown(KeyCode.U))
         {
             UpdateHP(currentHP - 1);
+        }
+        
+        if (currentHP <= 0)
+        {
+            player.DeathTrigger();
+            resetHealth();
+            
         }
     }
 
@@ -34,4 +42,12 @@ public class HUDManager : MonoBehaviour
             hpBarImage.sprite = hpBarFrames[frameIndex];
         }
     }
+
+    private void resetHealth()
+    {
+        currentHP = maxHP;
+        hpBarImage.sprite = hpBarFrames[0];
+    }
+    
+    
 }

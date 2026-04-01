@@ -1,5 +1,7 @@
 using System.Collections;
+using Unity.VectorGraphics;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 [RequireComponent(typeof(Rigidbody2D))]
 public class PlayerMovement : MonoBehaviour
@@ -7,6 +9,7 @@ public class PlayerMovement : MonoBehaviour
     private static readonly int IsMoving = Animator.StringToHash("isMoving");
     private static readonly int IsHigher = Animator.StringToHash("isHigher");
     private static readonly int Dead = Animator.StringToHash("dead");
+    private static readonly int Attacking = Animator.StringToHash("Attack");
     [SerializeField] private float moveSpeed = 3f;
     [SerializeField] private GameObject changeMenu;
 
@@ -17,6 +20,7 @@ public class PlayerMovement : MonoBehaviour
     private bool isHigher = false;
     private Vector3 _startPosition;
     [SerializeField] private float startX, startY, startZ;
+    private int _xp;
     public bool isAttacking;
 
     private void Awake()
@@ -27,6 +31,7 @@ public class PlayerMovement : MonoBehaviour
         _spriteRenderer = GetComponent<SpriteRenderer>();
         _startPosition = new Vector3(startX, startY, startZ);
         transform.position = _startPosition;
+        
     }
 
 
@@ -53,6 +58,11 @@ public class PlayerMovement : MonoBehaviour
         if (Input.GetKeyUp(KeyCode.LeftControl))
         {
             DeathTrigger();
+        }
+
+        if (Input.GetMouseButtonUp(0))
+        {
+            StartCoroutine(IsAttacking());
         }
     }
 
@@ -93,13 +103,20 @@ public class PlayerMovement : MonoBehaviour
 
     private void Attack()
     {
-        StartCoroutine(IsAttacking());
+        
     }
 
     private IEnumerator IsAttacking()
     {
         isAttacking = true;
         yield return new WaitForSeconds(0.5f);
+        _animator.SetTrigger(Attacking);
         isAttacking = false;
+    }
+
+    private void GainEXP()
+    {
+        _xp += 10;
+        
     }
 }

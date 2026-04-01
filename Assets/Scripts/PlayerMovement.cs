@@ -8,8 +8,9 @@ public class PlayerMovement : MonoBehaviour
 {
     private static readonly int IsMoving = Animator.StringToHash("isMoving");
     private static readonly int IsHigher = Animator.StringToHash("isHigher");
-    private static readonly int Dead = Animator.StringToHash("dead");
+    private static readonly int Dead = Animator.StringToHash("Death");
     private static readonly int Attacking = Animator.StringToHash("Attack");
+    private static readonly int Hit = Animator.StringToHash("Hit");
     [SerializeField] private float moveSpeed = 3f;
     [SerializeField] private GameObject changeMenu;
 
@@ -21,7 +22,8 @@ public class PlayerMovement : MonoBehaviour
     private Vector3 _startPosition;
     [SerializeField] private float startX, startY, startZ;
     private int _xp;
-    public bool isAttacking;
+    private bool isAttacking;
+    private Camera _cam;
 
     private void Awake()
     {
@@ -31,6 +33,7 @@ public class PlayerMovement : MonoBehaviour
         _spriteRenderer = GetComponent<SpriteRenderer>();
         _startPosition = new Vector3(startX, startY, startZ);
         transform.position = _startPosition;
+        _cam = Camera.main;
         
     }
 
@@ -39,7 +42,7 @@ public class PlayerMovement : MonoBehaviour
     {
         _movement.x = Input.GetAxisRaw("Horizontal");
         _movement.y = Input.GetAxisRaw("Vertical");
-        _animator.SetBool(IsHigher, isHigher);
+        // _animator.SetBool(IsHigher, isHigher);
 
         bool isMoving = _movement.sqrMagnitude > 0.01f;
         _animator.SetBool(IsMoving, isMoving);
@@ -60,10 +63,11 @@ public class PlayerMovement : MonoBehaviour
             DeathTrigger();
         }
 
-        if (Input.GetMouseButtonUp(0))
-        {
-            StartCoroutine(IsAttacking());
-        }
+        if (!Input.GetMouseButtonUp(0)) return;
+        Vector3 mouseWorldLocation = _cam.ScreenToWorldPoint(Input.mousePosition);
+        mouseWorldLocation.z = 0;
+        _spriteRenderer.flipX = mouseWorldLocation.x < transform.position.x;
+        _animator.SetTrigger(Attacking);
     }
 
     private void FixedUpdate()
@@ -73,7 +77,7 @@ public class PlayerMovement : MonoBehaviour
 
     private IEnumerator Respawn()
     {
-        yield return new WaitForSeconds(1.2f);
+        yield return new WaitForSeconds(isHigher ? 0.0f : 1.5f);
         transform.position = _startPosition;
         Color c = _spriteRenderer.color;
         for (int i = 0; i < 2; i++)
@@ -101,22 +105,8 @@ public class PlayerMovement : MonoBehaviour
         StartCoroutine(Respawn());
     }
 
-    private void Attack()
+    public void RunHitAnimation()
     {
-        
-    }
-
-    private IEnumerator IsAttacking()
-    {
-        isAttacking = true;
-        yield return new WaitForSeconds(0.5f);
-        _animator.SetTrigger(Attacking);
-        isAttacking = false;
-    }
-
-    private void GainEXP()
-    {
-        _xp += 10;
-        
+        _animator.SetTrigger(Hit);
     }
 }

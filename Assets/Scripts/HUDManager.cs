@@ -9,7 +9,7 @@ public class HUDManager : MonoBehaviour
     [SerializeField] private PlayerMovement player;
 
     private int maxHP = 7;
-    private int currentHP = 7;
+    public int currentHP = 7;
 
     void Start()
     {

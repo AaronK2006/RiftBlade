@@ -1,0 +1,38 @@
+using System;
+using UnityEngine;
+
+public class PlayerHealth : MonoBehaviour
+{
+    [SerializeField] private int maxHealth = 80;
+    [SerializeField] private HUDManager hudManager;
+    
+    private Animator _animator;
+    private static readonly int Hit = Animator.StringToHash("Hit");
+    private int _damageIncrements;
+    private int _damageAmt;
+    private int _currentHealth;
+
+    private void Awake()
+    {
+        _animator = GetComponent<Animator>();
+        _currentHealth = maxHealth;
+        hudManager.UpdateHP(7);
+    }
+
+    public void TakeDamage(int damage)
+    {
+        Debug.Log("DAMAGE TAKEN: " + damage);
+        _animator.SetTrigger(Hit);
+        _currentHealth -= damage;
+        Debug.Log(_currentHealth);
+        _damageIncrements += damage;
+        Debug.Log(_damageIncrements);
+
+        if (_damageIncrements >= 10)
+        {
+            _damageIncrements -=10;
+            hudManager.UpdateHP(hudManager.currentHP - 1);
+            Debug.Log("HUDManager Updated");
+        }
+    }
+}

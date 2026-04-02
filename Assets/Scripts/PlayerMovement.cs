@@ -2,39 +2,48 @@ using System.Collections;
 using Unity.VectorGraphics;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.Serialization;
 
 [RequireComponent(typeof(Rigidbody2D))]
 public class PlayerMovement : MonoBehaviour
 {
+    [Header("Movement and Initial Position")]
+    [SerializeField] private float moveSpeed = 3f;
+    [SerializeField] private GameObject changeMenu;
+    [SerializeField] private float startX, startY, startZ;
+    
     private static readonly int IsMoving = Animator.StringToHash("isMoving");
-    private static readonly int IsHigher = Animator.StringToHash("isHigher");
     private static readonly int Dead = Animator.StringToHash("Death");
     private static readonly int Attacking = Animator.StringToHash("Attack");
     private static readonly int Hit = Animator.StringToHash("Hit");
-    [SerializeField] private float moveSpeed = 3f;
-    [SerializeField] private GameObject changeMenu;
+    
 
     private Rigidbody2D _rb;
     private Animator _animator;
-    private SpriteRenderer _spriteRenderer;
+    public SpriteRenderer spriteRenderer;
     private Vector2 _movement;
-    private bool isHigher = false;
     private Vector3 _startPosition;
-    [SerializeField] private float startX, startY, startZ;
+    
     private int _xp;
-    private bool isAttacking;
+    private bool _isAttacking;
     private Camera _cam;
+
+    private bool _isRedKnight;
+    private bool _isMetalKnight;
+
+    private Color _initialColor;
+    
 
     private void Awake()
     {
         changeMenu.SetActive(false);
         _rb = GetComponent<Rigidbody2D>();
         _animator = GetComponent<Animator>();
-        _spriteRenderer = GetComponent<SpriteRenderer>();
+        spriteRenderer = GetComponent<SpriteRenderer>();
         _startPosition = new Vector3(startX, startY, startZ);
         transform.position = _startPosition;
         _cam = Camera.main;
-        
+        _initialColor = spriteRenderer.color;
     }
 
 
@@ -42,31 +51,34 @@ public class PlayerMovement : MonoBehaviour
     {
         _movement.x = Input.GetAxisRaw("Horizontal");
         _movement.y = Input.GetAxisRaw("Vertical");
-        // _animator.SetBool(IsHigher, isHigher);
 
         bool isMoving = _movement.sqrMagnitude > 0.01f;
         _animator.SetBool(IsMoving, isMoving);
 
         if (_movement.x > 0)
-            _spriteRenderer.flipX = false;
+            spriteRenderer.flipX = false;
         else if (_movement.x < 0)
-            _spriteRenderer.flipX = true;
+            spriteRenderer.flipX = true;
 
-        if (Input.GetKeyUp(KeyCode.Tab))
+        if (Input.GetKeyUp(KeyCode.B))
         {
-            isHigher = true;
-            changeMenu.SetActive(true);
-            Time.timeScale = 0f;
+            SetCostume("Base");
         }
-        if (Input.GetKeyUp(KeyCode.LeftControl))
+
+        if (Input.GetKeyUp(KeyCode.N))
         {
-            DeathTrigger();
+            SetCostume("MetalKnight");
+        }
+
+        if (Input.GetKeyUp(KeyCode.M))
+        {
+            SetCostume("RedKnight");
         }
 
         if (!Input.GetMouseButtonUp(0)) return;
         Vector3 mouseWorldLocation = _cam.ScreenToWorldPoint(Input.mousePosition);
         mouseWorldLocation.z = 0;
-        _spriteRenderer.flipX = mouseWorldLocation.x < transform.position.x;
+        spriteRenderer.flipX = mouseWorldLocation.x < transform.position.x;
         _animator.SetTrigger(Attacking);
     }
 
@@ -77,26 +89,25 @@ public class PlayerMovement : MonoBehaviour
 
     private IEnumerator Respawn()
     {
-        yield return new WaitForSeconds(isHigher ? 0.0f : 1.5f);
         transform.position = _startPosition;
-        Color c = _spriteRenderer.color;
+        Color c = spriteRenderer.color;
         for (int i = 0; i < 2; i++)
         {
             for (float j = 0f; j < 0.9f; j += 0.1f)
             {
                 c.a = j;
-                _spriteRenderer.color = c;
+                spriteRenderer.color = c;
                 yield return new WaitForSeconds(0.05f);
             }
             for (float j = 0.9f; j > 0f; j -= 0.1f)
             {
                 c.a = j;
-                _spriteRenderer.color = c;
+                spriteRenderer.color = c;
                 yield return new WaitForSeconds(0.05f);
             }
         }
         c.a = 1f;
-        _spriteRenderer.color = c;
+        spriteRenderer.color = c;
     }
 
     public void DeathTrigger()
@@ -108,5 +119,39 @@ public class PlayerMovement : MonoBehaviour
     public void RunHitAnimation()
     {
         _animator.SetTrigger(Hit);
+    }
+
+    private void SetCostume(string costume)
+    {
+        switch (costume)
+        {
+            case "Base":
+                for (int i = 0; i < _animator.layerCount; i++)
+                {
+                    _animator.SetLayerWeight(i, _animator.GetLayerName(i) == "Base Layer" ? 1f : 0f);
+                }
+                transform.localScale = new Vector3(4f, 4f, 4f);
+                break;
+            case "MetalKnight":
+                for (int i = 0; i < _animator.layerCount; i++)
+                {
+                    _animator.SetLayerWeight(i, _animator.GetLayerName(i) == "Upgrade 1 Layer" ? 1f : 0f);
+                }
+                transform.localScale = new Vector3(3.5f, 3.5f, 3.5f);
+                break;
+            case "RedKnight":
+                for (int i = 0; i < _animator.layerCount; i++)
+                {
+                    _animator.SetLayerWeight(i, _animator.GetLayerName(i) == "Upgrade 2 Layer" ? 1f : 0f);
+                }
+                transform.localScale = new Vector3(3f, 3f, 3f);
+                break;
+        }
+    }
+
+    public void ToggleHitColor()
+    {
+        var currentColor = spriteRenderer.color;
+        spriteRenderer.color = currentColor == Color.white ? _initialColor : Color.white;
     }
 }

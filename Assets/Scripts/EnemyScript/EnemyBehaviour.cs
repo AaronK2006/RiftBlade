@@ -22,7 +22,7 @@ public class EnemyBehaviour : MonoBehaviour
    
    private static readonly int Hit = Animator.StringToHash("EnemyHit");
    private Animator _animator;
-   public SpriteRenderer spriteRenderer;
+   private SpriteRenderer _spriteRenderer;
    private Rigidbody2D _rb;
    private bool _isAttacking;
    private readonly HashSet<Collider2D> _hitColliders = new();
@@ -32,8 +32,13 @@ public class EnemyBehaviour : MonoBehaviour
    private void Awake()
    {
       _animator = GetComponent<Animator>();
-      spriteRenderer = GetComponent<SpriteRenderer>();
+      _spriteRenderer = GetComponent<SpriteRenderer>();
       _rb = GetComponent<Rigidbody2D>();
+   }
+   
+   public SpriteRenderer GetSpriteRenderer()
+   {
+      return _spriteRenderer;
    }
    
    
@@ -102,9 +107,9 @@ public class EnemyBehaviour : MonoBehaviour
    private void FacePlayer()
    {
       if (playerObj.position.x < transform.position.x)
-         spriteRenderer.flipX = true;
+         _spriteRenderer.flipX = true;
       else if (playerObj.position.x > transform.position.x)
-         spriteRenderer.flipX = false;
+         _spriteRenderer.flipX = false;
    }
    
    private void OnDrawGizmosSelected()

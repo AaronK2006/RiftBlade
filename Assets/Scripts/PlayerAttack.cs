@@ -13,6 +13,12 @@ public class PlayerAttack : MonoBehaviour
     [Header("Attack Origin")]
     [SerializeField] private Transform attackPoint;
     
+    [Header("Reference File")]
+    [SerializeField] private PlayerXP playerXp;
+
+    private float _scaledDefenseAmt;
+    private int _scaledAttackDamage;
+    
     private Animator _animator;
     private bool _isAttacking;
     private readonly HashSet<Collider2D> _hitColliders = new();
@@ -25,9 +31,21 @@ public class PlayerAttack : MonoBehaviour
     
     void Update()
     {
+        _scaledDefenseAmt = 1.2f * (playerXp.Level - 1);
+        _scaledAttackDamage = attackDamage * playerXp.Level;
         if (Input.GetMouseButtonUp(0) && !_isAttacking)
         {
             StartCoroutine(AttackPattern());
+        }
+        
+        if (Input.GetKeyUp(KeyCode.O))
+        {
+            playerXp.AddXp(2.5f);
+        }
+        
+        if (Input.GetKeyUp(KeyCode.P))
+        {
+            playerXp.RemoveXp(2.5f);
         }
     }
 
@@ -56,7 +74,7 @@ public class PlayerAttack : MonoBehaviour
             
             if (enemy != null)
             {
-                enemy.TakeDamage(1);
+                enemy.TakeDamage(_scaledAttackDamage);
             }
         }
     }
@@ -64,12 +82,10 @@ public class PlayerAttack : MonoBehaviour
     private void OnDrawGizmosSelected()
     {
 
-        float scaledAttackRadius = attackReach;
-
         if (attackPoint != null)
         {
             Gizmos.color = Color.cyan;
-            Gizmos.DrawWireSphere(attackPoint.position, scaledAttackRadius);
+            Gizmos.DrawWireSphere(attackPoint.position, attackReach);
         }
     }
 

@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 
 public class Level1Manager : MonoBehaviour
@@ -13,6 +14,9 @@ public class Level1Manager : MonoBehaviour
     public Rigidbody2D playerRb;
     public Vector3 startPosition;
     private Vector3 checkpointPosition;
+
+    [Header("UI")]
+    public TMP_Text timerText;
 
     private void Awake()
     {
@@ -31,16 +35,24 @@ public class Level1Manager : MonoBehaviour
         }
 
         timeLeft = loopDuration;
+        UpdateTimerUI();
     }
 
     private void Update()
     {
         timeLeft -= Time.deltaTime;
+        UpdateTimerUI();
 
         if (timeLeft <= 0f)
         {
             ResetLoop();
         }
+    }
+
+    private void UpdateTimerUI()
+    {
+        if (timerText != null)
+            timerText.text = "Loop: " + Mathf.CeilToInt(timeLeft);
     }
 
     public void ResetLoop()

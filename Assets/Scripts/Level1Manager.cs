@@ -32,4 +32,32 @@ public class Level1Manager : MonoBehaviour
 
         timeLeft = loopDuration;
     }
+
+    private void Update()
+    {
+        timeLeft -= Time.deltaTime;
+
+        if (timeLeft <= 0f)
+        {
+            ResetLoop();
+        }
+    }
+
+    public void ResetLoop()
+    {
+        timeLeft = loopDuration;
+        RespawnPlayer(checkpointPosition);
+    }
+
+    private void RespawnPlayer(Vector3 respawnPosition)
+    {
+        if (playerRb != null)
+        {
+            playerRb.linearVelocity = Vector2.zero;
+            playerRb.angularVelocity = 0f;
+        }
+
+        if (player != null)
+            player.position = respawnPosition;
+    }
 }

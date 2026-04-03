@@ -9,7 +9,6 @@ public class PlayerMovement : MonoBehaviour
 {
     [Header("Movement and Initial Position")]
     [SerializeField] private float moveSpeed = 3f;
-    [SerializeField] private GameObject changeMenu;
     [SerializeField] private float startX, startY, startZ;
     
     private static readonly int IsMoving = Animator.StringToHash("isMoving");
@@ -17,33 +16,37 @@ public class PlayerMovement : MonoBehaviour
     private static readonly int Attacking = Animator.StringToHash("Attack");
     private static readonly int Hit = Animator.StringToHash("Hit");
     
-
+    //Character Related
     private Rigidbody2D _rb;
     private Animator _animator;
-    public SpriteRenderer spriteRenderer;
+    private SpriteRenderer _spriteRenderer;
     private Vector2 _movement;
     private Vector3 _startPosition;
     
     private int _xp;
-    private bool _isAttacking;
+    
     private Camera _cam;
 
     private bool _isRedKnight;
     private bool _isMetalKnight;
+    private bool _isAttacking;
 
     private Color _initialColor;
-    
+
+    public SpriteRenderer GetSpriteRenderer()
+    {
+        return _spriteRenderer;
+    }
 
     private void Awake()
     {
-        changeMenu.SetActive(false);
         _rb = GetComponent<Rigidbody2D>();
         _animator = GetComponent<Animator>();
-        spriteRenderer = GetComponent<SpriteRenderer>();
+        _spriteRenderer = GetComponent<SpriteRenderer>();
         _startPosition = new Vector3(startX, startY, startZ);
         transform.position = _startPosition;
         _cam = Camera.main;
-        _initialColor = spriteRenderer.color;
+        _initialColor = _spriteRenderer.color;
     }
 
 
@@ -51,14 +54,14 @@ public class PlayerMovement : MonoBehaviour
     {
         _movement.x = Input.GetAxisRaw("Horizontal");
         _movement.y = Input.GetAxisRaw("Vertical");
-
+        
         bool isMoving = _movement.sqrMagnitude > 0.01f;
         _animator.SetBool(IsMoving, isMoving);
 
         if (_movement.x > 0)
-            spriteRenderer.flipX = false;
+            _spriteRenderer.flipX = false;
         else if (_movement.x < 0)
-            spriteRenderer.flipX = true;
+            _spriteRenderer.flipX = true;
 
         if (Input.GetKeyUp(KeyCode.B))
         {
@@ -78,7 +81,7 @@ public class PlayerMovement : MonoBehaviour
         if (!Input.GetMouseButtonUp(0)) return;
         Vector3 mouseWorldLocation = _cam.ScreenToWorldPoint(Input.mousePosition);
         mouseWorldLocation.z = 0;
-        spriteRenderer.flipX = mouseWorldLocation.x < transform.position.x;
+        _spriteRenderer.flipX = mouseWorldLocation.x < transform.position.x;
         _animator.SetTrigger(Attacking);
     }
 
@@ -90,24 +93,24 @@ public class PlayerMovement : MonoBehaviour
     private IEnumerator Respawn()
     {
         transform.position = _startPosition;
-        Color c = spriteRenderer.color;
+        Color c = _spriteRenderer.color;
         for (int i = 0; i < 2; i++)
         {
             for (float j = 0f; j < 0.9f; j += 0.1f)
             {
                 c.a = j;
-                spriteRenderer.color = c;
+                _spriteRenderer.color = c;
                 yield return new WaitForSeconds(0.05f);
             }
             for (float j = 0.9f; j > 0f; j -= 0.1f)
             {
                 c.a = j;
-                spriteRenderer.color = c;
+                _spriteRenderer.color = c;
                 yield return new WaitForSeconds(0.05f);
             }
         }
         c.a = 1f;
-        spriteRenderer.color = c;
+        _spriteRenderer.color = c;
     }
 
     public void DeathTrigger()
@@ -151,7 +154,7 @@ public class PlayerMovement : MonoBehaviour
 
     public void ToggleHitColor()
     {
-        var currentColor = spriteRenderer.color;
-        spriteRenderer.color = currentColor == Color.white ? _initialColor : Color.white;
+        var currentColor = _spriteRenderer.color;
+        _spriteRenderer.color = currentColor == Color.white ? _initialColor : Color.white;
     }
 }

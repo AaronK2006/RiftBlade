@@ -78,13 +78,12 @@ public class NPCInteraction : MonoBehaviour
         screenPromptText.text = "Press E to continue";
         screenPrompt.SetActive(true);
         worldBubble.SetActive(true);
-        worldBubbleText.text = dialogue[currentLine]; // shows current line, not reset to 0
+        worldBubbleText.text = dialogue[currentLine];
     }
 
     void PauseDialogue()
     {
         dialogueActive = false;
-        // currentLine is NOT reset — keeps progress
         screenPrompt.SetActive(false);
         worldBubble.SetActive(false);
     }
@@ -105,7 +104,7 @@ public class NPCInteraction : MonoBehaviour
     void EndDialogue()
     {
         dialogueActive = false;
-        hasSpoken = true; // only set here when fully finished
+        hasSpoken = true;
         screenPrompt.SetActive(false);
         worldBubble.SetActive(false);
 

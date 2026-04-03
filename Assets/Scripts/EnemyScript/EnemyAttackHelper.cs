@@ -9,7 +9,7 @@ public class EnemyAttackHelper : MonoBehaviour
     [SerializeField] private Vector2 rightOffsetDistance = new(0.1f, 0f);
     private void LateUpdate()
     {
-        transform.localPosition = enemy.spriteRenderer.flipX ? leftOffsetDistance : rightOffsetDistance;
+        transform.localPosition = enemy.GetSpriteRenderer().flipX ? leftOffsetDistance : rightOffsetDistance;
     }
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()

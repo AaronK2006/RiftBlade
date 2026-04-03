@@ -29,11 +29,17 @@ public class NPCInteraction : MonoBehaviour
     private bool dialogueActive = false;
     private bool hasStarted = false; // tracks if dialogue was ever opened
 
+    [Tooltip("If empty, resolved from this object or children in Start.")]
+    [SerializeField] private NPCMovement npcMovement;
+
     void Start()
     {
         GameObject playerObj = GameObject.FindWithTag("Player");
         if (playerObj != null)
             player = playerObj.transform;
+
+        if (npcMovement == null)
+            npcMovement = GetComponent<NPCMovement>() ?? GetComponentInChildren<NPCMovement>(true);
 
         screenPrompt.SetActive(false);
         worldBubble.SetActive(false);
@@ -68,6 +74,7 @@ public class NPCInteraction : MonoBehaviour
     {
         dialogueActive = true;
         hasStarted = true;
+
         screenPromptText.text = "Press E to continue";
         screenPrompt.SetActive(true);
         worldBubble.SetActive(true);
@@ -101,5 +108,8 @@ public class NPCInteraction : MonoBehaviour
         hasSpoken = true; // only set here when fully finished
         screenPrompt.SetActive(false);
         worldBubble.SetActive(false);
+
+        if (npcMovement != null)
+            npcMovement.UnlockMovement();
     }
 }

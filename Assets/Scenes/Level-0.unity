@@ -398,6 +398,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 5747369090054761211, guid: e57f09a898862e747999e0598e3b1535, type: 3}
       insertIndex: -1
       addedObject: {fileID: 404605172}
+    - targetCorrespondingSourceObject: {fileID: 2610506112373016642, guid: e57f09a898862e747999e0598e3b1535, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1403670686}
+    - targetCorrespondingSourceObject: {fileID: 2610506112373016642, guid: e57f09a898862e747999e0598e3b1535, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1403670683}
   m_SourcePrefab: {fileID: 100100000, guid: e57f09a898862e747999e0598e3b1535, type: 3}
 --- !u!1001 &197312541
 PrefabInstance:
@@ -915,6 +921,7 @@ MonoBehaviour:
   screenPromptText: {fileID: 2054718696}
   worldBubble: {fileID: 117385313}
   worldBubbleText: {fileID: 2107803132}
+  npcMovement: {fileID: 0}
 --- !u!4 &404605176 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7636785742584284607, guid: e57f09a898862e747999e0598e3b1535, type: 3}
@@ -10640,6 +10647,46 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1397996482}
   m_CullTransparentMesh: 1
+--- !u!1 &1403670681 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2610506112373016642, guid: e57f09a898862e747999e0598e3b1535, type: 3}
+  m_PrefabInstance: {fileID: 162833047}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1403670683
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1403670681}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5bbbfd78f6459df40ac68015b54b33b7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NPCMovement
+  boundarySizeX: 6
+  boundarySizeY: 10
+  moveSpeed: 1
+  spriteRenderer: {fileID: 0}
+  horizontalFacingThreshold: 0.02
+--- !u!114 &1403670686
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1403670681}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 981850b8fec182d4db555e0a392f86b8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NPCInteraction
+  interactionRadius: 4
+  screenPrompt: {fileID: 0}
+  screenPromptText: {fileID: 0}
+  worldBubble: {fileID: 0}
+  worldBubbleText: {fileID: 0}
+  npcMovement: {fileID: 0}
 --- !u!1 &1450755298 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1317460548241761963, guid: eec7cfff50c0d7e4389060c267eae420, type: 3}
@@ -52714,7 +52761,7 @@ Camera:
   far clip plane: 5000
   field of view: 40
   orthographic: 1
-  orthographic size: 10
+  orthographic size: 5.890625
   m_Depth: 0
   m_CullingMask:
     serializedVersion: 2
@@ -53100,7 +53147,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 0
-  orthographic size: 7.71875
+  orthographic size: 5.90625
   m_Depth: 0
   m_CullingMask:
     serializedVersion: 2

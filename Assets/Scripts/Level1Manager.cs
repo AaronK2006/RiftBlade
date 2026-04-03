@@ -21,6 +21,12 @@ public class Level1Manager : MonoBehaviour
     public TMP_Text objectiveText;
     public TMP_Text messageText;
 
+    [Header("State")]
+    public bool swordFormed = false;
+
+    private bool[] keysCollected = new bool[3];
+    private bool[] clocksActivated = new bool[3];
+
     private Coroutine messageRoutine;
 
     private void Awake()
@@ -93,6 +99,62 @@ public class Level1Manager : MonoBehaviour
     {
         if (objectiveText != null)
             objectiveText.text = newObjective;
+    }
+
+    public bool HasKey(int keyID)
+    {
+        if (keyID < 0 || keyID >= keysCollected.Length) return false;
+        return keysCollected[keyID];
+    }
+
+    public void CollectKey(int keyID)
+    {
+        if (keyID < 0 || keyID >= keysCollected.Length) return;
+        if (keysCollected[keyID]) return;
+
+        keysCollected[keyID] = true;
+        ShowMessage("You found Winder Key " + (keyID + 1) + ".");
+
+        if (AllKeysCollected())
+        {
+            swordFormed = true;
+            UpdateObjective("All keys found. Restore the three Rift Clocks.");
+            ShowMessage("The three keys resonate like parts of one blade.");
+        }
+        else
+        {
+            UpdateObjective("Take the key to its matching Rift Clock.");
+        }
+    }
+
+    public bool ActivateClock(int clockID)
+    {
+        if (clockID < 0 || clockID >= clocksActivated.Length) return false;
+        if (clocksActivated[clockID]) return false;
+
+        if (!HasKey(clockID))
+        {
+            ShowMessage("This Rift Clock needs its matching Winder Key.");
+            return false;
+        }
+
+        clocksActivated[clockID] = true;
+        SetCheckpoint(player.position, "Rift Clock " + (clockID + 1) + " restored.");
+
+        if (AllClocksActivated())
+            UpdateObjective("All Rift Clocks restored. Return to the Chrono Timer.");
+
+        return true;
+    }
+
+    public bool AllKeysCollected()
+    {
+        return keysCollected[0] && keysCollected[1] && keysCollected[2];
+    }
+
+    public bool AllClocksActivated()
+    {
+        return clocksActivated[0] && clocksActivated[1] && clocksActivated[2];
     }
 
     public void ShowMessage(string message, float duration = 3f)

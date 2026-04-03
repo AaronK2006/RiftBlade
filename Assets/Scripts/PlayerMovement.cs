@@ -56,7 +56,7 @@ public class PlayerMovement : MonoBehaviour
     {
         _movement.x = Input.GetAxisRaw("Horizontal");
         _movement.y = Input.GetAxisRaw("Vertical");
-
+        
         bool isMoving = _movement.sqrMagnitude > 0.01f;
         _animator.SetBool(IsMoving, isMoving);
 

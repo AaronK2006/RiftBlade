@@ -21,10 +21,16 @@ public class Level1Manager : MonoBehaviour
     public TMP_Text objectiveText;
     public TMP_Text messageText;
 
-    [Header("State")]
-    public bool swordFormed = false;
-    public bool rewindUnlocked = false;
+    [Header("Ending")]
+    public GameObject fatherGhost;
+    public GameObject exitPortal;
 
+    [Header("State")]
+    public bool rewindUnlocked = false;
+    public bool swordFormed = false;
+    public bool chronoFixed = false;
+
+    private bool[] npcTalked = new bool[3];
     private bool[] keysCollected = new bool[3];
     private bool[] clocksActivated = new bool[3];
 
@@ -47,6 +53,13 @@ public class Level1Manager : MonoBehaviour
         }
 
         timeLeft = loopDuration;
+
+        if (fatherGhost != null)
+            fatherGhost.SetActive(false);
+
+        if (exitPortal != null)
+            exitPortal.SetActive(false);
+
         UpdateObjective("Talk to the Elder.");
         UpdateTimerUI();
     }
@@ -59,7 +72,6 @@ public class Level1Manager : MonoBehaviour
         if (timeLeft <= 0f)
         {
             ResetLoop();
-            ShowMessage("The forest loop rewinds...");
         }
 
         if (rewindUnlocked && Input.GetKeyDown(KeyCode.R))
@@ -78,6 +90,14 @@ public class Level1Manager : MonoBehaviour
     {
         timeLeft = loopDuration;
         RespawnPlayer(checkpointPosition);
+        ShowMessage("The forest loop rewinds...");
+    }
+
+    public void ManualRewind()
+    {
+        timeLeft = loopDuration;
+        RespawnPlayer(checkpointPosition);
+        ShowMessage("You used the Winder Key.");
     }
 
     private void RespawnPlayer(Vector3 respawnPosition)
@@ -101,16 +121,33 @@ public class Level1Manager : MonoBehaviour
             ShowMessage(message);
     }
 
-    public void UpdateObjective(string newObjective)
+    public void UnlockRewind()
     {
-        if (objectiveText != null)
-            objectiveText.text = newObjective;
+        if (!rewindUnlocked)
+        {
+            rewindUnlocked = true;
+            ShowMessage("Rewind unlocked. Press R to rewind to your latest checkpoint.");
+        }
+    }
+
+    public void RegisterNPC(int npcID, string clueText)
+    {
+        if (npcID >= 0 && npcID < npcTalked.Length)
+            npcTalked[npcID] = true;
+
+        ShowMessage(clueText);
     }
 
     public bool HasKey(int keyID)
     {
         if (keyID < 0 || keyID >= keysCollected.Length) return false;
         return keysCollected[keyID];
+    }
+
+    public bool IsClockActive(int clockID)
+    {
+        if (clockID < 0 || clockID >= clocksActivated.Length) return false;
+        return clocksActivated[clockID];
     }
 
     public void CollectKey(int keyID)
@@ -125,6 +162,7 @@ public class Level1Manager : MonoBehaviour
         {
             swordFormed = true;
             UpdateObjective("All keys found. Restore the three Rift Clocks.");
+            ShowMessage("The three keys resonate like parts of one blade.");
         }
         else
         {
@@ -146,6 +184,9 @@ public class Level1Manager : MonoBehaviour
         clocksActivated[clockID] = true;
         SetCheckpoint(player.position, "Rift Clock " + (clockID + 1) + " restored.");
 
+        if (AllClocksActivated())
+            UpdateObjective("All Rift Clocks restored. Return to the Chrono Timer.");
+
         return true;
     }
 
@@ -159,20 +200,29 @@ public class Level1Manager : MonoBehaviour
         return clocksActivated[0] && clocksActivated[1] && clocksActivated[2];
     }
 
-    public void UnlockRewind()
+    public void FixChronoTimer()
     {
-        if (!rewindUnlocked)
+        if (!AllClocksActivated())
         {
-            rewindUnlocked = true;
-            ShowMessage("Rewind unlocked. Press R to rewind.");
+            ShowMessage("The Chrono Timer is still unstable.");
+            return;
         }
+
+        chronoFixed = true;
+        UpdateObjective("The portal is open. Step through.");
+        ShowMessage("The Chrono Timer has been restored.");
+
+        if (fatherGhost != null)
+            fatherGhost.SetActive(true);
+
+        if (exitPortal != null)
+            exitPortal.SetActive(true);
     }
 
-    public void ManualRewind()
+    public void UpdateObjective(string newObjective)
     {
-        timeLeft = loopDuration;
-        RespawnPlayer(checkpointPosition);
-        ShowMessage("You used the Winder Key.");
+        if (objectiveText != null)
+            objectiveText.text = newObjective;
     }
 
     public void ShowMessage(string message, float duration = 3f)

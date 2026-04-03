@@ -18,6 +18,7 @@ public class Level1Manager : MonoBehaviour
 
     [Header("UI")]
     public TMP_Text timerText;
+    public TMP_Text objectiveText;
     public TMP_Text messageText;
 
     private Coroutine messageRoutine;
@@ -39,6 +40,7 @@ public class Level1Manager : MonoBehaviour
         }
 
         timeLeft = loopDuration;
+        UpdateObjective("Talk to the Elder.");
         UpdateTimerUI();
     }
 
@@ -76,6 +78,21 @@ public class Level1Manager : MonoBehaviour
 
         if (player != null)
             player.position = respawnPosition;
+    }
+
+    public void SetCheckpoint(Vector3 newCheckpoint, string message = "")
+    {
+        checkpointPosition = newCheckpoint;
+        timeLeft = loopDuration;
+
+        if (!string.IsNullOrEmpty(message))
+            ShowMessage(message);
+    }
+
+    public void UpdateObjective(string newObjective)
+    {
+        if (objectiveText != null)
+            objectiveText.text = newObjective;
     }
 
     public void ShowMessage(string message, float duration = 3f)

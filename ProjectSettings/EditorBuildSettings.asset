@@ -9,7 +9,7 @@ EditorBuildSettings:
     path: Assets/Scenes/Level-0.unity
     guid: e41b387e9050d4447948297c78dad022
   - enabled: 1
-    path: Assets/Scenes/Level-1.unity
+    path: Assets/Scenes/Level-1-Empty.unity
     guid: 6509f8148372f49178d73e0afc6a6f78
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0

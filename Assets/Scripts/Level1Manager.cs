@@ -1,3 +1,4 @@
+using System.Collections;
 using TMPro;
 using UnityEngine;
 
@@ -17,6 +18,9 @@ public class Level1Manager : MonoBehaviour
 
     [Header("UI")]
     public TMP_Text timerText;
+    public TMP_Text messageText;
+
+    private Coroutine messageRoutine;
 
     private void Awake()
     {
@@ -46,6 +50,7 @@ public class Level1Manager : MonoBehaviour
         if (timeLeft <= 0f)
         {
             ResetLoop();
+            ShowMessage("The forest loop rewinds...");
         }
     }
 
@@ -71,5 +76,28 @@ public class Level1Manager : MonoBehaviour
 
         if (player != null)
             player.position = respawnPosition;
+    }
+
+    public void ShowMessage(string message, float duration = 3f)
+    {
+        Debug.Log(message);
+
+        if (messageText != null)
+        {
+            messageText.text = message;
+
+            if (messageRoutine != null)
+                StopCoroutine(messageRoutine);
+
+            messageRoutine = StartCoroutine(ClearMessageAfterDelay(duration));
+        }
+    }
+
+    private IEnumerator ClearMessageAfterDelay(float delay)
+    {
+        yield return new WaitForSeconds(delay);
+
+        if (messageText != null)
+            messageText.text = "";
     }
 }

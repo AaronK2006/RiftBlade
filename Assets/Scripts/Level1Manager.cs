@@ -23,6 +23,7 @@ public class Level1Manager : MonoBehaviour
 
     [Header("State")]
     public bool swordFormed = false;
+    public bool rewindUnlocked = false;
 
     private bool[] keysCollected = new bool[3];
     private bool[] clocksActivated = new bool[3];
@@ -59,6 +60,11 @@ public class Level1Manager : MonoBehaviour
         {
             ResetLoop();
             ShowMessage("The forest loop rewinds...");
+        }
+
+        if (rewindUnlocked && Input.GetKeyDown(KeyCode.R))
+        {
+            ManualRewind();
         }
     }
 
@@ -119,7 +125,6 @@ public class Level1Manager : MonoBehaviour
         {
             swordFormed = true;
             UpdateObjective("All keys found. Restore the three Rift Clocks.");
-            ShowMessage("The three keys resonate like parts of one blade.");
         }
         else
         {
@@ -141,9 +146,6 @@ public class Level1Manager : MonoBehaviour
         clocksActivated[clockID] = true;
         SetCheckpoint(player.position, "Rift Clock " + (clockID + 1) + " restored.");
 
-        if (AllClocksActivated())
-            UpdateObjective("All Rift Clocks restored. Return to the Chrono Timer.");
-
         return true;
     }
 
@@ -155,6 +157,22 @@ public class Level1Manager : MonoBehaviour
     public bool AllClocksActivated()
     {
         return clocksActivated[0] && clocksActivated[1] && clocksActivated[2];
+    }
+
+    public void UnlockRewind()
+    {
+        if (!rewindUnlocked)
+        {
+            rewindUnlocked = true;
+            ShowMessage("Rewind unlocked. Press R to rewind.");
+        }
+    }
+
+    public void ManualRewind()
+    {
+        timeLeft = loopDuration;
+        RespawnPlayer(checkpointPosition);
+        ShowMessage("You used the Winder Key.");
     }
 
     public void ShowMessage(string message, float duration = 3f)

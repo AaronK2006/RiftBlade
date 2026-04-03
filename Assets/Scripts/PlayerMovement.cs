@@ -12,6 +12,9 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private GameObject changeMenu;
     [SerializeField] private float startX, startY, startZ;
     
+    [Header("Reference")]
+    [SerializeField] private PlayerXP playerXp;
+    
     private static readonly int IsMoving = Animator.StringToHash("isMoving");
     private static readonly int Dead = Animator.StringToHash("Death");
     private static readonly int Attacking = Animator.StringToHash("Attack");
@@ -73,6 +76,16 @@ public class PlayerMovement : MonoBehaviour
         if (Input.GetKeyUp(KeyCode.M))
         {
             SetCostume("RedKnight");
+        }
+        
+        if (Input.GetKeyUp(KeyCode.O))
+        {
+            playerXp.AddXp(2.5f);
+        }
+        
+        if (Input.GetKeyUp(KeyCode.P))
+        {
+            playerXp.RemoveXp(2.5f);
         }
 
         if (!Input.GetMouseButtonUp(0)) return;

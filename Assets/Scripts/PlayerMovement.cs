@@ -9,7 +9,6 @@ public class PlayerMovement : MonoBehaviour
 {
     [Header("Movement and Initial Position")]
     [SerializeField] private float moveSpeed = 3f;
-    [SerializeField] private GameObject changeMenu;
     [SerializeField] private float startX, startY, startZ;
     
     private static readonly int IsMoving = Animator.StringToHash("isMoving");
@@ -41,7 +40,6 @@ public class PlayerMovement : MonoBehaviour
 
     private void Awake()
     {
-        changeMenu.SetActive(false);
         _rb = GetComponent<Rigidbody2D>();
         _animator = GetComponent<Animator>();
         _spriteRenderer = GetComponent<SpriteRenderer>();

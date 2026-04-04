@@ -197,6 +197,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Loot
   itemSO: {fileID: 0}
-  sr: {fileID: 2206413268680790909}
+  sr: {fileID: 0}
   anim: {fileID: 4165934307999344939}
   quantity: 2

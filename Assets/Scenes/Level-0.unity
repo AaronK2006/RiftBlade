@@ -404,6 +404,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: NPC_Elder
       objectReference: {fileID: 0}
+    - target: {fileID: 5747369090054761211, guid: e57f09a898862e747999e0598e3b1535, type: 3}
+      propertyPath: m_TagString
+      value: Untagged
+      objectReference: {fileID: 0}
     - target: {fileID: 7233554368626542346, guid: e57f09a898862e747999e0598e3b1535, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.8137
@@ -1738,6 +1742,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Maid
       objectReference: {fileID: 0}
+    - target: {fileID: 3703433682089125474, guid: 5e6e09f11ca937648b58cb781ea9567d, type: 3}
+      propertyPath: m_TagString
+      value: NPC
+      objectReference: {fileID: 0}
     - target: {fileID: 4649971831662023599, guid: 5e6e09f11ca937648b58cb781ea9567d, type: 3}
       propertyPath: m_SortingLayer
       value: 7
@@ -1996,6 +2004,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3908525966662185643, guid: fd3b652af293fbd4aa1d1301e028d8bb, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 6.40625
+      objectReference: {fileID: 0}
     - target: {fileID: 4469813234197695364, guid: fd3b652af293fbd4aa1d1301e028d8bb, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -2080,6 +2092,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: HudCanvas
       objectReference: {fileID: 0}
+    - target: {fileID: 8236467531588357866, guid: fd3b652af293fbd4aa1d1301e028d8bb, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 8467082472036468271}
+    - target: {fileID: 8236467531588357866, guid: fd3b652af293fbd4aa1d1301e028d8bb, type: 3}
+      propertyPath: screenPrompt
+      value: 
+      objectReference: {fileID: 1706479996}
+    - target: {fileID: 8236467531588357866, guid: fd3b652af293fbd4aa1d1301e028d8bb, type: 3}
+      propertyPath: screenPromptText
+      value: 
+      objectReference: {fileID: 671356906}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -10365,10 +10389,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GreeterNPC
   interactionRadius: 4
-  screenPrompt: {fileID: 1706479996}
-  screenPromptText: {fileID: 671356906}
   worldBubble: {fileID: 619483533}
   worldBubbleText: {fileID: 1373072745}
+  HUDManager: {fileID: 385498841}
+  screenPrompt: Press E to greet
   message: Welcome to the village, stranger.
 --- !u!4 &1450755304 stripped
 Transform:
@@ -53197,6 +53221,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Lord
       objectReference: {fileID: 0}
+    - target: {fileID: 1317460548241761963, guid: eec7cfff50c0d7e4389060c267eae420, type: 3}
+      propertyPath: m_TagString
+      value: NPC
+      objectReference: {fileID: 0}
     - target: {fileID: 2207794089043781221, guid: eec7cfff50c0d7e4389060c267eae420, type: 3}
       propertyPath: Player
       value: 
@@ -53541,10 +53569,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GreeterNPC
   interactionRadius: 4
-  screenPrompt: {fileID: 1706479996}
-  screenPromptText: {fileID: 671356906}
   worldBubble: {fileID: 825673446}
   worldBubbleText: {fileID: 1397996484}
+  HUDManager: {fileID: 385498841}
+  screenPrompt: Press E to greet
   message: Nice day, isn't it?
 --- !u!1001 &2010356987
 PrefabInstance:
@@ -54323,7 +54351,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e221336d649204684b7a02164f458d9c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
-  moveSpeed: 3
+  moveSpeed: 4
   startX: 0
   startY: 0
   startZ: 0

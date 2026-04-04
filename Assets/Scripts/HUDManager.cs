@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -7,13 +8,20 @@ public class HUDManager : MonoBehaviour
     public Image hpBarImage;
     public Sprite[] hpBarFrames;
     [SerializeField] private PlayerMovement player;
+    
+    [Header("Screen Prompt")]
+    public GameObject screenPrompt;
+    public TextMeshProUGUI screenPromptText;
 
     private int maxHP = 7;
     public int currentHP = 7;
 
+    private GreeterNPC _currentOwner;
+
     void Start()
     {
         UpdateHP(currentHP);
+        HidePrompt(null);
     }
 
     void Update()
@@ -26,7 +34,7 @@ public class HUDManager : MonoBehaviour
         if (currentHP <= 0)
         {
             player.DeathTrigger();
-            resetHealth();
+            ResetHealth();
             
         }
     }
@@ -43,7 +51,30 @@ public class HUDManager : MonoBehaviour
         }
     }
 
-    private void resetHealth()
+    public void ShowPrompt(GreeterNPC owner, string promptText)
+    {
+        _currentOwner = owner;
+        screenPromptText.text = promptText;
+        screenPrompt.SetActive(true);
+    }
+
+    public void HidePrompt(GreeterNPC owner)
+    {
+        if (owner && _currentOwner != owner) return;
+
+        if (_currentOwner == owner || !owner)
+        {
+            _currentOwner = null;
+            screenPrompt.SetActive(false);
+        }
+    }
+
+    public bool IsOwner(GreeterNPC owner)
+    {
+        return _currentOwner == owner;
+    }
+
+    private void ResetHealth()
     {
         currentHP = maxHP;
         hpBarImage.sprite = hpBarFrames[0];

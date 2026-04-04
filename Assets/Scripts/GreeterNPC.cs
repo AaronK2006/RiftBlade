@@ -8,54 +8,55 @@ public class GreeterNPC : MonoBehaviour
     private bool hasGreeted = false;
     private bool bubbleShowing = false;
 
-    [Header("Screen Prompt")]
-    public GameObject screenPrompt;
-    public TextMeshProUGUI screenPromptText;
-
     [Header("World Bubble")]
     public GameObject worldBubble;
     public TextMeshProUGUI worldBubbleText;
+    
+    [Header("HUD Manager")]
+    public HUDManager HUDManager;
+    
+    [Header("Screen Prompt")]
+    public string screenPrompt;
 
     public string message = "Hey, how's it going?";
 
     void Start()
     {
+        Debug.Log("Start GreeterNPC on: ", this);
+        
         GameObject playerObj = GameObject.FindWithTag("Player");
+        Debug.Log(playerObj.name);
         if (playerObj != null)
             player = playerObj.transform;
-
-        screenPrompt.SetActive(false);
+        
         worldBubble.SetActive(false);
-
-        if (screenPromptText != null)
-            screenPromptText.text = "Press E to greet";
     }
 
     void Update()
     {
-        if (player == null || hasGreeted) return;
+        if (!player || hasGreeted) return;
 
         float distance = Vector2.Distance(transform.position, player.position);
-
         if (distance <= interactionRadius)
         {
             if (!bubbleShowing)
-				{
-					screenPromptText.text = "Press E to greet"; // set it here every frame
-					screenPrompt.SetActive(true);
-				}
+            {
+                HUDManager.ShowPrompt(this, screenPrompt);
+            }
 
             if (Input.GetKeyDown(KeyCode.E) && !bubbleShowing)
             {
                 bubbleShowing = true;
-                screenPrompt.SetActive(false);
-                worldBubble.SetActive(true);
+                HUDManager.HidePrompt(this);
+                
                 worldBubbleText.text = message;
+                worldBubble.SetActive(true);
+                
             }
         }
         else
         {
-            screenPrompt.SetActive(false);
+            HUDManager.HidePrompt(this);
             if (bubbleShowing)
             {
                 worldBubble.SetActive(false);

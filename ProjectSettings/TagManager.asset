@@ -8,6 +8,7 @@ TagManager:
   - EnemyAttackCollider
   - EnemyHitbox
   - PlayerHitbox
+  - NPC
   layers:
   - Default
   - TransparentFX

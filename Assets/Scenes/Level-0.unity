@@ -213,11 +213,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5126905750639556211, guid: cd68e5d58e7154d81ad59280da8018fa, type: 3}
       propertyPath: m_TagString
-      value: Player
+      value: Untagged
       objectReference: {fileID: 0}
     - target: {fileID: 7030556733352842739, guid: cd68e5d58e7154d81ad59280da8018fa, type: 3}
       propertyPath: m_TagString
-      value: Player
+      value: Untagged
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -259,7 +259,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 48.395, y: -39}
+  m_AnchoredPosition: {x: 48.39499, y: -39}
   m_SizeDelta: {x: -96.79, y: -46.68}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &117385315
@@ -400,9 +400,6 @@ PrefabInstance:
       addedObject: {fileID: 404605172}
     - targetCorrespondingSourceObject: {fileID: 2610506112373016642, guid: e57f09a898862e747999e0598e3b1535, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1403670686}
-    - targetCorrespondingSourceObject: {fileID: 2610506112373016642, guid: e57f09a898862e747999e0598e3b1535, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 1403670683}
   m_SourcePrefab: {fileID: 100100000, guid: e57f09a898862e747999e0598e3b1535, type: 3}
 --- !u!1 &236824194
@@ -494,7 +491,7 @@ Canvas:
   m_Enabled: 1
   serializedVersion: 3
   m_RenderMode: 2
-  m_Camera: {fileID: 0}
+  m_Camera: {fileID: 1718287095}
   m_PlaneDistance: 100
   m_PixelPerfect: 0
   m_ReceivesEvents: 1
@@ -902,7 +899,7 @@ Canvas:
   m_Enabled: 1
   serializedVersion: 3
   m_RenderMode: 2
-  m_Camera: {fileID: 0}
+  m_Camera: {fileID: 1718287095}
   m_PlaneDistance: 100
   m_PixelPerfect: 0
   m_ReceivesEvents: 1
@@ -1724,6 +1721,10 @@ PrefabInstance:
     - target: {fileID: 6635094415527900950, guid: 5e6e09f11ca937648b58cb781ea9567d, type: 3}
       propertyPath: Player
       value: 
+      objectReference: {fileID: 7354489039893867199}
+    - target: {fileID: 6635094415527900950, guid: 5e6e09f11ca937648b58cb781ea9567d, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1862,7 +1863,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 48.395, y: -39}
+  m_AnchoredPosition: {x: 48.39499, y: -39}
   m_SizeDelta: {x: -96.79, y: -46.68}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &619483535
@@ -7991,11 +7992,6 @@ PolygonCollider2D:
       - {x: -18.123955, y: -11.536967}
       - {x: -18.145899, y: -10.690959}
   m_UseDelaunayMesh: 1
---- !u!1 &1128446764 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 3896125319200460157, guid: cd68e5d58e7154d81ad59280da8018fa, type: 3}
-  m_PrefabInstance: {fileID: 7899436}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1164966639
 GameObject:
   m_ObjectHideFlags: 0
@@ -10267,24 +10263,6 @@ MonoBehaviour:
   moveSpeed: 1
   spriteRenderer: {fileID: 0}
   horizontalFacingThreshold: 0.02
---- !u!114 &1403670686
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1403670681}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 981850b8fec182d4db555e0a392f86b8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NPCInteraction
-  interactionRadius: 4
-  screenPrompt: {fileID: 0}
-  screenPromptText: {fileID: 0}
-  worldBubble: {fileID: 0}
-  worldBubbleText: {fileID: 0}
-  npcMovement: {fileID: 0}
 --- !u!1 &1450755298 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1317460548241761963, guid: eec7cfff50c0d7e4389060c267eae420, type: 3}
@@ -10303,8 +10281,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GreeterNPC
   interactionRadius: 4
-  screenPrompt: {fileID: 0}
-  screenPromptText: {fileID: 0}
+  screenPrompt: {fileID: 1706479996}
+  screenPromptText: {fileID: 671356906}
   worldBubble: {fileID: 619483533}
   worldBubbleText: {fileID: 1373072745}
   message: Welcome to the village, stranger.
@@ -52359,7 +52337,7 @@ Camera:
   far clip plane: 5000
   field of view: 40
   orthographic: 1
-  orthographic size: 5.890625
+  orthographic size: 10
   m_Depth: 0
   m_CullingMask:
     serializedVersion: 2
@@ -52505,7 +52483,7 @@ Canvas:
   m_Enabled: 1
   serializedVersion: 3
   m_RenderMode: 2
-  m_Camera: {fileID: 0}
+  m_Camera: {fileID: 1718287095}
   m_PlaneDistance: 100
   m_PixelPerfect: 0
   m_ReceivesEvents: 1
@@ -52761,7 +52739,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 0
-  orthographic size: 11
+  orthographic size: 7.734375
   m_Depth: 0
   m_CullingMask:
     serializedVersion: 2
@@ -53134,6 +53112,14 @@ PrefabInstance:
     - target: {fileID: 1317460548241761963, guid: eec7cfff50c0d7e4389060c267eae420, type: 3}
       propertyPath: m_Name
       value: Lord
+      objectReference: {fileID: 0}
+    - target: {fileID: 2207794089043781221, guid: eec7cfff50c0d7e4389060c267eae420, type: 3}
+      propertyPath: Player
+      value: 
+      objectReference: {fileID: 7354489039893867199}
+    - target: {fileID: 2207794089043781221, guid: eec7cfff50c0d7e4389060c267eae420, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4900505581442547253, guid: eec7cfff50c0d7e4389060c267eae420, type: 3}
       propertyPath: m_SortingLayer
@@ -54254,7 +54240,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   moveSpeed: 3
-  changeMenu: {fileID: 1128446764}
   startX: 0
   startY: 0
   startZ: 0

@@ -34,7 +34,12 @@ public class NPCInteraction : MonoBehaviour
 
     void Start()
     {
+        
         GameObject playerObj = GameObject.FindWithTag("Player");
+        if (playerObj == null)
+        {
+            Debug.Log("No Player Found");
+        }
         if (playerObj != null)
             player = playerObj.transform;
 
@@ -46,17 +51,21 @@ public class NPCInteraction : MonoBehaviour
 
         if (screenPromptText != null)
             screenPromptText.text = "Press E to continue";
+        
+        Debug.Log($"screenPrompt self={screenPrompt.activeSelf}, inHierarchy={screenPrompt.activeInHierarchy}", this);
+        Debug.Log($"worldBubble self={worldBubble.activeSelf}, inHierarchy={worldBubble.activeInHierarchy}", this);
     }
 
     void Update()
     {
-        if (player == null || hasSpoken) return;
-
+        if (!player || hasSpoken) return;
+        
         float distance = Vector2.Distance(transform.position, player.position);
         inRange = distance <= interactionRadius;
 
         if (inRange && !dialogueActive)
         {
+            
             ResumeDialogue(); // resume wherever we left off
         }
         else if (!inRange && dialogueActive)

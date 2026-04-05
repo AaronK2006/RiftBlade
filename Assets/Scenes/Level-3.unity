@@ -2668,6 +2668,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3908525966662185643, guid: fd3b652af293fbd4aa1d1301e028d8bb, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 6.406128
+      objectReference: {fileID: 0}
     - target: {fileID: 4469813234197695364, guid: fd3b652af293fbd4aa1d1301e028d8bb, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -9007,7 +9011,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 0
-  orthographic size: 11
+  orthographic size: 9.375
   m_Depth: 0
   m_CullingMask:
     serializedVersion: 2
@@ -393054,13 +393058,21 @@ PrefabInstance:
       propertyPath: m_Name
       value: Main Character
       objectReference: {fileID: 0}
+    - target: {fileID: 1636381393645120648, guid: 20dabf35391724ddf956c4711ff59e1c, type: 3}
+      propertyPath: startX
+      value: -45
+      objectReference: {fileID: 0}
+    - target: {fileID: 1636381393645120648, guid: 20dabf35391724ddf956c4711ff59e1c, type: 3}
+      propertyPath: startY
+      value: 46
+      objectReference: {fileID: 0}
     - target: {fileID: 8403028576039863277, guid: 20dabf35391724ddf956c4711ff59e1c, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: -45
       objectReference: {fileID: 0}
     - target: {fileID: 8403028576039863277, guid: 20dabf35391724ddf956c4711ff59e1c, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 46
       objectReference: {fileID: 0}
     - target: {fileID: 8403028576039863277, guid: 20dabf35391724ddf956c4711ff59e1c, type: 3}
       propertyPath: m_LocalPosition.z

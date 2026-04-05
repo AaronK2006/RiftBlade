@@ -10,6 +10,7 @@ public class ItemSO : ScriptableObject // information containers --> informatin 
     public Sprite icon; // 
 
     public bool isGold;
+    public bool isShard;
 
     [Header("Stats")] 
     public int currentHealth;

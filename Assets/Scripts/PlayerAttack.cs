@@ -1,0 +1,96 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class PlayerAttack : MonoBehaviour
+{
+    [Header("Attack Settings")]
+    [SerializeField] private float attackReach = 1.2f;
+    [SerializeField] private int attackDamage = 1;
+    [SerializeField] private float attackCooldown = 0.35f;
+    [SerializeField] private LayerMask enemyLayer;
+
+    [Header("Attack Origin")]
+    [SerializeField] private Transform attackPoint;
+    
+    [Header("Reference File")]
+    [SerializeField] private PlayerXP playerXp;
+
+    private float _scaledDefenseAmt;
+    private int _scaledAttackDamage;
+    
+    private Animator _animator;
+    private bool _isAttacking;
+    private readonly HashSet<Collider2D> _hitColliders = new();
+    
+    private static readonly int TriggerAttack = Animator.StringToHash("Attack");
+    private void Awake()
+    {
+        _animator = GetComponent<Animator>();
+    }
+    
+    void Update()
+    {
+        _scaledDefenseAmt = 1.2f * (playerXp.Level - 1);
+        _scaledAttackDamage = attackDamage * playerXp.Level;
+        if (Input.GetMouseButtonUp(0) && !_isAttacking)
+        {
+            StartCoroutine(AttackPattern());
+        }
+        
+        if (Input.GetKeyUp(KeyCode.O))
+        {
+            playerXp.AddXp(2.5f);
+        }
+        
+        if (Input.GetKeyUp(KeyCode.P))
+        {
+            playerXp.RemoveXp(2.5f);
+        }
+    }
+
+    private IEnumerator AttackPattern()
+    {
+        _isAttacking = true;
+        _hitColliders.Clear();
+        _animator.SetTrigger(TriggerAttack);
+        yield return new WaitForSeconds(attackCooldown);
+        
+        _isAttacking = false;
+    }
+
+    public void CheckForHits()
+    {
+        Debug.Log("Checking for hits");
+        var hits = Physics2D.OverlapCircleAll(attackPoint.position, attackReach, enemyLayer);
+
+        foreach (Collider2D hit2D in hits)
+        {
+            if (_hitColliders.Contains(hit2D))
+                continue;
+            _hitColliders.Add(hit2D);
+
+            var enemy = hit2D.GetComponentInParent<EnemyHealth>();
+            
+            if (enemy != null)
+            {
+                enemy.TakeDamage(_scaledAttackDamage);
+            }
+        }
+    }
+    
+    private void OnDrawGizmosSelected()
+    {
+
+        if (attackPoint != null)
+        {
+            Gizmos.color = Color.cyan;
+            Gizmos.DrawWireSphere(attackPoint.position, attackReach);
+        }
+    }
+
+    public void SetAttackReach(float value)
+    {
+        attackReach =  value;
+    }
+}

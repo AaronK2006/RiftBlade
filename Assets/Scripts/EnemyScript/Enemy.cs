@@ -1,26 +1,37 @@
 using UnityEngine;
 
-public abstract class Enemy : MonoBehaviour // Base class for all enemy types
+public abstract class Enemy : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public int health = 100;
+    protected Animator animator;
+    protected bool isDead = false;
+
+    protected void Start()
     {
-        
+        animator = GetComponent<Animator>();
     }
 
-    // Update is called once per frame
-    void Update()
+    public abstract void Move();
+    public abstract void Attack();
+
+    public virtual void TakeDamage(int damage)
     {
-        
+        if (isDead) return;
+
+        health -= damage;
+        Debug.Log(gameObject.name + " took " + damage + " damage. HP: " + health);
+
+        if (health <= 0)
+        {
+            Die();
+        }
     }
-    int health = 100;
-    public abstract void Move(); // How it'll move, to be implemented by derived classes
 
-
-    public abstract void TakeDamage(int damage); // Health management, to be implemented by derived classes
-    
-    public abstract void Die(); // What happens when the enemy dies, to be implemented by derived classes
-
-    public abstract void Attack(); // How it'll attack, to be implemented by derived classes
-
+    public virtual void Die()
+    {
+        isDead = true;
+        GetComponent<Collider2D>().enabled = false;
+        animator.SetTrigger("Death");
+        Destroy(gameObject, 2f);
+    }
 }

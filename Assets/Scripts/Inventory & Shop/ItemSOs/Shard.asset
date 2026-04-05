@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2f7fdeaa1202402b95058311474d1a1, type: 3}
+  m_Name: Shard
+  m_EditorClassIdentifier: Assembly-CSharp::ItemSO
+  itemName: Shard
+  itemDescription: The shards to be collected in level 1
+  icon: {fileID: -5954891257927086581, guid: 873e961e3e40a6043b0d5e0041ea5a29, type: 3}
+  isGold: 0
+  currentHealth: 0
+  maxHealth: 0
+  speed: 0
+  damage: 0
+  duration: 0

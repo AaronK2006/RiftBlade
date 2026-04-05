@@ -29,28 +29,43 @@ public class NPCInteraction : MonoBehaviour
     private bool dialogueActive = false;
     private bool hasStarted = false; // tracks if dialogue was ever opened
 
+    [Tooltip("If empty, resolved from this object or children in Start.")]
+    [SerializeField] private NPCMovement npcMovement;
+
     void Start()
     {
+        
         GameObject playerObj = GameObject.FindWithTag("Player");
+        if (playerObj == null)
+        {
+            Debug.Log("No Player Found");
+        }
         if (playerObj != null)
             player = playerObj.transform;
+
+        if (npcMovement == null)
+            npcMovement = GetComponent<NPCMovement>() ?? GetComponentInChildren<NPCMovement>(true);
 
         screenPrompt.SetActive(false);
         worldBubble.SetActive(false);
 
         if (screenPromptText != null)
             screenPromptText.text = "Press E to continue";
+        
+        Debug.Log($"screenPrompt self={screenPrompt.activeSelf}, inHierarchy={screenPrompt.activeInHierarchy}", this);
+        Debug.Log($"worldBubble self={worldBubble.activeSelf}, inHierarchy={worldBubble.activeInHierarchy}", this);
     }
 
     void Update()
     {
-        if (player == null || hasSpoken) return;
-
+        if (!player || hasSpoken) return;
+        
         float distance = Vector2.Distance(transform.position, player.position);
         inRange = distance <= interactionRadius;
 
         if (inRange && !dialogueActive)
         {
+            
             ResumeDialogue(); // resume wherever we left off
         }
         else if (!inRange && dialogueActive)
@@ -68,16 +83,16 @@ public class NPCInteraction : MonoBehaviour
     {
         dialogueActive = true;
         hasStarted = true;
+
         screenPromptText.text = "Press E to continue";
         screenPrompt.SetActive(true);
         worldBubble.SetActive(true);
-        worldBubbleText.text = dialogue[currentLine]; // shows current line, not reset to 0
+        worldBubbleText.text = dialogue[currentLine];
     }
 
     void PauseDialogue()
     {
         dialogueActive = false;
-        // currentLine is NOT reset — keeps progress
         screenPrompt.SetActive(false);
         worldBubble.SetActive(false);
     }
@@ -98,8 +113,11 @@ public class NPCInteraction : MonoBehaviour
     void EndDialogue()
     {
         dialogueActive = false;
-        hasSpoken = true; // only set here when fully finished
+        hasSpoken = true;
         screenPrompt.SetActive(false);
         worldBubble.SetActive(false);
+
+        if (npcMovement != null)
+            npcMovement.UnlockMovement();
     }
 }

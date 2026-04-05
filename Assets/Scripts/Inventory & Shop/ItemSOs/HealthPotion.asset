@@ -14,8 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemSO
   itemName: Health Potion
   itemDescription: heals player
-  icon: {fileID: 6813044644578335567, guid: 30ac39e6af170cc40a41c9639f3881f2, type: 3}
-  isGold: 0
+  icon: {fileID: -7145803516911324752, guid: 4391463b5adf38641bd317be6e630b9c, type: 3}
   currentHealth: 0
   maxHealth: 0
   speed: 0

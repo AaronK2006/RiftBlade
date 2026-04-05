@@ -26,8 +26,8 @@ Transform:
   m_GameObject: {fileID: 227165779187011564}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.01, y: 0.035, z: 0}
-  m_LocalScale: {x: 2, y: 2, z: 2}
+  m_LocalPosition: {x: 0.0675, y: 0.076, z: 0}
+  m_LocalScale: {x: 2.7182, y: 2.513, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2754497943936122951}
@@ -81,12 +81,12 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 5
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 6813044644578335567, guid: 30ac39e6af170cc40a41c9639f3881f2, type: 3}
+  m_Sprite: {fileID: -7145803516911324752, guid: 4391463b5adf38641bd317be6e630b9c, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 0.16, y: 0.16}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -197,6 +197,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Loot
   itemSO: {fileID: 0}
-  sr: {fileID: 0}
+  sr: {fileID: 2206413268680790909}
   anim: {fileID: 4165934307999344939}
   quantity: 2

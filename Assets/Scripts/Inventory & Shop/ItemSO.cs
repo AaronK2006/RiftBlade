@@ -6,12 +6,9 @@ using System.Collections.Generic;
 public class ItemSO : ScriptableObject // information containers --> informatin containrs holding data that we can then load into our prefabs
 {
     public string itemName;
-    public string itemDescription;
+    [TextArea] public string itemDescription;
     public Sprite icon; // 
-
-    public bool isGold;
-    public bool isShard;
-
+    
     [Header("Stats")] 
     public int currentHealth;
     public int maxHealth;

@@ -9,6 +9,9 @@ TagManager:
   - EnemyHitbox
   - PlayerHitbox
   - NPC
+  - GemBarrier
+  - Torch
+  - Gem
   layers:
   - Default
   - TransparentFX

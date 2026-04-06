@@ -232,6 +232,14 @@ public class PlayerMovement : MonoBehaviour
                 SceneManager.LoadScene("Level-4");
             }
         }
+
+        if (SceneManager.GetActiveScene().name == "Level-4")
+        {
+            if (other.CompareTag("Level4Portal"))
+            {
+                SceneManager.LoadScene("Level-5");
+            }
+        }
         if (!_level5TeleportActive || _activeLevel5Zones == null || _activeLevel5Zones.Count == 0)
             return;
 

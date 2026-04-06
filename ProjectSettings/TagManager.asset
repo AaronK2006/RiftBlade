@@ -9,6 +9,9 @@ TagManager:
   - EnemyHitbox
   - PlayerHitbox
   - NPC
+  - Level3InitialPortal
+  - Level3DestPortal
+  - Level3TransferPortal
   - GemBarrier
   - Torch
   - Gem
@@ -24,7 +27,7 @@ TagManager:
   - UI
   - Enemy
   - 
-  - 
+  - Post-Processing Volumes
   - 
   - 
   - 

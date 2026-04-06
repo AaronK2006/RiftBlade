@@ -3,23 +3,29 @@ using System.Collections;
 using System.Collections.Generic;
 
 [CreateAssetMenu(fileName = "New item")]
-public class ItemSO : ScriptableObject // information containers --> informatin containrs holding data that we can then load into our prefabs
+public class ItemSO : ScriptableObject
 {
     public string itemName;
     public string itemDescription;
-    public Sprite icon; // 
+    public Sprite icon;
 
     public bool isGold;
     public bool isShard;
 
-    [Header("Stats")] 
-    public int currentHealth;
+    [Header("Glow")] 
+    public bool glow;
+
+    [ColorUsage(true, true)] public Color glowColor = Color.white;
+    [Range(0f, 10f)] public float glowIntensity = 1f;
+    public float glowRadius = 1f;
+    
+    
+
+    [Header("Stats")] public int currentHealth;
     public int maxHealth;
     public int speed;
     public int damage;
 
-    [Header("For Temporary Items")] 
-    public float duration;
-
+    [Header("For Temporary Items")] public float duration;
 
 }

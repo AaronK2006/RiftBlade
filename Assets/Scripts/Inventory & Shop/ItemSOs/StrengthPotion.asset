@@ -16,8 +16,13 @@ MonoBehaviour:
   itemDescription: Potion gives player a temporary strenght increase
   icon: {fileID: 8176834993371747307, guid: 5874fb9eeb2e54f4da3df4ba1e36ae13, type: 3}
   isGold: 0
+  isShard: 0
+  glow: 1
+  glowColor: {r: 0.8962264, g: 0.47596487, b: 0.18178178, a: 1}
+  glowIntensity: 3.4
+  glowRadius: 0.3
   currentHealth: 0
   maxHealth: 0
   speed: 0
   damage: 10
-  duration: 10
+  duration: 0

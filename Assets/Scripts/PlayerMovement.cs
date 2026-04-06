@@ -1,23 +1,11 @@
 using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.Events;
-using UnityEngine.SceneManagement;
 
 [RequireComponent(typeof(Rigidbody2D))]
 public class PlayerMovement : MonoBehaviour
 {
-    [Header("Movement and Initial Position")]
     [SerializeField] private float moveSpeed = 3f;
     [SerializeField] private float startX, startY, startZ;
-
-    [Header("Level-5 time rift (only runs in this scene)")]
-    [SerializeField] private string level5SceneName = "Level-5";
-    [Tooltip("Seconds per sub-level before forcing teleport to the next (5 min = 300).")]
-    [SerializeField] private float subLevelTimeLimitSeconds = 300f;
-    [Tooltip("Order = visit order 1→2→3→4. Gem tag must match a Tag on the gem collider (e.g. gem1).")]
-    [SerializeField] private Level5SubZone[] level5Zones = new Level5SubZone[4];
-    [SerializeField] private UnityEvent onAllGemsCollected;
 
     private static readonly int IsMoving = Animator.StringToHash("isMoving");
     private static readonly int Dead = Animator.StringToHash("Death");
@@ -41,10 +29,7 @@ public class PlayerMovement : MonoBehaviour
 
     private Color _initialColor;
 
-    private List<Level5SubZone> _activeLevel5Zones;
-    private int _currentLevel5Index;
-    private float _level5TimerRemaining;
-    private bool _level5TeleportActive;
+    public float SpawnZ => startZ;
 
     public SpriteRenderer GetSpriteRenderer()
     {
@@ -58,32 +43,14 @@ public class PlayerMovement : MonoBehaviour
         _spriteRenderer = GetComponent<SpriteRenderer>();
         _startPosition = new Vector3(startX, startY, startZ);
 
-        if (IsLevel5Scene() && level5Zones != null && level5Zones.Length > 0)
-        {
-            Vector2 p = level5Zones[0].teleportPosition;
-            transform.position = new Vector3(p.x, p.y, startZ);
-        }
+        Level5 l5 = GetComponent<Level5>() ?? GetComponentInChildren<Level5>(true);
+        if (l5 != null && l5.enabled && l5.AppliesToCurrentScene())
+            transform.position = l5.GetRiftStartPosition(startZ);
         else
             transform.position = _startPosition;
 
         _cam = Camera.main;
         _initialColor = _spriteRenderer.color;
-    }
-
-    private void Start()
-    {
-        if (!IsLevel5Scene() || level5Zones == null || level5Zones.Length == 0)
-            return;
-
-        _activeLevel5Zones = new List<Level5SubZone>(level5Zones);
-        _currentLevel5Index = 0;
-        _level5TimerRemaining = subLevelTimeLimitSeconds;
-        _level5TeleportActive = true;
-    }
-
-    private bool IsLevel5Scene()
-    {
-        return SceneManager.GetActiveScene().name == level5SceneName;
     }
 
     private void Update()
@@ -112,13 +79,6 @@ public class PlayerMovement : MonoBehaviour
         if (Input.GetKeyUp(KeyCode.M))
         {
             SetCostume("RedKnight");
-        }
-
-        if (_level5TeleportActive && _activeLevel5Zones != null && _activeLevel5Zones.Count > 0)
-        {
-            _level5TimerRemaining -= Time.deltaTime;
-            if (_level5TimerRemaining <= 0f)
-                Level5_OnTimeExpired();
         }
 
         if (!Input.GetMouseButtonUp(0)) return;
@@ -199,80 +159,5 @@ public class PlayerMovement : MonoBehaviour
     {
         var currentColor = _spriteRenderer.color;
         _spriteRenderer.color = currentColor == Color.white ? _initialColor : Color.white;
-    }
-
-    private void OnTriggerEnter2D(Collider2D other)
-    {
-        if (!_level5TeleportActive || _activeLevel5Zones == null || _activeLevel5Zones.Count == 0)
-            return;
-
-        for (int i = 0; i < _activeLevel5Zones.Count; i++)
-        {
-            string tag = _activeLevel5Zones[i].gemTag;
-            if (string.IsNullOrEmpty(tag))
-                continue;
-            if (!other.CompareTag(tag))
-                continue;
-
-            Level5_OnGemCollected(i, other.gameObject);
-            return;
-        }
-    }
-
-    private void Level5_OnTimeExpired()
-    {
-        if (_activeLevel5Zones == null || _activeLevel5Zones.Count == 0)
-            return;
-
-        Level5SubZone leftZone = _activeLevel5Zones[_currentLevel5Index];
-        leftZone.onForcedToNextSubLevelResetThisZone?.Invoke();
-
-        _currentLevel5Index = (_currentLevel5Index + 1) % _activeLevel5Zones.Count;
-        Level5_MovePlayerToCurrentZone(clearVelocity: true);
-        _level5TimerRemaining = subLevelTimeLimitSeconds;
-    }
-
-    private void Level5_OnGemCollected(int indexInActiveList, GameObject gemObject)
-    {
-        Destroy(gemObject);
-
-        bool wasCurrent = indexInActiveList == _currentLevel5Index;
-        _activeLevel5Zones.RemoveAt(indexInActiveList);
-
-        if (_activeLevel5Zones.Count == 0)
-        {
-            _level5TeleportActive = false;
-            onAllGemsCollected?.Invoke();
-            return;
-        }
-
-        if (indexInActiveList < _currentLevel5Index)
-            _currentLevel5Index--;
-
-        if (wasCurrent)
-        {
-            _currentLevel5Index = Mathf.Clamp(_currentLevel5Index, 0, _activeLevel5Zones.Count - 1);
-            Level5_MovePlayerToCurrentZone(clearVelocity: true);
-        }
-
-        _level5TimerRemaining = subLevelTimeLimitSeconds;
-    }
-
-    private void Level5_MovePlayerToCurrentZone(bool clearVelocity)
-    {
-        Vector2 p = _activeLevel5Zones[_currentLevel5Index].teleportPosition;
-        transform.position = new Vector3(p.x, p.y, startZ);
-        if (clearVelocity)
-            _rb.linearVelocity = Vector2.zero;
-    }
-
-    [System.Serializable]
-    public class Level5SubZone
-    {
-        public Vector2 teleportPosition;
-        [Tooltip("Tag on the gem's GameObject (create tags gem1, gem2, … in Tag Manager).")]
-        public string gemTag = "gem1";
-        [Tooltip("Optional: wire spawners / enemies under this sub-level to reset when time runs out and the player is forced to the next zone.")]
-        public UnityEvent onForcedToNextSubLevelResetThisZone;
     }
 }

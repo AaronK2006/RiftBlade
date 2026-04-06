@@ -57,8 +57,11 @@ public class PlayerMovement : MonoBehaviour
         _animator = GetComponent<Animator>();
         _spriteRenderer = GetComponent<SpriteRenderer>();
         _startPosition = new Vector3(startX, startY, startZ);
-
-        if (IsLevel5Scene() && level5Zones != null && level5Zones.Length > 0)
+        if (SceneManager.GetActiveScene().name == "Level-3")
+        {
+            transform.position = _startPosition;
+        }
+        else if (IsLevel5Scene() && level5Zones != null && level5Zones.Length > 0)
         {
             Vector2 p = level5Zones[0].teleportPosition;
             transform.position = new Vector3(p.x, p.y, startZ);
@@ -68,6 +71,7 @@ public class PlayerMovement : MonoBehaviour
 
         _cam = Camera.main;
         _initialColor = _spriteRenderer.color;
+        Debug.Log("player position after Awake = " + transform.position);
     }
 
     private void Start()
@@ -203,6 +207,19 @@ public class PlayerMovement : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
+        if (SceneManager.GetActiveScene().name == "Level-3")
+        {
+            if (other.CompareTag("Level3InitialPortal"))
+            {
+                transform.position = new Vector3(23f, 1f, transform.position.z);
+            }else if (other.CompareTag("Level3DestPortal"))
+            {
+                transform.position = new Vector3(18f, -15f, transform.position.z);
+            }else if (other.CompareTag("Level3TransferPortal"))
+            {
+                SceneManager.LoadScene("Level-4");
+            }
+        }
         if (!_level5TeleportActive || _activeLevel5Zones == null || _activeLevel5Zones.Count == 0)
             return;
 

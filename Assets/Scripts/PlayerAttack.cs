@@ -33,7 +33,7 @@ public class PlayerAttack : MonoBehaviour
     {
         _scaledDefenseAmt = 1.2f * (playerXp.Level - 1);
         _scaledAttackDamage = attackDamage * playerXp.Level;
-        if (Input.GetMouseButtonUp(0) && !_isAttacking)
+        if (Input.GetMouseButtonUp(0) && !_isAttacking && Time.timeScale != 0f)
         {
             StartCoroutine(AttackPattern());
         }

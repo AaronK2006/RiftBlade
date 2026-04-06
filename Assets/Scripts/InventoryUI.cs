@@ -3,7 +3,7 @@ using UnityEngine;
 public class InventoryUI : MonoBehaviour
 {
     public GameObject inventoryPanel;
-    private bool isOpen = false;
+    public static bool isOpen = false;
     
 
     void Start()
@@ -29,11 +29,13 @@ public class InventoryUI : MonoBehaviour
     {
         isOpen = true;
         inventoryPanel.SetActive(true);
+        Time.timeScale = 0;
     }
 
     void CloseInventory()
     {
         isOpen = false;
         inventoryPanel.SetActive(false);
+        Time.timeScale = 1;
     }
 }

@@ -45,7 +45,16 @@ public class InventoryManager : MonoBehaviour
             }
         }
     }
+    
+    public void UseItem(InventorySlot slot)
+    {
+        if (slot.itemSO != null && slot.quantity >= 0)
+        {
+            Debug.Log("Attempting to use:" + slot.itemSO.itemName);
+        }
+    }
 }
+
 
 
     

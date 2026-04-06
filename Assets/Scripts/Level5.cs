@@ -176,11 +176,21 @@ public class Level5 : MonoBehaviour
         float z = pm != null ? pm.SpawnZ : moveTarget.position.z;
 
         Vector2 p = _activeZones[_currentIndex].teleportPosition;
-        moveTarget.position = new Vector3(p.x, p.y, z);
-
         Rigidbody2D body = pm != null ? pm.GetComponent<Rigidbody2D>() : _rb;
-        if (clearVelocity && body != null)
-            body.linearVelocity = Vector2.zero;
+
+        // Teleport must update the Rigidbody2D, not only the transform, or physics/gravity/collisions pull the body (e.g. down to ground tiles).
+        if (body != null)
+        {
+            body.position = p;
+            if (clearVelocity)
+            {
+                body.linearVelocity = Vector2.zero;
+                body.angularVelocity = 0f;
+            }
+        }
+
+        moveTarget.position = new Vector3(p.x, p.y, z);
+        Physics2D.SyncTransforms();
     }
 
     [System.Serializable]

@@ -16,6 +16,11 @@ MonoBehaviour:
   itemDescription: The sword collected once completing level 1
   icon: {fileID: -8724900023555864348, guid: 7dd528bb57938ff45ba410a9a26cc329, type: 3}
   isGold: 0
+  isShard: 0
+  glow: 1
+  glowColor: {r: 0.7735849, g: 0.34727645, b: 0.054734774, a: 1}
+  glowIntensity: 3.15
+  glowRadius: 1
   currentHealth: 0
   maxHealth: 0
   speed: 0

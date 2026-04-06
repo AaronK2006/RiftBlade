@@ -13,11 +13,16 @@ public class InventoryUI : MonoBehaviour
 
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Tab))
+        if (Input.GetKey(KeyCode.LeftShift))
         {
-            if (isOpen) CloseInventory();
-            else OpenInventory();
+            OpenInventory();
         }
+
+        if (Input.GetKeyUp(KeyCode.LeftShift))
+        {
+            CloseInventory();
+        }
+        
     }
 
     void OpenInventory()

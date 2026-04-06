@@ -16,6 +16,11 @@ MonoBehaviour:
   itemDescription: The shards to be collected in level 1
   icon: {fileID: -5954891257927086581, guid: 873e961e3e40a6043b0d5e0041ea5a29, type: 3}
   isGold: 0
+  isShard: 0
+  glow: 1
+  glowColor: {r: 0.16264686, g: 0.8018868, b: 0.7505541, a: 1}
+  glowIntensity: 3.25
+  glowRadius: 0.5
   currentHealth: 0
   maxHealth: 0
   speed: 0

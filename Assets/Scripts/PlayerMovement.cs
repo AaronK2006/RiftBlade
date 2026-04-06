@@ -18,6 +18,8 @@ public class PlayerMovement : MonoBehaviour
     [Tooltip("Order = visit order 1→2→3→4. Gem tag must match a Tag on the gem collider (e.g. gem1).")]
     [SerializeField] private Level5SubZone[] level5Zones = new Level5SubZone[4];
     [SerializeField] private UnityEvent onAllGemsCollected;
+    
+    public float SpawnZ => startZ;
 
     private static readonly int IsMoving = Animator.StringToHash("isMoving");
     private static readonly int Dead = Animator.StringToHash("Death");

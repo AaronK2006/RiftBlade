@@ -4,12 +4,12 @@ using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.SceneManagement;
 
-// Time rift + gem pickup (same trigger idea as TorchNBarrier: walk up transforms for zone gemTag, remove list row, destroy).
+// Time rift + gem pickup (TorchNBarrier-style triggers + forwarders). p3 is final destination only (no zone, no gem).
 [RequireComponent(typeof(Rigidbody2D))]
 public class Level5 : MonoBehaviour
 {
     [SerializeField] private string level5SceneName = "Level-5";
-    [SerializeField] private float subLevelTimeLimitSeconds = 300f;
+    public float subLevelTimeLimitSeconds = 300f;
     public Vector2 p0 = new Vector2(19f, 45f);
     public Vector2 p1 = new Vector2(40f, 40f);
     public Vector2 p2 = new Vector2(0f, 0f);
@@ -111,9 +111,9 @@ public class Level5 : MonoBehaviour
 
     private SubZone[] BuildZonesFromPositions()
     {
-        Vector2[] positions = { p0, p1, p2, p3 };
-        var zones = new SubZone[4];
-        for (int i = 0; i < 4; i++)
+        Vector2[] positions = { p0, p1, p2 };
+        var zones = new SubZone[3];
+        for (int i = 0; i < 3; i++)
         {
             string tag = "gem" + (i + 1);
             if (level5GemTags != null && level5GemTags.Length > i && !string.IsNullOrEmpty(level5GemTags[i]))
@@ -134,25 +134,34 @@ public class Level5 : MonoBehaviour
 
     private void RemoveZoneAtIndex(int indexInActiveList)
     {
-        bool wasCurrent = indexInActiveList == _currentIndex;
         _activeZones.RemoveAt(indexInActiveList);
 
         if (_activeZones.Count == 0)
         {
             _teleportActive = false;
+
+            PlayerMovement pm = GetComponent<PlayerMovement>() ?? GetComponentInParent<PlayerMovement>();
+            Transform moveTarget = pm != null ? pm.transform : transform;
+            float z = pm != null ? pm.SpawnZ : moveTarget.position.z;
+            Vector2 p = p3;
+            Rigidbody2D body = pm != null ? pm.GetComponent<Rigidbody2D>() : _rb;
+
+            if (body != null)
+            {
+                body.position = p;
+                body.linearVelocity = Vector2.zero;
+                body.angularVelocity = 0f;
+            }
+
+            moveTarget.position = new Vector3(p.x, p.y, z);
+            Physics2D.SyncTransforms();
+
             onAllGemsCollected?.Invoke();
             return;
         }
 
-        if (indexInActiveList < _currentIndex)
-            _currentIndex--;
-
-        if (wasCurrent)
-        {
-            _currentIndex = Mathf.Clamp(_currentIndex, 0, _activeZones.Count - 1);
-            MovePlayerToCurrentZone(true);
-        }
-
+        _currentIndex = 0;
+        MovePlayerToCurrentZone(true);
         _timerRemaining = subLevelTimeLimitSeconds;
     }
 

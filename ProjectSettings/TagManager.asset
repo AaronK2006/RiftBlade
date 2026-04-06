@@ -12,6 +12,9 @@ TagManager:
   - GemBarrier
   - Torch
   - Gem
+  - gem2
+  - gem3
+  - gem1
   layers:
   - Default
   - TransparentFX

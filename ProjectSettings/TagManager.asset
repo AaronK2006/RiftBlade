@@ -18,6 +18,7 @@ TagManager:
   - gem2
   - gem3
   - gem1
+  - Level2Portal
   layers:
   - Default
   - TransparentFX

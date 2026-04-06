@@ -212,6 +212,13 @@ public class PlayerMovement : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
+        if (SceneManager.GetActiveScene().name == "Level-1")
+        {
+            if (other.CompareTag("Level2Portal"))
+            {
+                SceneManager.LoadScene("Level-2");
+            }
+        }
         if (SceneManager.GetActiveScene().name == "Level-3")
         {
             if (other.CompareTag("Level3InitialPortal"))

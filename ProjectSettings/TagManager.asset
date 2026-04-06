@@ -9,12 +9,17 @@ TagManager:
   - EnemyHitbox
   - PlayerHitbox
   - NPC
+  - Level3InitialPortal
+  - Level3DestPortal
+  - Level3TransferPortal
   - GemBarrier
   - Torch
   - Gem
   - gem2
   - gem3
   - gem1
+  - Level2Portal
+  - Level4Portal
   layers:
   - Default
   - TransparentFX

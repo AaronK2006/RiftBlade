@@ -2122,8 +2122,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Nice day, isn't it?
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 3fcce0687fb417d4098ad7886f80c6c6, type: 2}
-  m_sharedMaterial: {fileID: 1613415081605463792, guid: 3fcce0687fb417d4098ad7886f80c6c6, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 57293fb32610e47c6b299e78c3ccffb5, type: 2}
+  m_sharedMaterial: {fileID: 8420855451640996527, guid: 57293fb32610e47c6b299e78c3ccffb5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -3546,32 +3546,6 @@ MonoBehaviour:
   startX: 0
   startY: 0
   startZ: 0
-  level5SceneName: Level-5
-  subLevelTimeLimitSeconds: 300
-  level5Zones:
-  - teleportPosition: {x: 0, y: 0}
-    gemTag: gem1
-    onForcedToNextSubLevelResetThisZone:
-      m_PersistentCalls:
-        m_Calls: []
-  - teleportPosition: {x: 0, y: 0}
-    gemTag: gem1
-    onForcedToNextSubLevelResetThisZone:
-      m_PersistentCalls:
-        m_Calls: []
-  - teleportPosition: {x: 0, y: 0}
-    gemTag: gem1
-    onForcedToNextSubLevelResetThisZone:
-      m_PersistentCalls:
-        m_Calls: []
-  - teleportPosition: {x: 0, y: 0}
-    gemTag: gem1
-    onForcedToNextSubLevelResetThisZone:
-      m_PersistentCalls:
-        m_Calls: []
-  onAllGemsCollected:
-    m_PersistentCalls:
-      m_Calls: []
 --- !u!61 &1101597535
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -4356,6 +4330,38 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 810885660227109802, guid: fd3b652af293fbd4aa1d1301e028d8bb, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+    - target: {fileID: 810885660227109802, guid: fd3b652af293fbd4aa1d1301e028d8bb, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+    - target: {fileID: 2407346122512243365, guid: fd3b652af293fbd4aa1d1301e028d8bb, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+    - target: {fileID: 2407346122512243365, guid: fd3b652af293fbd4aa1d1301e028d8bb, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+    - target: {fileID: 2436730474688358857, guid: fd3b652af293fbd4aa1d1301e028d8bb, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+    - target: {fileID: 2436730474688358857, guid: fd3b652af293fbd4aa1d1301e028d8bb, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+    - target: {fileID: 3734563503657310603, guid: fd3b652af293fbd4aa1d1301e028d8bb, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+    - target: {fileID: 3734563503657310603, guid: fd3b652af293fbd4aa1d1301e028d8bb, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
     - target: {fileID: 3908525966662185643, guid: fd3b652af293fbd4aa1d1301e028d8bb, type: 3}
       propertyPath: m_AnchoredPosition.x
       value: 6.406128
@@ -47422,8 +47428,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Nice day, isn't it?
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 3fcce0687fb417d4098ad7886f80c6c6, type: 2}
-  m_sharedMaterial: {fileID: 1613415081605463792, guid: 3fcce0687fb417d4098ad7886f80c6c6, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 57293fb32610e47c6b299e78c3ccffb5, type: 2}
+  m_sharedMaterial: {fileID: 8420855451640996527, guid: 57293fb32610e47c6b299e78c3ccffb5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []

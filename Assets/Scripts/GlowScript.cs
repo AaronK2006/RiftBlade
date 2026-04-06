@@ -1,32 +1,46 @@
+using System;
 using UnityEngine;
 using UnityEngine.Rendering.Universal;
 
+[ExecuteAlways]
 public class GlowScript : MonoBehaviour
-{   
-    
+{
+
     public Light2D _light;
-    private bool isPowered = false;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+
+
+    private void Awake()
     {
-        _light.enabled = false;
+        ApplyGlow();
     }
 
-    // Update is called once per frame
-    void Update()
-    {   
-        //Temp Glow using key toggle
-        if (Input.GetKey(KeyCode.RightAlt))
+    private void OnValidate()
+    {
+        ApplyGlow();
+    }
+
+    public void ApplyGlow()
+    {
+        Loot loot = GetComponentInParent<Loot>();
+        if (loot == null || loot.itemSO == null || _light == null) return;
+
+        ItemSO itemSO = loot.itemSO;
+
+        if (itemSO.glow)
+
         {
-            if (isPowered)
-            {
-                _light.enabled = false;
-                isPowered = false;
-            }else
-            {
-                _light.enabled = true;
-                isPowered = true;
-            }
+            _light.enabled = true;
+            _light.color = itemSO.glowColor;
+            _light.intensity = itemSO.glowIntensity;
+            _light.pointLightOuterRadius = itemSO.glowRadius;
+        }
+        else
+        {
+            _light.enabled = false;
         }
     }
 }
+
+
+   
+

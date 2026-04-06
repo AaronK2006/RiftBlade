@@ -10,6 +10,7 @@ public class InventoryManager : MonoBehaviour
     //the [] makes this inot a dropdown menu that can hold ALL OUR SLOTS
     private void Start()
     {
+        Debug.Log("Inventory Manager start ran");
         foreach (var slot in itemSlots)
         {
             slot.UpdateUI();
@@ -17,6 +18,7 @@ public class InventoryManager : MonoBehaviour
     }
     private void OnEnable() // subscribe and let the loot know we're listening
     {
+        Debug.Log("Inventory Manager subscribed");
         Loot.OnItemLooted += AddItem; // lets 
     }
 
@@ -27,14 +29,19 @@ public class InventoryManager : MonoBehaviour
 
     public void AddItem(ItemSO itemSO, int quantity)
     {
+        Debug.Log("AddItem Called");
         foreach (var slot in itemSlots)
         {
-            if (slot.itemSO = null)
+            if (slot.itemSO == null)
             {
                 slot.itemSO = itemSO;
                 slot.quantity = quantity;
                 slot.UpdateUI();
                 return; // ending the loop
+            }
+            else
+            {
+                
             }
         }
     }

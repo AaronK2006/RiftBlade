@@ -1222,8 +1222,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 48.395, y: -85.22}
-  m_SizeDelta: {x: -96.79, y: -139.11}
+  m_AnchoredPosition: {x: 43.72, y: -63.41}
+  m_SizeDelta: {x: -87.44, y: -95.5}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &382057485
 MonoBehaviour:
@@ -1710,17 +1710,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 461c2dd1643726144b310942f37a8227, type: 3}
---- !u!114 &522327069 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 8236467531588357866, guid: fd3b652af293fbd4aa1d1301e028d8bb, type: 3}
-  m_PrefabInstance: {fileID: 1176765215}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6ac3aa82ffa39374498fa399f38f7e8b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HUDManager
 --- !u!1 &608764758
 GameObject:
   m_ObjectHideFlags: 0
@@ -2120,7 +2109,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Nice day, isn't it?
+  m_text: "I can't move\u2026 time itself has me trapped\u2026"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 57293fb32610e47c6b299e78c3ccffb5, type: 2}
   m_sharedMaterial: {fileID: 8420855451640996527, guid: 57293fb32610e47c6b299e78c3ccffb5, type: 2}
@@ -2216,7 +2205,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.000010252, y: 3.8}
+  m_AnchoredPosition: {x: -0.000010252, y: 10}
   m_SizeDelta: {x: 230.01, y: 108.97}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1001 &681876778
@@ -3368,8 +3357,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 48.395, y: -85.22}
-  m_SizeDelta: {x: -96.79, y: -139.11}
+  m_AnchoredPosition: {x: 46.55, y: -59.46}
+  m_SizeDelta: {x: -93.11, y: -87.58}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1019579754
 MonoBehaviour:
@@ -3546,6 +3535,32 @@ MonoBehaviour:
   startX: 0
   startY: 0
   startZ: 0
+  level5SceneName: Level-5
+  subLevelTimeLimitSeconds: 300
+  level5Zones:
+  - teleportPosition: {x: 0, y: 0}
+    gemTag: gem1
+    onForcedToNextSubLevelResetThisZone:
+      m_PersistentCalls:
+        m_Calls: []
+  - teleportPosition: {x: 0, y: 0}
+    gemTag: gem1
+    onForcedToNextSubLevelResetThisZone:
+      m_PersistentCalls:
+        m_Calls: []
+  - teleportPosition: {x: 0, y: 0}
+    gemTag: gem1
+    onForcedToNextSubLevelResetThisZone:
+      m_PersistentCalls:
+        m_Calls: []
+  - teleportPosition: {x: 0, y: 0}
+    gemTag: gem1
+    onForcedToNextSubLevelResetThisZone:
+      m_PersistentCalls:
+        m_Calls: []
+  onAllGemsCollected:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!61 &1101597535
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -4347,13 +4362,21 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
     - target: {fileID: 2436730474688358857, guid: fd3b652af293fbd4aa1d1301e028d8bb, type: 3}
+      propertyPath: m_text
+      value: 'Objective: Find & Defeat the Chronomancer'
+      objectReference: {fileID: 0}
+    - target: {fileID: 2436730474688358857, guid: fd3b652af293fbd4aa1d1301e028d8bb, type: 3}
       propertyPath: m_fontAsset
       value: 
-      objectReference: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+      objectReference: {fileID: 11400000, guid: 0aefa14e1388ef34da45f53a22b545cf, type: 2}
     - target: {fileID: 2436730474688358857, guid: fd3b652af293fbd4aa1d1301e028d8bb, type: 3}
       propertyPath: m_sharedMaterial
       value: 
-      objectReference: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+      objectReference: {fileID: 4230728595960228917, guid: 0aefa14e1388ef34da45f53a22b545cf, type: 2}
+    - target: {fileID: 2436730474688358857, guid: fd3b652af293fbd4aa1d1301e028d8bb, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3734563503657310603, guid: fd3b652af293fbd4aa1d1301e028d8bb, type: 3}
       propertyPath: m_fontAsset
       value: 
@@ -4470,6 +4493,18 @@ PrefabInstance:
       propertyPath: screenPromptText
       value: 
       objectReference: {fileID: 1452915465}
+    - target: {fileID: 8242093040892101174, guid: fd3b652af293fbd4aa1d1301e028d8bb, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 652.3135
+      objectReference: {fileID: 0}
+    - target: {fileID: 8242093040892101174, guid: fd3b652af293fbd4aa1d1301e028d8bb, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -326.1568
+      objectReference: {fileID: 0}
+    - target: {fileID: 8250380590060866213, guid: fd3b652af293fbd4aa1d1301e028d8bb, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -330.9
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -47426,7 +47461,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Nice day, isn't it?
+  m_text: "The Chronomancer\u2026 he's stopped everything\u2026"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 57293fb32610e47c6b299e78c3ccffb5, type: 2}
   m_sharedMaterial: {fileID: 8420855451640996527, guid: 57293fb32610e47c6b299e78c3ccffb5, type: 2}
@@ -47522,7 +47557,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.000010252, y: 3.8}
+  m_AnchoredPosition: {x: -0.000010252, y: 12.1}
   m_SizeDelta: {x: 230.01, y: 108.97}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1001 &1505035285
@@ -47851,7 +47886,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1592849009}
   - component: {fileID: 1592849008}
-  - component: {fileID: 1592849007}
   m_Layer: 0
   m_Name: Worker_SpriteSheet_24
   m_TagString: Untagged
@@ -47859,24 +47893,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1592849007
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1592849006}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 292d49445c742d248998c5abe0c9a6ba, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GreeterNPC
-  interactionRadius: 4
-  worldBubble: {fileID: 1019579752}
-  worldBubbleText: {fileID: 1499123352}
-  HUDManager: {fileID: 522327069}
-  screenPrompt: Press E to greet
-  message: "The Chronomancer\u2026 he's stopped everything\u2026"
 --- !u!212 &1592849008
 SpriteRenderer:
   serializedVersion: 2
@@ -48980,6 +48996,115 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 46d398694846ee84baf27b748adba068, type: 3}
+--- !u!1 &1977794341
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1977794344}
+  - component: {fileID: 1977794343}
+  - component: {fileID: 1977794342}
+  m_Layer: 0
+  m_Name: ShadowWorld
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1977794342
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1977794341}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31a19414c41e5ae4aae2af33fee712f6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_ShowMaskGraphic: 1
+--- !u!212 &1977794343
+SpriteRenderer:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1977794341}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: -2133393745
+  m_SortingLayer: 8
+  m_SortingOrder: 999
+  m_MaskInteraction: 2
+  m_Sprite: {fileID: 10911, guid: 0000000000000000f000000000000000, type: 0}
+  m_Color: {r: 0.06706122, g: 0.028880388, b: 0.103773594, a: 0.56078434}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 0.16, y: 0.16}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
+--- !u!224 &1977794344
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1977794341}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: -0.1188}
+  m_LocalScale: {x: 1400, y: 800, z: 391.20407}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 14.5, y: 5.9}
+  m_SizeDelta: {x: 0, y: 0.1984}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1996748326
 GameObject:
   m_ObjectHideFlags: 0
@@ -49178,7 +49303,6 @@ GameObject:
   m_Component:
   - component: {fileID: 2026649541}
   - component: {fileID: 2026649540}
-  - component: {fileID: 2026649542}
   m_Layer: 0
   m_Name: Blacksmith_SpriteSheet_13
   m_TagString: Untagged
@@ -49261,24 +49385,6 @@ Transform:
   - {fileID: 920556329}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &2026649542
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2026649539}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 292d49445c742d248998c5abe0c9a6ba, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GreeterNPC
-  interactionRadius: 4
-  worldBubble: {fileID: 382057483}
-  worldBubbleText: {fileID: 678582910}
-  HUDManager: {fileID: 522327069}
-  screenPrompt: Press E to greet.
-  message: "I can't move\u2026 time itself has me trapped\u2026"
 --- !u!1001 &2065776205
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -49424,8 +49530,16 @@ PrefabInstance:
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 774457320688501271, guid: 2684c97a01dd53f418644e540e1f152a, type: 3}
+      propertyPath: m_SortingLayer
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 774457320688501271, guid: 2684c97a01dd53f418644e540e1f152a, type: 3}
       propertyPath: m_SortingOrder
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 774457320688501271, guid: 2684c97a01dd53f418644e540e1f152a, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -2133393745
       objectReference: {fileID: 0}
     - target: {fileID: 802446254729502845, guid: 2684c97a01dd53f418644e540e1f152a, type: 3}
       propertyPath: m_SortingOrder
@@ -49528,8 +49642,16 @@ PrefabInstance:
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 6983620843733006870, guid: 2684c97a01dd53f418644e540e1f152a, type: 3}
+      propertyPath: m_SortingLayer
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 6983620843733006870, guid: 2684c97a01dd53f418644e540e1f152a, type: 3}
       propertyPath: m_SortingOrder
-      value: 4
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 6983620843733006870, guid: 2684c97a01dd53f418644e540e1f152a, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -2133393745
       objectReference: {fileID: 0}
     - target: {fileID: 6984579898009405254, guid: 2684c97a01dd53f418644e540e1f152a, type: 3}
       propertyPath: m_SortingOrder
@@ -49763,6 +49885,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6352973323970809302, guid: d2741ff3fa8e2944fac4a4a9649f12c1, type: 3}
+      propertyPath: m_SortingLayer
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 6352973323970809302, guid: d2741ff3fa8e2944fac4a4a9649f12c1, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -2133393745
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
     - {fileID: 1468684712745421448, guid: d2741ff3fa8e2944fac4a4a9649f12c1, type: 3}
@@ -49964,6 +50094,7 @@ PrefabInstance:
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
+  - {fileID: 1977794344}
   - {fileID: 1176765215}
   - {fileID: 1101597533}
   - {fileID: 1601630393}

@@ -1,12 +1,15 @@
 using UnityEngine;
-using System.Collections;
 
 public class InventoryManager : MonoBehaviour
 {
     public InventorySlot[] itemSlots;
+    [SerializeField] private GameObject lootPrefab;
+
+    private StatModifier statModifier;
 
     private void Start()
     {
+        statModifier = FindObjectOfType<StatModifier>();
         foreach (var slot in itemSlots)
             slot.UpdateUI();
     }
@@ -23,25 +26,50 @@ public class InventoryManager : MonoBehaviour
 
     public void AddItem(ItemSO itemSO, int quantity)
     {
-        // First: stack into an existing slot with the same item
+        bool isEquipment = itemSO.itemType == ItemType.Armor || itemSO.itemType == ItemType.Weapon;
+
+        if (isEquipment)
+        {
+            // Apply effect immediately, place in first empty slot, never stack
+            statModifier.Apply(itemSO);
+            foreach (var slot in itemSlots)
+            {
+                if (slot.itemSO == null)
+                {
+                    slot.itemSO = itemSO;
+                    slot.quantity = 1;
+                    slot.UpdateUI();
+                    return;
+                }
+            }
+            return;
+        }
+
+        // Stack into existing slots up to maxStackSize
         foreach (var slot in itemSlots)
         {
-            if (slot.itemSO == itemSO)
+            if (slot.itemSO == itemSO && slot.quantity < itemSO.maxStackSize)
             {
-                slot.quantity += quantity;
+                int space = itemSO.maxStackSize - slot.quantity;
+                int toAdd = Mathf.Min(quantity, space);
+                slot.quantity += toAdd;
                 slot.UpdateUI();
-                return;
+                quantity -= toAdd;
+                if (quantity <= 0) return;
             }
         }
-        // Then: fill the first empty slot
+
+        // Spill remaining into empty slots
         foreach (var slot in itemSlots)
         {
+            if (quantity <= 0) return;
             if (slot.itemSO == null)
             {
+                int toAdd = Mathf.Min(quantity, itemSO.maxStackSize);
                 slot.itemSO = itemSO;
-                slot.quantity = quantity;
+                slot.quantity = toAdd;
                 slot.UpdateUI();
-                return;
+                quantity -= toAdd;
             }
         }
     }
@@ -49,39 +77,28 @@ public class InventoryManager : MonoBehaviour
     public void UseItem(InventorySlot slot)
     {
         if (slot.itemSO == null || slot.quantity <= 0) return;
+        if (slot.itemSO.itemType == ItemType.Shard || slot.itemSO.itemType == ItemType.Gold) return;
 
-        Debug.Log("Using: " + slot.itemSO.itemName);
+        statModifier.Apply(slot.itemSO);
+        ConsumeSlot(slot);
+    }
 
-        PlayerHealth player = FindObjectOfType<PlayerHealth>();
-        PlayerAttack attack = FindObjectOfType<PlayerAttack>();
+    public void DropItem(InventorySlot slot)
+    {
+        if (slot.itemSO == null || slot.quantity <= 0 || lootPrefab == null) return;
 
-        switch (slot.itemSO.itemType)
-        {
-            case ItemType.Consumable:
-                if (player != null)
-                    player.Heal(slot.itemSO.currentHealth);
-                ConsumeSlot(slot);
-                break;
+        PlayerMovement player = FindObjectOfType<PlayerMovement>();
+        Vector3 dropPos = player != null ? player.transform.position + Vector3.right : Vector3.zero;
 
-            case ItemType.Armor:
-                if (player != null)
-                    player.IncreaseMaxHealth(slot.itemSO.maxHealth);
-                ConsumeSlot(slot);
-                break;
+        GameObject dropped = Instantiate(lootPrefab, dropPos, Quaternion.identity);
+        Loot loot = dropped.GetComponent<Loot>();
+        loot.itemSO = slot.itemSO;
+        loot.quantity = 1;
+        loot.sr.sprite = slot.itemSO.icon;
 
-            case ItemType.Sword:
-                if (attack != null)
-                    attack.SetAttackDamage(attack.attackDamage + slot.itemSO.damage);
-                ConsumeSlot(slot);
-                break;
-
-            case ItemType.StrengthPotion:
-                if (attack != null)
-                    StartCoroutine(TemporaryDamageBoost(attack, slot.itemSO.damage, slot.itemSO.duration));
-                ConsumeSlot(slot);
-                break;
-           
-        }
+        slot.quantity--;
+        if (slot.quantity <= 0) slot.itemSO = null;
+        slot.UpdateUI();
     }
 
     private void ConsumeSlot(InventorySlot slot)
@@ -90,12 +107,5 @@ public class InventoryManager : MonoBehaviour
         if (slot.quantity <= 0)
             slot.itemSO = null;
         slot.UpdateUI();
-    }
-
-    private IEnumerator TemporaryDamageBoost(PlayerAttack attack, int bonusDamage, float duration)
-    {
-        attack.SetAttackDamage(attack.attackDamage + bonusDamage);
-        yield return new WaitForSeconds(duration);
-        attack.SetAttackDamage(attack.attackDamage - bonusDamage);
     }
 }

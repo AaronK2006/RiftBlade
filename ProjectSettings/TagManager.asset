@@ -28,11 +28,11 @@ TagManager:
   - Ground
   - Water
   - UI
+  - Obstacles
+  - Player
   - Enemy
   - 
   - Post-Processing Volumes
-  - 
-  - 
   - 
   - 
   - 

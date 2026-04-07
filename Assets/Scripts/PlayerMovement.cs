@@ -48,10 +48,9 @@ public class PlayerMovement : MonoBehaviour
     private float _level5TimerRemaining;
     private bool _level5TeleportActive;
 
-    public SpriteRenderer GetSpriteRenderer()
-    {
-        return _spriteRenderer;
-    }
+    public SpriteRenderer GetSpriteRenderer() => _spriteRenderer;
+
+    public void ModifySpeed(int delta) => moveSpeed += delta;
 
     private void Awake()
     {

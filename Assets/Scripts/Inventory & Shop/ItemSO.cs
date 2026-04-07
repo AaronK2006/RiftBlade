@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public enum ItemType { Consumable, Armor, Sword, StrengthPotion, Shard, Gold }
+public enum ItemType { Consumable, Armor, Weapon, StrengthPotion, SpeedPotion, Shard, Gold }
 
 [CreateAssetMenu(fileName = "New Item")]
 public class ItemSO : ScriptableObject
@@ -23,10 +23,13 @@ public class ItemSO : ScriptableObject
     public int maxHealth;
     public int speed;
     public int damage;
+    public int maxStackSize = 30;
 
     [Header("Item Type")]
     public ItemType itemType;
 
-    [Header("For Temporary Items")]
+    [Header("Buff Settings")]
+    // If true, damage and speed changes revert after duration seconds
+    public bool isTemporary;
     public float duration;
 }

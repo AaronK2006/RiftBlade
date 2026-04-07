@@ -48,10 +48,12 @@ namespace Level_3_Scripts
             Debug.Log("dialoguePanel: " + dialoguePanel);
             Debug.Log("dialogueText: " + dialogueText);
             Debug.Log("player: " + player);
+            Debug.Log(stages.Count);
         }
 
         private void Update()
         {
+            Debug.Log(GetNextUnlockedStage());
             float dist = Vector2.Distance(player.position, transform.position);
             bool inRange = dist <= interactionRange;
 
@@ -66,10 +68,8 @@ namespace Level_3_Scripts
                 interactPrompt.SetActive(false);
             }
 
-            if (IsSameStage())
-            {
-                TryFollowPlayer();
-            }
+            if (_lastCompletedStage >= 0)
+                TryFollowPlayer(true);
 
             if (inRange && Input.GetKeyDown(KeyCode.E))
             {
@@ -83,7 +83,7 @@ namespace Level_3_Scripts
 
         private void TryStartDialogue()
         {
-            _unlockedStage = GetHighestUnlockedStage();
+            _unlockedStage = GetNextUnlockedStage();
 
             if (_unlockedStage < 0)
                 return;
@@ -117,43 +117,26 @@ namespace Level_3_Scripts
             isTalking = false;
             dialoguePanel.SetActive(false);
             _lastCompletedStage = currentStageIndex;
-
-            // Move to next stage only if the player just finished the current one
-            if (currentStageIndex < stages.Count - 1)
-            {
-                currentStageIndex++;
-            }
-            
         }
 
         private bool HasUnlockedStage()
         {
-            return GetHighestUnlockedStage() >= 0;
+            return GetNextUnlockedStage() >= 0;
         }
 
-        private int GetHighestUnlockedStage()
+        private int GetNextUnlockedStage()
         {
-            int _highest = -1;
-            
-            for (int i = 0; i < stages.Count; i++)
-            {
-                if (IsStageUnlocked(stages[i]))
-                {
-                    _highest = i;
-                }
-                else
-                {
-                    break;
-                }
-            }
-            return _highest;
+            int nextStage = _lastCompletedStage + 1;
+            if (nextStage < 0 || nextStage >= stages.Count)
+                return -1;
+
+            return IsStageUnlocked(stages[nextStage]) ? nextStage : -1;
         }
 
         private bool IsStageUnlocked(DialogueStage stage)
         {
             if (killCount < stage.requiredKills)
                 return false;
-
             if (stage.requireNPCInArea && !IsInsideArea(transform.position, stage.areaMin, stage.areaMax))
                 return false;
 
@@ -168,12 +151,20 @@ namespace Level_3_Scripts
 
         private bool IsSameStage()
         {
-            return _unlockedStage == _lastCompletedStage;
+            return GetNextUnlockedStage() == _lastCompletedStage;
         }
 
-        private void TryFollowPlayer()
+        private void TryFollowPlayer(bool enable)
         {
-            transform.position = Vector2.MoveTowards(transform.position, player.position, interactionRange * Time.deltaTime);
+            if (enable)
+            {
+                transform.position = Vector2.MoveTowards(transform.position, player.position, 5f * Time.deltaTime);
+                var tooFar = Vector2.Distance(transform.position, player.position) > 6f;
+                if (tooFar)
+                {
+                    transform.position = player.position;
+                }
+            }
         }
 
         private void OnDrawGizmosSelected()

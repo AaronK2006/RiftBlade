@@ -20,6 +20,7 @@ TagManager:
   - gem1
   - Level2Portal
   - Level4Portal
+  - Attack
   layers:
   - Default
   - TransparentFX
@@ -28,9 +29,9 @@ TagManager:
   - Water
   - UI
   - Enemy
-  - 
+  - NPC
   - Post-Processing Volumes
-  - 
+  - Player
   - 
   - 
   - 

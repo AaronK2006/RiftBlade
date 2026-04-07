@@ -25,4 +25,5 @@ MonoBehaviour:
   maxHealth: 0
   speed: 0
   damage: 10
+  itemType: 3
   duration: 0

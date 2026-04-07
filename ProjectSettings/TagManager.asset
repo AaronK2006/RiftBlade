@@ -20,6 +20,7 @@ TagManager:
   - gem1
   - Level2Portal
   - Level4Portal
+  - Enemy
   layers:
   - Default
   - TransparentFX

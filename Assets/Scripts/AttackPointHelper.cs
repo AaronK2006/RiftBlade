@@ -10,6 +10,9 @@ public class AttackPointHelper : MonoBehaviour
     [SerializeField] private Vector2 rightOffsetDistance = new(0.5f, 0f);
     private void LateUpdate()
     {
-        transform.position = player.GetSpriteRenderer().flipX ? rightOffsetDistance : leftOffsetDistance;
+        Vector2 playerPos = player.transform.position;
+        transform.position = player.GetSpriteRenderer().flipX 
+            ? playerPos + rightOffsetDistance 
+            : playerPos + leftOffsetDistance;
     }
 }

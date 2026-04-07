@@ -88,9 +88,4 @@ public class PlayerAttack : MonoBehaviour
             Gizmos.DrawWireSphere(attackPoint.position, attackReach);
         }
     }
-
-    public void SetAttackReach(float value)
-    {
-        attackReach =  value;
-    }
 }

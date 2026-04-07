@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 1275271148217643243}
   - component: {fileID: 8611669475274493717}
   - component: {fileID: 6348730402848447786}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Cthulu
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -228,7 +228,6 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 0
   attackPoint: {fileID: 6085535525073061304}
-  spriteRenderer: {fileID: 0}
 --- !u!1 &8483682887855216166
 GameObject:
   m_ObjectHideFlags: 0
@@ -239,7 +238,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6085535525073061304}
   - component: {fileID: 6731884303254274614}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: AttackCollider
   m_TagString: Untagged
   m_Icon: {fileID: 0}

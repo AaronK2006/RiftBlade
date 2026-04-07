@@ -69,6 +69,7 @@ public class PlayerAttack : MonoBehaviour
             if (_hitColliders.Contains(hit2D))
                 continue;
             _hitColliders.Add(hit2D);
+            Debug.Log(hit2D.gameObject.name);
 
             var enemy = hit2D.GetComponentInParent<EnemyHealth>();
             
@@ -87,10 +88,5 @@ public class PlayerAttack : MonoBehaviour
             Gizmos.color = Color.cyan;
             Gizmos.DrawWireSphere(attackPoint.position, attackReach);
         }
-    }
-
-    public void SetAttackReach(float value)
-    {
-        attackReach =  value;
     }
 }

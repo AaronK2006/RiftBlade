@@ -69,7 +69,7 @@ public class PlayerAttack : MonoBehaviour
             if (_hitColliders.Contains(hit2D))
                 continue;
             _hitColliders.Add(hit2D);
-
+            Debug.Log(hit2D.name);
             var enemy = hit2D.GetComponentInParent<EnemyHealth>();
             
             if (enemy != null)

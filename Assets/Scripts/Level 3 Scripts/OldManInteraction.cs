@@ -51,7 +51,7 @@ public class NPCDialogue : MonoBehaviour
         float dist = Vector2.Distance(player.position, transform.position);
         bool inRange = dist <= interactionRange;
 
-        Debug.Log($"dist={dist}, inRange={inRange}, isTalking={isTalking}");
+        // Debug.Log($"dist={dist}, inRange={inRange}, isTalking={isTalking}");
 
         if (!isTalking)
         {

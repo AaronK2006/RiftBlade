@@ -13,6 +13,8 @@ public class Loot : MonoBehaviour
 
     public int quantity;
 
+    private bool _picked;
+
     private void OnValidate()
     {
         if (itemSO == null)
@@ -24,9 +26,11 @@ public class Loot : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
+        if (_picked) return;
         Debug.Log("Loot trigger fired");
         if (collision.CompareTag("Player"))
         {
+            _picked = true;
             anim.Play("LootPickup");
             OnItemLooted?.Invoke(itemSO, quantity);
             Destroy(gameObject, .5f);

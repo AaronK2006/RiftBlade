@@ -3,8 +3,7 @@ using UnityEngine;
 public class InventoryUI : MonoBehaviour
 {
     public GameObject inventoryPanel;
-    public static bool isOpen = false;
-    
+    public bool isOpen = false;
 
     void Start()
     {
@@ -13,29 +12,23 @@ public class InventoryUI : MonoBehaviour
 
     void Update()
     {
-        if (Input.GetKey(KeyCode.LeftShift))
+        // toggle open/close on shift press
+        if (Input.GetKeyDown(KeyCode.LeftShift))
         {
-            OpenInventory();
+            if (isOpen) CloseInventory();
+            else OpenInventory();
         }
-
-        if (Input.GetKeyUp(KeyCode.LeftShift))
-        {
-            CloseInventory();
-        }
-        
     }
 
     void OpenInventory()
     {
         isOpen = true;
         inventoryPanel.SetActive(true);
-        Time.timeScale = 0;
     }
 
     void CloseInventory()
     {
         isOpen = false;
         inventoryPanel.SetActive(false);
-        Time.timeScale = 1;
     }
 }

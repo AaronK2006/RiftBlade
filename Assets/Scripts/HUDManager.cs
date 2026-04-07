@@ -26,9 +26,10 @@ public class HUDManager : MonoBehaviour
 
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.U))
+        if (Input.GetKeyDown(KeyCode.U) )
         {
             UpdateHP(currentHP - 1);
+          
         }
         
         if (currentHP <= 0)

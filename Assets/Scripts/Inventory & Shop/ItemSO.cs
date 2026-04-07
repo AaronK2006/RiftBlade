@@ -1,8 +1,8 @@
 using UnityEngine;
-using System.Collections;
-using System.Collections.Generic;
 
-[CreateAssetMenu(fileName = "New item")]
+public enum ItemType { Consumable, Armor, Sword, StrengthPotion, Shard, Gold }
+
+[CreateAssetMenu(fileName = "New Item")]
 public class ItemSO : ScriptableObject
 {
     public string itemName;
@@ -12,20 +12,21 @@ public class ItemSO : ScriptableObject
     public bool isGold;
     public bool isShard;
 
-    [Header("Glow")] 
+    [Header("Glow")]
     public bool glow;
-
-    [ColorUsage(true, true)] public Color glowColor = Color.white;
+    [ColorUsage(showAlpha: true, hdr: true)] public Color glowColor = Color.white;
     [Range(0f, 10f)] public float glowIntensity = 1f;
     public float glowRadius = 1f;
-    
-    
 
-    [Header("Stats")] public int currentHealth;
+    [Header("Stats")]
+    public int currentHealth;
     public int maxHealth;
     public int speed;
     public int damage;
 
-    [Header("For Temporary Items")] public float duration;
+    [Header("Item Type")]
+    public ItemType itemType;
 
+    [Header("For Temporary Items")]
+    public float duration;
 }

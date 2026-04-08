@@ -4,11 +4,37 @@ public class Level1KeyPickup : MonoBehaviour
 {
 public int keyID = 0;
 
+private SpriteRenderer spriteRenderer;
+private Collider2D triggerCollider;
+
+private void Awake()
+{
+spriteRenderer = GetComponent<SpriteRenderer>();
+triggerCollider = GetComponent<Collider2D>();
+}
+
 private void Start()
 {
-if (Level1Manager.Instance != null && Level1Manager.Instance.HasKey(keyID))
+RefreshState();
+}
+
+public void RefreshState()
 {
-gameObject.SetActive(false);
+bool collected = false;
+
+if (Level1Manager.Instance != null)
+{
+collected = Level1Manager.Instance.HasKey(keyID);
+}
+
+if (spriteRenderer != null)
+{
+spriteRenderer.enabled = !collected;
+}
+
+if (triggerCollider != null)
+{
+triggerCollider.enabled = !collected;
 }
 }
 
@@ -21,6 +47,14 @@ if (Level1Manager.Instance != null)
 Level1Manager.Instance.CollectKey(keyID);
 }
 
-gameObject.SetActive(false);
+if (spriteRenderer != null)
+{
+spriteRenderer.enabled = false;
+}
+
+if (triggerCollider != null)
+{
+triggerCollider.enabled = false;
+}
 }
 }

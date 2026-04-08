@@ -7,7 +7,7 @@ public class Level1Manager : MonoBehaviour
     public static Level1Manager Instance;
 
     [Header("Loop Settings")]
-    public float loopDuration = 20f;
+    public float loopDuration = 120f;
     private float timeLeft;
 
     [Header("Player References")]
@@ -81,24 +81,34 @@ public class Level1Manager : MonoBehaviour
     }
 
     private void UpdateTimerUI()
+{
+    if (timerText != null)
     {
-        if (timerText != null)
-            timerText.text = "Loop: " + Mathf.CeilToInt(timeLeft);
+        int totalSeconds = Mathf.CeilToInt(timeLeft);
+        int minutes = totalSeconds / 60;
+        int seconds = totalSeconds % 60;
+
+        timerText.text = string.Format("Loop: {0}:{1:00}", minutes, seconds);
     }
+}
 
     public void ResetLoop()
-    {
-        timeLeft = loopDuration;
-        RespawnPlayer(checkpointPosition);
-        ShowMessage("The forest loop rewinds...");
-    }
+{
+    timeLeft = loopDuration;
+    ResetLoopProgress();
+    RefreshLevelObjects();
+    RespawnPlayer(checkpointPosition);
+    ShowMessage("The forest loop rewinds...");
+}
 
     public void ManualRewind()
-    {
-        timeLeft = loopDuration;
-        RespawnPlayer(checkpointPosition);
-        ShowMessage("You used the Winder Key.");
-    }
+{
+    timeLeft = loopDuration;
+    ResetLoopProgress();
+    RefreshLevelObjects();
+    RespawnPlayer(checkpointPosition);
+    ShowMessage("Try Again!");
+}
 
     private void RespawnPlayer(Vector3 respawnPosition)
     {
@@ -111,6 +121,42 @@ public class Level1Manager : MonoBehaviour
         if (player != null)
             player.position = respawnPosition;
     }
+
+    public void RefreshLevelObjects()
+{
+    Level1KeyPickup[] keys = FindObjectsByType<Level1KeyPickup>(FindObjectsSortMode.None);
+    foreach (Level1KeyPickup key in keys)
+    {
+        key.RefreshState();
+    }
+
+    RiftClock[] clocks = FindObjectsByType<RiftClock>(FindObjectsSortMode.None);
+    foreach (RiftClock clock in clocks)
+    {
+        clock.RefreshState();
+    }
+
+    if (exitPortal != null)
+        exitPortal.SetActive(false);
+}
+
+    public void ResetLoopProgress()
+{
+    for (int i = 0; i < keysCollected.Length; i++)
+    {
+        keysCollected[i] = false;
+    }
+
+    for (int i = 0; i < clocksActivated.Length; i++)
+    {
+        clocksActivated[i] = false;
+    }
+
+    swordFormed = false;
+    chronoFixed = false;
+
+    UpdateObjective("Find the first Winder Key.");
+}
 
     public void SetCheckpoint(Vector3 newCheckpoint, string message = "")
     {

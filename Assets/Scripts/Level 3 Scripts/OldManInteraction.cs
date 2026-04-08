@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
@@ -29,6 +30,9 @@ namespace Level_3_Scripts
         [Header("Interaction")]
         [SerializeField] private Transform player;
         [SerializeField] private float interactionRange = 2f;
+        
+        [Header("Boss")]
+        [SerializeField] private GameObject bossObj;
 
         private int currentStageIndex = 0;
         private int currentLineIndex = 0;
@@ -36,12 +40,15 @@ namespace Level_3_Scripts
         private int _lastCompletedStage = -1;
         private bool _sameStage = false;
         private int _unlockedStage;
+        
+        private Rigidbody2D _rb;
 
         // Replace this with your own kill tracker reference
         public int killCount = 0;
 
         private void Start()
         {
+            _rb = GetComponent<Rigidbody2D>();
             dialoguePanel.SetActive(false);
             interactPrompt.SetActive(false);
             Debug.Log("screenPrompt: " + interactPrompt);
@@ -53,11 +60,9 @@ namespace Level_3_Scripts
 
         private void Update()
         {
-            Debug.Log(GetNextUnlockedStage());
             float dist = Vector2.Distance(player.position, transform.position);
             bool inRange = dist <= interactionRange;
-
-            Debug.Log($"dist={dist}, inRange={inRange}, isTalking={isTalking}");
+            
 
             if (!isTalking)
             {
@@ -73,7 +78,6 @@ namespace Level_3_Scripts
 
             if (inRange && Input.GetKeyDown(KeyCode.E))
             {
-                Debug.Log("interacting");
                 if (!isTalking)
                     TryStartDialogue();
                 else
@@ -116,7 +120,13 @@ namespace Level_3_Scripts
         {
             isTalking = false;
             dialoguePanel.SetActive(false);
+            bool wasLastStage = currentStageIndex == stages.Count - 1;
+            
             _lastCompletedStage = currentStageIndex;
+            if (wasLastStage)
+            {
+                Destroy(gameObject);
+            }
         }
 
         private bool HasUnlockedStage()
@@ -162,6 +172,8 @@ namespace Level_3_Scripts
                 var tooFar = Vector2.Distance(transform.position, player.position) > 6f;
                 if (tooFar)
                 {
+                    _rb.linearVelocity = Vector2.zero;
+                    _rb.angularVelocity = 0f;
                     transform.position = player.position;
                 }
             }
@@ -191,6 +203,17 @@ namespace Level_3_Scripts
 
                 Gizmos.DrawWireCube(center, size);
             }
+        }
+
+        private void OnDestroy()
+        {
+            bossObj.SetActive(true);
+        }
+
+        public void AddKill()
+        {
+            killCount++;
+            Debug.Log(killCount);
         }
     }
 }

@@ -7,6 +7,7 @@ public class EnemyHealth : MonoBehaviour
     
     private Animator _animator;
     private static readonly int Hit = Animator.StringToHash("EnemyHit");
+    private static readonly int Death = Animator.StringToHash("EnemyDeath");
 
     public void Awake()
     {
@@ -19,7 +20,7 @@ public class EnemyHealth : MonoBehaviour
         maxHealth -= damage;
         if (maxHealth <= 0)
         {
-            Destroy(gameObject);
+            _animator.SetTrigger(Death);
         }
     }
 }

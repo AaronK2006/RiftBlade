@@ -1,5 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
+using Level_3_Scripts;
+using NUnit.Framework;
 using UnityEngine;
 using UnityEngine.Serialization;
 
@@ -7,6 +9,7 @@ public class EnemyBehaviour : MonoBehaviour
 {
    [Header("Necessary Reference")]
    [SerializeField] private Transform playerObj;
+   [SerializeField] private PlayerXP playerXp;
    
    [Header("Attack Settings")]
    [SerializeField] private float attackRadius = 3f;
@@ -15,18 +18,23 @@ public class EnemyBehaviour : MonoBehaviour
    [SerializeField] private float stopDistance = 0.8f;
    [SerializeField] private float detectionRadius = 4f;
    [SerializeField] private float moveSpeed = 1.5f;
+   [SerializeField] private int xp = 10;
    [SerializeField] private LayerMask playerLayer;
 
    [Header("Attack Origin")]
    [SerializeField] private Transform attackPoint;
    
+   private static readonly int TriggerAttack = Animator.StringToHash("EnemyAttack");
    private static readonly int Hit = Animator.StringToHash("EnemyHit");
+   private static readonly int IsMoving = Animator.StringToHash("isMoving");
    private Animator _animator;
    private SpriteRenderer _spriteRenderer;
    private Rigidbody2D _rb;
    private bool _isAttacking;
+   private bool _isMoving;
+   private bool _isTargetingPlayer;
    private readonly HashSet<Collider2D> _hitColliders = new();
-   private static readonly int TriggerAttack = Animator.StringToHash("EnemyAttack");
+   
    private bool _playerInRange;
 
    private void Awake()
@@ -34,6 +42,11 @@ public class EnemyBehaviour : MonoBehaviour
       _animator = GetComponent<Animator>();
       _spriteRenderer = GetComponent<SpriteRenderer>();
       _rb = GetComponent<Rigidbody2D>();
+
+      if (playerObj == null)
+      {
+         playerObj = GameObject.FindGameObjectWithTag("Player").transform;
+      }
    }
    
    public SpriteRenderer GetSpriteRenderer()
@@ -52,18 +65,32 @@ public class EnemyBehaviour : MonoBehaviour
          return;
 
       FacePlayer();
-
+      
       if (distanceToPlayer > stopDistance)
       {
-         MoveTowardsPlayer();
+         _isMoving = true;
       }
       else
       {
+         _isMoving = false;
          if (!_isAttacking)
          {
+            
             StartCoroutine(AttackPattern());
          }
       }
+      
+      _animator.SetBool(IsMoving, _isMoving);
+   }
+   
+   private void FixedUpdate()
+   {
+      if (playerObj == null) return;
+      if (!_isMoving) return;
+      Vector2 direction = ((Vector2)playerObj.position - _rb.position).normalized;
+      Vector2 newPos = _rb.position + direction * moveSpeed * Time.fixedDeltaTime;
+
+      _rb.MovePosition(newPos);
    }
 
    private IEnumerator AttackPattern()
@@ -95,13 +122,11 @@ public class EnemyBehaviour : MonoBehaviour
          }
       }
    }
-
-   private void MoveTowardsPlayer()
+   
+   public void EnemyDeath()
    {
-      transform.position = Vector2.MoveTowards(
-         transform.position,
-         playerObj.position,
-         moveSpeed * Time.deltaTime);
+      Destroy(gameObject);
+      playerXp.AddXp(xp);
    }
 
    private void FacePlayer()

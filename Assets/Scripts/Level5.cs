@@ -3,11 +3,15 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.SceneManagement;
+using TMPro;
+
+
 
 // Time rift + gem pickup (TorchNBarrier-style triggers + forwarders). p3 is final destination only (no zone, no gem).
 [RequireComponent(typeof(Rigidbody2D))]
 public class Level5 : MonoBehaviour
 {
+    [SerializeField] private TMP_Text timerText;
     [SerializeField] private string level5SceneName = "Level-5";
     public float subLevelTimeLimitSeconds = 300f;
     public Vector2 p0 = new Vector2(19f, 45f);
@@ -107,6 +111,14 @@ public class Level5 : MonoBehaviour
         _timerRemaining -= Time.deltaTime;
         if (_timerRemaining <= 0f)
             OnTimeExpired();
+        
+        if (timerText != null)
+        {
+            int minutes = Mathf.FloorToInt(_timerRemaining / 60f);
+            int seconds = Mathf.CeilToInt(_timerRemaining % 60f);
+            if (seconds == 60) { seconds = 0; minutes++; }
+            timerText.text = string.Format("{0}:{1:00}", minutes, seconds);
+        }
     }
 
     private SubZone[] BuildZonesFromPositions()
@@ -156,6 +168,9 @@ public class Level5 : MonoBehaviour
             moveTarget.position = new Vector3(p.x, p.y, z);
             Physics2D.SyncTransforms();
 
+            if (timerText != null)
+                timerText.gameObject.SetActive(false);
+                
             onAllGemsCollected?.Invoke();
             return;
         }

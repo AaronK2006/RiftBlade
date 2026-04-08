@@ -43,7 +43,8 @@ public class PlayerAttack : MonoBehaviour
         _scaledAttackDamage = attackDamage * playerXp.Level;
 
         // block attack while inventory is open
-        if (Input.GetMouseButtonDown(0) && !_isAttacking && !inventoryUI.isOpen)
+        bool invOpen = inventoryUI != null && inventoryUI.isOpen;
+        if (Input.GetMouseButtonDown(0) && !_isAttacking && !invOpen)
             StartCoroutine(AttackPattern());
 
         if (Input.GetKeyUp(KeyCode.O)) playerXp.AddXp(2.5f);
@@ -56,7 +57,8 @@ public class PlayerAttack : MonoBehaviour
         _hitColliders.Clear();
         _animator.SetTrigger(TriggerAttack);
         yield return new WaitForSeconds(attackCooldown);
-        
+
+        _hitColliders.Clear();
         _isAttacking = false;
     }
 
@@ -69,8 +71,17 @@ public class PlayerAttack : MonoBehaviour
         {
             if (_hitColliders.Contains(hit2D)) continue;
             _hitColliders.Add(hit2D);
-            var enemy = hit2D.GetComponentInParent<EnemyHealth>();
-            if (enemy != null) enemy.TakeDamage(_scaledAttackDamage);
+
+            var enemyHealth = hit2D.GetComponentInParent<EnemyHealth>();
+            if (enemyHealth != null)
+            {
+                enemyHealth.TakeDamage(_scaledAttackDamage);
+                continue;
+            }
+
+            var enemy = hit2D.GetComponentInParent<Enemy>();
+            if (enemy != null)
+                enemy.TakeDamage(_scaledAttackDamage);
         }
     }
     

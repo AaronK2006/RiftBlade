@@ -28,6 +28,9 @@ public class ItemSO : ScriptableObject
     [Header("Item Type")]
     public ItemType itemType;
 
+    [Header("Visual Upgrade")]
+    public int visualLayerIndex = 0; // Animator layer index this armor activates (0 = none)
+
     [Header("Buff Settings")]
     // If true, damage and speed changes revert after duration seconds
     public bool isTemporary;

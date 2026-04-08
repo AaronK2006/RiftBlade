@@ -6,10 +6,12 @@ public class InventoryManager : MonoBehaviour
     [SerializeField] private GameObject lootPrefab;
 
     private StatModifier statModifier;
+    private ChangePlayerUI playerVisuals;
 
     private void Start()
     {
-        statModifier = FindObjectOfType<StatModifier>();
+        statModifier  = FindObjectOfType<StatModifier>();
+        playerVisuals = FindObjectOfType<ChangePlayerUI>();
         foreach (var slot in itemSlots)
             slot.UpdateUI();
     }
@@ -32,6 +34,8 @@ public class InventoryManager : MonoBehaviour
         {
             // Apply effect immediately, place in first empty slot, never stack
             statModifier.Apply(itemSO);
+            if (itemSO.itemType == ItemType.Armor)
+                playerVisuals?.ApplyVisual(itemSO.visualLayerIndex);
             foreach (var slot in itemSlots)
             {
                 if (slot.itemSO == null)

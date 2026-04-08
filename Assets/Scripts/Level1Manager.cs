@@ -171,24 +171,38 @@ public class Level1Manager : MonoBehaviour
     }
 
     public bool ActivateClock(int clockID)
-    {
-        if (clockID < 0 || clockID >= clocksActivated.Length) return false;
-        if (clocksActivated[clockID]) return false;
+{
+if (clockID < 0 || clockID >= clocksActivated.Length) return false;
+if (clocksActivated[clockID]) return false;
 
-        if (!HasKey(clockID))
-        {
-            ShowMessage("This Rift Clock needs its matching Winder Key.");
-            return false;
-        }
+if (!HasKey(clockID))
+{
+ShowMessage("This Rift Clock needs its matching Winder Key.");
+return false;
+}
 
-        clocksActivated[clockID] = true;
-        SetCheckpoint(player.position, "Rift Clock " + (clockID + 1) + " restored.");
+// Enforce order: Clock 2 requires Clock 1 first, Clock 3 requires Clock 2 first
+if (clockID > 0 && !clocksActivated[clockID - 1])
+{
+ShowMessage("You must restore the previous Rift Clock first.");
+return false;
+}
 
-        if (AllClocksActivated())
-            UpdateObjective("All Rift Clocks restored. Return to the Chrono Timer.");
+clocksActivated[clockID] = true;
+SetCheckpoint(player.position, "Rift Clock " + (clockID + 1) + " restored.");
 
-        return true;
-    }
+if (AllClocksActivated())
+{
+UpdateObjective("All Rift Clocks restored. Return to the Chrono Timer.");
+}
+else
+{
+UpdateObjective("Find the next Winder Key.");
+}
+
+return true;
+}
+
 
     public bool AllKeysCollected()
     {

@@ -2,45 +2,50 @@ using UnityEngine;
 
 public class RiftClock : MonoBehaviour
 {
-public int clockID = 0;
-public GameObject inactiveVisual;
-public GameObject activeVisual;
+    public int clockID = 0;
+    public GameObject inactiveVisual;
+    public GameObject activeVisual;
 
-private bool activated = false;
+    private bool activated = false;
 
-private void Start()
-{
-if (Level1Manager.Instance != null)
-{
-activated = Level1Manager.Instance.IsClockActive(clockID);
-}
+    private void Start()
+    {
+        RefreshState();
+    }
 
-UpdateVisuals();
-}
+    public void RefreshState()
+    {
+        if (Level1Manager.Instance != null)
+        {
+            activated = Level1Manager.Instance.IsClockActive(clockID);
+        }
 
-private void OnTriggerEnter2D(Collider2D other)
-{
-if (!other.CompareTag("Player")) return;
-if (activated) return;
+        UpdateVisuals();
+    }
 
-if (Level1Manager.Instance != null)
-{
-bool success = Level1Manager.Instance.ActivateClock(clockID);
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        if (!other.CompareTag("Player")) return;
+        if (activated) return;
 
-if (success)
-{
-activated = true;
-UpdateVisuals();
-}
-}
-}
+        if (Level1Manager.Instance != null)
+        {
+            bool success = Level1Manager.Instance.ActivateClock(clockID);
 
-private void UpdateVisuals()
-{
-if (inactiveVisual != null)
-inactiveVisual.SetActive(!activated);
+            if (success)
+            {
+                activated = true;
+                UpdateVisuals();
+            }
+        }
+    }
 
-if (activeVisual != null)
-activeVisual.SetActive(activated);
-}
+    private void UpdateVisuals()
+    {
+        if (inactiveVisual != null)
+            inactiveVisual.SetActive(!activated);
+
+        if (activeVisual != null)
+            activeVisual.SetActive(activated);
+    }
 }

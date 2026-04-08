@@ -1,25 +1,35 @@
 using UnityEngine;
-using System.Collections;
-using System.Collections.Generic;
 
-[CreateAssetMenu(fileName = "New item")]
-public class ItemSO : ScriptableObject // information containers --> informatin containrs holding data that we can then load into our prefabs
+public enum ItemType { Consumable, Armor, Weapon, StrengthPotion, SpeedPotion, Shard, Gold }
+
+[CreateAssetMenu(fileName = "New Item")]
+public class ItemSO : ScriptableObject
 {
     public string itemName;
     public string itemDescription;
-    public Sprite icon; // 
+    public Sprite icon;
 
     public bool isGold;
     public bool isShard;
 
-    [Header("Stats")] 
+    [Header("Glow")]
+    public bool glow;
+    [ColorUsage(showAlpha: true, hdr: true)] public Color glowColor = Color.white;
+    [Range(0f, 10f)] public float glowIntensity = 1f;
+    public float glowRadius = 1f;
+
+    [Header("Stats")]
     public int currentHealth;
     public int maxHealth;
     public int speed;
     public int damage;
+    public int maxStackSize = 30;
 
-    [Header("For Temporary Items")] 
+    [Header("Item Type")]
+    public ItemType itemType;
+
+    [Header("Buff Settings")]
+    // If true, damage and speed changes revert after duration seconds
+    public bool isTemporary;
     public float duration;
-
-
 }

@@ -16,7 +16,11 @@ public class PlayerHealth : MonoBehaviour
     {
         _animator = GetComponent<Animator>();
         _currentHealth = maxHealth;
-        hudManager.UpdateHP(7);
+        if (hudManager != null)
+        {
+            hudManager.UpdateHP(7);
+            hudManager.UpdateHealthText(_currentHealth, maxHealth);
+        }
     }
 
     public void TakeDamage(int damage)
@@ -30,9 +34,37 @@ public class PlayerHealth : MonoBehaviour
 
         if (_damageIncrements >= 10)
         {
-            _damageIncrements -=10;
-            hudManager.UpdateHP(hudManager.currentHP - 1);
-            Debug.Log("HUDManager Updated");
+            _damageIncrements -= 10;
+            int hpSegments = Mathf.RoundToInt((float)_currentHealth / maxHealth * 7);
+            hudManager.UpdateHP(hpSegments);
+            hudManager.UpdateHealthText(_currentHealth, maxHealth);
         }
     }
+    
+    public void Heal(int amount)
+    {
+        _currentHealth = Mathf.Min(_currentHealth + amount, maxHealth);
+    
+        // recalculate how many HP segments to show based on current health
+        int hpSegments = Mathf.RoundToInt((float)_currentHealth / maxHealth * 7);
+        if (hudManager != null)
+        {
+            hudManager.UpdateHP(hpSegments);
+            hudManager.UpdateHealthText(_currentHealth, maxHealth);
+        }
+    }
+
+    public void IncreaseMaxHealth(int amount)
+    {
+        maxHealth += amount;
+        _currentHealth += amount;
+
+        int hpSegments = Mathf.RoundToInt((float)_currentHealth / maxHealth * 7);
+        if (hudManager != null)
+        {
+            hudManager.UpdateHP(hpSegments);
+            hudManager.UpdateHealthText(_currentHealth, maxHealth);
+        }
+    }
+
 }

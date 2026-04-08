@@ -5,10 +5,14 @@ public class ObjectiveManager : MonoBehaviour
 {
     public static ObjectiveManager Instance;
     public TextMeshProUGUI objectiveText;
+    public static InventoryUI inventoryUI;
 
     void Awake()
     {
-        Instance = this;
+        if (Instance == null)
+        {
+            Instance = this;
+        }
     }
 
     public void SetObjective(string text)

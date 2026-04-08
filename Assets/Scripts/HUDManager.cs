@@ -7,6 +7,7 @@ public class HUDManager : MonoBehaviour
     [Header("HP Bar")]
     public Image hpBarImage;
     public Sprite[] hpBarFrames;
+    private TMP_Text healthText;
     [SerializeField] private PlayerMovement player;
     
     [Header("Screen Prompt")]
@@ -20,15 +21,17 @@ public class HUDManager : MonoBehaviour
 
     void Start()
     {
+        healthText = GameObject.Find("HealthText")?.GetComponent<TMP_Text>();
         UpdateHP(currentHP);
         HidePrompt(null);
     }
 
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.U))
+        if (Input.GetKeyDown(KeyCode.U) )
         {
             UpdateHP(currentHP - 1);
+          
         }
         
         if (currentHP <= 0)
@@ -49,6 +52,12 @@ public class HUDManager : MonoBehaviour
             int frameIndex = (hpBarFrames.Length - 1) - Mathf.RoundToInt(pct * (hpBarFrames.Length - 1));
             hpBarImage.sprite = hpBarFrames[frameIndex];
         }
+    }
+
+    public void UpdateHealthText(int current, int max)
+    {
+        if (healthText != null)
+            healthText.text = current + " / " + max;
     }
 
     public void ShowPrompt(GreeterNPC owner, string promptText)

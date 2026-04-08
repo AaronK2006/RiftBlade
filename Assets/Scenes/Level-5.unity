@@ -4320,9 +4320,6 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1569337131}
     m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 5747369090054761211, guid: e57f09a898862e747999e0598e3b1535, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 967785869}
     - targetCorrespondingSourceObject: {fileID: 2610506112373016642, guid: e57f09a898862e747999e0598e3b1535, type: 3}
       insertIndex: -1
       addedObject: {fileID: 694008422}
@@ -15992,35 +15989,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4098190599278313006, guid: 7d01767909ef6934f99fd71be3b97105, type: 3}
   m_PrefabInstance: {fileID: 960338114}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &967785868 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 5747369090054761211, guid: e57f09a898862e747999e0598e3b1535, type: 3}
-  m_PrefabInstance: {fileID: 309023853}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &967785869
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 967785868}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 981850b8fec182d4db555e0a392f86b8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NPCInteraction
-  interactionRadius: 5
-  screenPrompt: {fileID: 1985848718}
-  screenPromptText: {fileID: 1090800769}
-  worldBubble: {fileID: 69586926}
-  worldBubbleText: {fileID: 364844335}
-  dialogue:
-  - ...You look just like him.
-  - Your father passed through here years ago.
-  - Time itself is fracturing. The Yarg stir in the rifts.
-  - Follow the rifts and seal them before the Yarg merge them.
-  - Go. Before the next loop begins.
-  npcMovement: {fileID: 0}
 --- !u!4 &967785873 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7636785742584284607, guid: e57f09a898862e747999e0598e3b1535, type: 3}
@@ -28227,7 +28195,7 @@ Tilemap:
       - {fileID: 1589248712, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 278972270, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1973069972, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3
+      m_AnimationSpeed: 3.0000002
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 109, y: 31, z: 0}
@@ -28323,7 +28291,7 @@ Tilemap:
       - {fileID: -824211814, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -1547347500, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -1547347500, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3
+      m_AnimationSpeed: 3.0000002
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 104, y: 32, z: 0}
@@ -28571,7 +28539,7 @@ Tilemap:
       - {fileID: -1524212778, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1144353220, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -173998313, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3.0000002
+      m_AnimationSpeed: 3
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 98, y: 34, z: 0}
@@ -28583,7 +28551,7 @@ Tilemap:
       - {fileID: -1524212778, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1144353220, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -173998313, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3
+      m_AnimationSpeed: 3.0000002
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 99, y: 34, z: 0}
@@ -28607,7 +28575,7 @@ Tilemap:
       - {fileID: 1370704207, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1285237130, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1711485187, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3.0000002
+      m_AnimationSpeed: 3
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 101, y: 34, z: 0}
@@ -28827,7 +28795,7 @@ Tilemap:
       - {fileID: 485647468, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -127708905, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 346783237, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3.0000002
+      m_AnimationSpeed: 3
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 101, y: 36, z: 0}
@@ -28851,7 +28819,7 @@ Tilemap:
       - {fileID: 1370704207, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1285237130, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1711485187, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3.0000002
+      m_AnimationSpeed: 3
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 103, y: 36, z: 0}
@@ -28887,7 +28855,7 @@ Tilemap:
       - {fileID: -1816676762, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1550535545, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 644853507, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3.0000002
+      m_AnimationSpeed: 3
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 107, y: 36, z: 0}
@@ -28911,7 +28879,7 @@ Tilemap:
       - {fileID: -1524212778, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1144353220, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -173998313, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3
+      m_AnimationSpeed: 3.0000002
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 109, y: 36, z: 0}
@@ -28971,7 +28939,7 @@ Tilemap:
       - {fileID: -1524212778, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1144353220, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -173998313, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3.0000002
+      m_AnimationSpeed: 3
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 105, y: 37, z: 0}
@@ -28983,7 +28951,7 @@ Tilemap:
       - {fileID: -1524212778, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1144353220, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -173998313, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3.0000002
+      m_AnimationSpeed: 3
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 106, y: 37, z: 0}
@@ -37741,18 +37709,10 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 188659895}
     m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 5747369090054761211, guid: e57f09a898862e747999e0598e3b1535, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1435063571}
     - targetCorrespondingSourceObject: {fileID: 2610506112373016642, guid: e57f09a898862e747999e0598e3b1535, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1435063572}
   m_SourcePrefab: {fileID: 100100000, guid: e57f09a898862e747999e0598e3b1535, type: 3}
---- !u!1 &1435063568 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 5747369090054761211, guid: e57f09a898862e747999e0598e3b1535, type: 3}
-  m_PrefabInstance: {fileID: 1435063567}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &1435063569 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7636785742584284607, guid: e57f09a898862e747999e0598e3b1535, type: 3}
@@ -37763,30 +37723,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 2610506112373016642, guid: e57f09a898862e747999e0598e3b1535, type: 3}
   m_PrefabInstance: {fileID: 1435063567}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1435063571
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1435063568}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 981850b8fec182d4db555e0a392f86b8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NPCInteraction
-  interactionRadius: 5
-  screenPrompt: {fileID: 1985848718}
-  screenPromptText: {fileID: 1090800769}
-  worldBubble: {fileID: 1359744336}
-  worldBubbleText: {fileID: 456354887}
-  dialogue:
-  - ...You look just like him.
-  - Your father passed through here years ago.
-  - Time itself is fracturing. The Yarg stir in the rifts.
-  - Follow the rifts and seal them before the Yarg merge them.
-  - Go. Before the next loop begins.
-  npcMovement: {fileID: 0}
 --- !u!114 &1435063572
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -171793,18 +171729,10 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1313803476}
     m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 5747369090054761211, guid: e57f09a898862e747999e0598e3b1535, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 2018730503}
     - targetCorrespondingSourceObject: {fileID: 2610506112373016642, guid: e57f09a898862e747999e0598e3b1535, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2018730504}
   m_SourcePrefab: {fileID: 100100000, guid: e57f09a898862e747999e0598e3b1535, type: 3}
---- !u!1 &2018730500 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 5747369090054761211, guid: e57f09a898862e747999e0598e3b1535, type: 3}
-  m_PrefabInstance: {fileID: 2018730499}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &2018730501 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7636785742584284607, guid: e57f09a898862e747999e0598e3b1535, type: 3}
@@ -171815,30 +171743,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 2610506112373016642, guid: e57f09a898862e747999e0598e3b1535, type: 3}
   m_PrefabInstance: {fileID: 2018730499}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &2018730503
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2018730500}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 981850b8fec182d4db555e0a392f86b8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NPCInteraction
-  interactionRadius: 5
-  screenPrompt: {fileID: 1985848718}
-  screenPromptText: {fileID: 1090800769}
-  worldBubble: {fileID: 10423691}
-  worldBubbleText: {fileID: 537991009}
-  dialogue:
-  - ...You look just like him.
-  - Your father passed through here years ago.
-  - Time itself is fracturing. The Yarg stir in the rifts.
-  - Follow the rifts and seal them before the Yarg merge them.
-  - Go. Before the next loop begins.
-  npcMovement: {fileID: 0}
 --- !u!114 &2018730504
 MonoBehaviour:
   m_ObjectHideFlags: 0

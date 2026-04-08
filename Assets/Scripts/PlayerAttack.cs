@@ -7,7 +7,7 @@ public class PlayerAttack : MonoBehaviour
 {
     [Header("Attack Settings")]
     [SerializeField] private float attackReach = 1.2f;
-    [SerializeField] private int attackDamage = 1;
+    [SerializeField] public int attackDamage = 1;
     [SerializeField] private float attackCooldown = 0.35f;
     [SerializeField] private LayerMask enemyLayer;
 

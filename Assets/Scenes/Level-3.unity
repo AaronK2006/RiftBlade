@@ -390728,7 +390728,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1469076869988841258, guid: 7acdd634ba896434abb167789d90598c, type: 3}
       propertyPath: attackRadius
-      value: 3
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 1469076869988841258, guid: 7acdd634ba896434abb167789d90598c, type: 3}
       propertyPath: stopDistance
@@ -390737,6 +390737,10 @@ PrefabInstance:
     - target: {fileID: 1469076869988841258, guid: 7acdd634ba896434abb167789d90598c, type: 3}
       propertyPath: attackCooldown
       value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1469076869988841258, guid: 7acdd634ba896434abb167789d90598c, type: 3}
+      propertyPath: detectionRadius
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 1469076869988841258, guid: 7acdd634ba896434abb167789d90598c, type: 3}
       propertyPath: playerLayer.m_Bits
@@ -390798,6 +390802,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6001426769413672741, guid: 7acdd634ba896434abb167789d90598c, type: 3}
+      propertyPath: m_Size.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6001426769413672741, guid: 7acdd634ba896434abb167789d90598c, type: 3}
+      propertyPath: m_Size.y
+      value: 0.5
+      objectReference: {fileID: 0}
     - target: {fileID: 6283582017094795823, guid: 7acdd634ba896434abb167789d90598c, type: 3}
       propertyPath: m_Name
       value: Paladin
@@ -390805,6 +390817,10 @@ PrefabInstance:
     - target: {fileID: 6283582017094795823, guid: 7acdd634ba896434abb167789d90598c, type: 3}
       propertyPath: m_Layer
       value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 9078611525354341690, guid: 7acdd634ba896434abb167789d90598c, type: 3}
+      propertyPath: maxHealth
+      value: 15
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -410204,7 +410220,7 @@ Camera:
   far clip plane: 5000
   field of view: 40
   orthographic: 1
-  orthographic size: 10
+  orthographic size: 8.40625
   m_Depth: 0
   m_CullingMask:
     serializedVersion: 2

@@ -25,6 +25,8 @@ MonoBehaviour:
   maxHealth: 80
   speed: 0
   damage: 0
+  maxStackSize: 30
   itemType: 1
+  visualLayerIndex: 1
   isTemporary: 0
   duration: 0

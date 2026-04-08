@@ -1257,6 +1257,240 @@ MonoBehaviour:
     m_Height: 479
   - m_X: 188
     m_Y: 0
+    m_Width: 54
+    m_Height: 27
+  - m_X: 54
+    m_Y: 0
+    m_Width: 38
+    m_Height: 25
+  - m_X: 92
+    m_Y: 0
+    m_Width: 54
+    m_Height: 84
+  - m_X: 54
+    m_Y: 25
+    m_Width: 28
+    m_Height: 63
+  - m_X: 0
+    m_Y: 27
+    m_Width: 38
+    m_Height: 56
+  - m_X: 0
+    m_Y: 83
+    m_Width: 38
+    m_Height: 55
+  - m_X: 0
+    m_Y: 138
+    m_Width: 42
+    m_Height: 80
+  - m_X: 0
+    m_Y: 218
+    m_Width: 40
+    m_Height: 56
+  - m_X: 0
+    m_Y: 274
+    m_Width: 55
+    m_Height: 58
+  - m_X: 42
+    m_Y: 88
+    m_Width: 41
+    m_Height: 79
+  - m_X: 40
+    m_Y: 218
+    m_Width: 38
+    m_Height: 54
+  - m_X: 0
+    m_Y: 332
+    m_Width: 41
+    m_Height: 57
+  - m_X: 0
+    m_Y: 389
+    m_Width: 39
+    m_Height: 70
+  - m_X: 0
+    m_Y: 459
+    m_Width: 40
+    m_Height: 59
+  - m_X: 39
+    m_Y: 389
+    m_Width: 41
+    m_Height: 55
+  - m_X: 55
+    m_Y: 272
+    m_Width: 44
+    m_Height: 90
+  - m_X: 78
+    m_Y: 167
+    m_Width: 40
+    m_Height: 59
+  - m_X: 41
+    m_Y: 362
+    m_Width: 26
+    m_Height: 27
+  - m_X: 0
+    m_Y: 518
+    m_Width: 42
+    m_Height: 86
+  - m_X: 0
+    m_Y: 604
+    m_Width: 32
+    m_Height: 85
+  - m_X: 0
+    m_Y: 689
+    m_Width: 52
+    m_Height: 84
+  - m_X: 32
+    m_Y: 604
+    m_Width: 54
+    m_Height: 85
+  - m_X: 78
+    m_Y: 226
+    m_Width: 27
+    m_Height: 38
+  - m_X: 83
+    m_Y: 84
+    m_Width: 40
+    m_Height: 81
+  - m_X: 40
+    m_Y: 444
+    m_Width: 38
+    m_Height: 60
+  - m_X: 42
+    m_Y: 504
+    m_Width: 44
+    m_Height: 85
+  - m_X: 80
+    m_Y: 362
+    m_Width: 47
+    m_Height: 85
+  - m_X: 42
+    m_Y: 167
+    m_Width: 29
+    m_Height: 35
+  - m_X: 99
+    m_Y: 264
+    m_Width: 44
+    m_Height: 87
+  - m_X: 118
+    m_Y: 165
+    m_Width: 46
+    m_Height: 87
+  - m_X: 146
+    m_Y: 0
+    m_Width: 42
+    m_Height: 83
+  - m_X: 0
+    m_Y: 773
+    m_Width: 39
+    m_Height: 97
+  m_FreeGlyphRects:
+  - m_X: 38
+    m_Y: 27
+    m_Width: 16
+    m_Height: 61
+  - m_X: 38
+    m_Y: 27
+    m_Width: 4
+    m_Height: 111
+  - m_X: 40
+    m_Y: 272
+    m_Width: 15
+    m_Height: 2
+  - m_X: 41
+    m_Y: 332
+    m_Width: 14
+    m_Height: 30
+  - m_X: 52
+    m_Y: 689
+    m_Width: 971
+    m_Height: 334
+  - m_X: 82
+    m_Y: 25
+    m_Width: 10
+    m_Height: 59
+  - m_X: 82
+    m_Y: 25
+    m_Width: 1
+    m_Height: 63
+  - m_X: 39
+    m_Y: 444
+    m_Width: 1
+    m_Height: 15
+  - m_X: 40
+    m_Y: 504
+    m_Width: 2
+    m_Height: 14
+  - m_X: 42
+    m_Y: 589
+    m_Width: 981
+    m_Height: 15
+  - m_X: 67
+    m_Y: 362
+    m_Width: 13
+    m_Height: 27
+  - m_X: 86
+    m_Y: 447
+    m_Width: 937
+    m_Height: 576
+  - m_X: 78
+    m_Y: 447
+    m_Width: 945
+    m_Height: 57
+  - m_X: 78
+    m_Y: 444
+    m_Width: 2
+    m_Height: 60
+  - m_X: 42
+    m_Y: 202
+    m_Width: 36
+    m_Height: 16
+  - m_X: 71
+    m_Y: 167
+    m_Width: 7
+    m_Height: 51
+  - m_X: 78
+    m_Y: 264
+    m_Width: 21
+    m_Height: 8
+  - m_X: 99
+    m_Y: 351
+    m_Width: 924
+    m_Height: 11
+  - m_X: 127
+    m_Y: 351
+    m_Width: 896
+    m_Height: 672
+  - m_X: 83
+    m_Y: 165
+    m_Width: 35
+    m_Height: 2
+  - m_X: 105
+    m_Y: 252
+    m_Width: 918
+    m_Height: 12
+  - m_X: 105
+    m_Y: 226
+    m_Width: 13
+    m_Height: 38
+  - m_X: 123
+    m_Y: 84
+    m_Width: 900
+    m_Height: 81
+  - m_X: 143
+    m_Y: 252
+    m_Width: 880
+    m_Height: 771
+  - m_X: 146
+    m_Y: 83
+    m_Width: 877
+    m_Height: 82
+  - m_X: 164
+    m_Y: 83
+    m_Width: 859
+    m_Height: 940
+  - m_X: 188
+    m_Y: 0
+    m_Width: 835
     m_Width: 835
     m_Height: 563
   - m_X: 159
@@ -1307,6 +1541,14 @@ MonoBehaviour:
     m_Y: 900
     m_Width: 866
     m_Height: 123
+  - m_X: 0
+    m_Y: 870
+    m_Width: 1023
+    m_Height: 153
+  - m_X: 39
+    m_Y: 773
+    m_Width: 984
+    m_Height: 250
   m_FontFeatureTable:
     m_MultipleSubstitutionRecords: []
     m_LigatureSubstitutionRecords:

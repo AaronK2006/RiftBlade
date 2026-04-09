@@ -74,8 +74,8 @@ public class PlayerAttack : MonoBehaviour
             var enemy = hit2D.GetComponentInParent<EnemyHealth>();
             if (enemy != null) enemy.TakeDamage(_scaledAttackDamage);
 
-            var guard = hit2D.GetComponentInParent<GuardHealth>();
-            if (guard != null) guard.TakeDamage(_scaledAttackDamage);
+            // var guard = hit2D.GetComponentInParent<GuardHealth>();
+            // if (guard != null) guard.TakeDamage(_scaledAttackDamage);
         }
     }
     

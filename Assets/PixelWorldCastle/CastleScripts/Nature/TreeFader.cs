@@ -26,7 +26,7 @@ public class RendererFader2 : MonoBehaviour
         {
             FadeOut();
 
-            if (BackgroundObjectAlpha == TRANSPARENT_ALPHA)
+            if (BackgroundObjectAlpha <= TRANSPARENT_ALPHA)
             {
                 m_Interactor.SpriteRenderer.sortingOrder = BackgroundObject.sortingOrder - 1;
             }

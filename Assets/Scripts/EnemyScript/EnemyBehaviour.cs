@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using Level_3_Scripts;
 using NUnit.Framework;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.Serialization;
 
 public class EnemyBehaviour : MonoBehaviour
@@ -10,6 +11,7 @@ public class EnemyBehaviour : MonoBehaviour
    [Header("Necessary Reference")]
    [SerializeField] private Transform playerObj;
    [SerializeField] private PlayerXP playerXp;
+   [SerializeField] private Loot shard;
    
    [Header("Attack Settings")]
    [SerializeField] private float attackRadius = 3f;
@@ -127,6 +129,11 @@ public class EnemyBehaviour : MonoBehaviour
    {
       Destroy(gameObject);
       playerXp.AddXp(xp);
+
+      if (SceneManager.GetActiveScene().name == "Level-3")
+      {
+         Instantiate(shard, transform.position, transform.rotation);
+      }
    }
 
    private void FacePlayer()

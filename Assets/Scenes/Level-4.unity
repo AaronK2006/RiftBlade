@@ -12658,7 +12658,7 @@ Tilemap:
       - {fileID: 1589248712, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 278972270, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1973069972, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3.0000002
+      m_AnimationSpeed: 3
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 98, y: 30, z: 0}
@@ -12762,7 +12762,7 @@ Tilemap:
       - {fileID: 1589248712, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 278972270, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1973069972, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3
+      m_AnimationSpeed: 3.0000002
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 107, y: 30, z: 0}
@@ -12918,7 +12918,7 @@ Tilemap:
       - {fileID: 1673238529, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -876450702, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1895307190, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3.0000002
+      m_AnimationSpeed: 3
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 96, y: 32, z: 0}
@@ -12990,7 +12990,7 @@ Tilemap:
       - {fileID: -824211814, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -1547347500, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -1547347500, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3.0000002
+      m_AnimationSpeed: 3
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 104, y: 32, z: 0}
@@ -13182,7 +13182,7 @@ Tilemap:
       - {fileID: -12820075, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -608699442, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1166934042, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3
+      m_AnimationSpeed: 3.0000002
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 109, y: 33, z: 0}
@@ -32337,29 +32337,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0a647258cb27b4b6280a6d927e6ab6b8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GuardController
-  waypoints: []
-  randomOrder: 0
-  moveSpeed: 2
-  arrivalDistance: 0.3
-  detectionTime: 2
-  swarmMoveSpeed: 3.5
-  attackRange: 1.2
-  attackDamage: 10
-  attackCooldown: 1.5
-  attackHitDelay: 0.3
-  lostSightTimeout: 4
-  attackPoint: {fileID: 0}
-  attackRadius: 0.8
-  playerLayer:
-    serializedVersion: 2
-    m_Bits: 0
-  obstacleLayer:
-    serializedVersion: 2
-    m_Bits: 0
-  stuckThreshold: 1.5
-  phaseDuration: 1.2
-  fov: {fileID: 0}
-  spriteRenderer: {fileID: 0}
 --- !u!4 &1165684612
 Transform:
   m_ObjectHideFlags: 0
@@ -153176,7 +153153,7 @@ MonoBehaviour:
   - Anyways... I'm pretty sure I heard that bush move. Something's off!
   screenPrompt: {fileID: 2135065811}
   screenPromptText: {fileID: 2135065810}
-  worldBubble: {fileID: 1338761114}
+  worldBubble: {fileID: 191156155}
   worldBubbleText: {fileID: 1210235082}
   npcMovement: {fileID: 0}
 --- !u!114 &2034045886

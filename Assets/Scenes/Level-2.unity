@@ -1024,6 +1024,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 4469813234197695364, guid: fd3b652af293fbd4aa1d1301e028d8bb, type: 3}
   m_PrefabInstance: {fileID: 1176765215}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &83938023 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1421347564845418710, guid: fd3b652af293fbd4aa1d1301e028d8bb, type: 3}
+  m_PrefabInstance: {fileID: 1176765215}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efbe41e31fa02054aa18061d3d2f6129, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventoryUI
 --- !u!1001 &109643777
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3304,6 +3315,10 @@ PrefabInstance:
       value: 0.8
       objectReference: {fileID: 0}
     - target: {fileID: 1977618288197609288, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
+      propertyPath: playerXp
+      value: 
+      objectReference: {fileID: 1142544484}
+    - target: {fileID: 1977618288197609288, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
       propertyPath: playerObj
       value: 
       objectReference: {fileID: 1101597533}
@@ -3319,6 +3334,10 @@ PrefabInstance:
       propertyPath: maxHealth
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 5000325192581745762, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 5d56f40d4cf014412a7daa0a150423ac, type: 2}
     - target: {fileID: 6779903529121510193, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
       propertyPath: m_Name
       value: EnemySample (6)
@@ -4500,8 +4519,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: His chamber is through the eastern gate... please... someone stop him...
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 57293fb32610e47c6b299e78c3ccffb5, type: 2}
-  m_sharedMaterial: {fileID: 8420855451640996527, guid: 57293fb32610e47c6b299e78c3ccffb5, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -4525,7 +4544,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 36.3
+  m_fontSize: 23.85
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -5260,6 +5279,10 @@ PrefabInstance:
       value: 0.8
       objectReference: {fileID: 0}
     - target: {fileID: 1977618288197609288, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
+      propertyPath: playerXp
+      value: 
+      objectReference: {fileID: 1142544484}
+    - target: {fileID: 1977618288197609288, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
       propertyPath: playerObj
       value: 
       objectReference: {fileID: 1101597533}
@@ -5275,6 +5298,10 @@ PrefabInstance:
       propertyPath: maxHealth
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 5000325192581745762, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 5d56f40d4cf014412a7daa0a150423ac, type: 2}
     - target: {fileID: 6779903529121510193, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
       propertyPath: m_Name
       value: EnemySample (7)
@@ -5531,6 +5558,10 @@ PrefabInstance:
       value: 0.8
       objectReference: {fileID: 0}
     - target: {fileID: 1977618288197609288, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
+      propertyPath: playerXp
+      value: 
+      objectReference: {fileID: 1142544484}
+    - target: {fileID: 1977618288197609288, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
       propertyPath: playerObj
       value: 
       objectReference: {fileID: 1101597533}
@@ -5546,6 +5577,10 @@ PrefabInstance:
       propertyPath: maxHealth
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 5000325192581745762, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 5d56f40d4cf014412a7daa0a150423ac, type: 2}
     - target: {fileID: 6779903529121510193, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
       propertyPath: m_Name
       value: EnemySample (2)
@@ -7547,6 +7582,7 @@ MonoBehaviour:
     m_Bits: 64
   attackPoint: {fileID: 1587780103}
   playerXp: {fileID: 1142544484}
+  inventoryUI: {fileID: 83938023}
 --- !u!70 &1101597538
 CapsuleCollider2D:
   m_ObjectHideFlags: 0
@@ -9032,6 +9068,10 @@ PrefabInstance:
       value: 0.8
       objectReference: {fileID: 0}
     - target: {fileID: 1977618288197609288, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
+      propertyPath: playerXp
+      value: 
+      objectReference: {fileID: 1142544484}
+    - target: {fileID: 1977618288197609288, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
       propertyPath: playerObj
       value: 
       objectReference: {fileID: 1101597533}
@@ -9047,6 +9087,10 @@ PrefabInstance:
       propertyPath: maxHealth
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 5000325192581745762, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 5d56f40d4cf014412a7daa0a150423ac, type: 2}
     - target: {fileID: 6779903529121510193, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
       propertyPath: m_Name
       value: EnemySample (5)
@@ -10062,6 +10106,10 @@ PrefabInstance:
       value: 0.8
       objectReference: {fileID: 0}
     - target: {fileID: 1977618288197609288, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
+      propertyPath: playerXp
+      value: 
+      objectReference: {fileID: 1142544484}
+    - target: {fileID: 1977618288197609288, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
       propertyPath: playerObj
       value: 
       objectReference: {fileID: 1101597533}
@@ -10077,6 +10125,10 @@ PrefabInstance:
       propertyPath: maxHealth
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 5000325192581745762, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 5d56f40d4cf014412a7daa0a150423ac, type: 2}
     - target: {fileID: 6779903529121510193, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
       propertyPath: m_Name
       value: EnemySample (1)
@@ -10261,6 +10313,10 @@ PrefabInstance:
       value: 0.8
       objectReference: {fileID: 0}
     - target: {fileID: 1977618288197609288, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
+      propertyPath: playerXp
+      value: 
+      objectReference: {fileID: 1142544484}
+    - target: {fileID: 1977618288197609288, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
       propertyPath: playerObj
       value: 
       objectReference: {fileID: 1101597533}
@@ -10276,6 +10332,10 @@ PrefabInstance:
       propertyPath: maxHealth
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 5000325192581745762, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 5d56f40d4cf014412a7daa0a150423ac, type: 2}
     - target: {fileID: 6779903529121510193, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
       propertyPath: m_Name
       value: EnemySample (8)
@@ -65249,7 +65309,7 @@ Tilemap:
       - {fileID: 1589248712, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 278972270, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1973069972, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3
+      m_AnimationSpeed: 3.0000002
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 74, y: 22, z: 0}
@@ -65261,7 +65321,7 @@ Tilemap:
       - {fileID: 1673238529, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -876450702, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1895307190, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3
+      m_AnimationSpeed: 3.0000002
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 69, y: 23, z: 0}
@@ -65309,7 +65369,7 @@ Tilemap:
       - {fileID: -824211814, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -1547347500, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -1547347500, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3.0000002
+      m_AnimationSpeed: 3
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 73, y: 23, z: 0}
@@ -66081,6 +66141,10 @@ PrefabInstance:
       value: 0.8
       objectReference: {fileID: 0}
     - target: {fileID: 1977618288197609288, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
+      propertyPath: playerXp
+      value: 
+      objectReference: {fileID: 1142544484}
+    - target: {fileID: 1977618288197609288, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
       propertyPath: playerObj
       value: 
       objectReference: {fileID: 1101597533}
@@ -66096,6 +66160,10 @@ PrefabInstance:
       propertyPath: maxHealth
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 5000325192581745762, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 5d56f40d4cf014412a7daa0a150423ac, type: 2}
     - target: {fileID: 6779903529121510193, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
       propertyPath: m_Name
       value: EnemySample
@@ -66318,8 +66386,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "The Chronomancer\u2026 he's stopped everything\u2026"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 57293fb32610e47c6b299e78c3ccffb5, type: 2}
-  m_sharedMaterial: {fileID: 8420855451640996527, guid: 57293fb32610e47c6b299e78c3ccffb5, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -66343,7 +66411,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 42
+  m_fontSize: 23.85
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -66857,8 +66925,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AttackPointHelper
   player: {fileID: 1101597534}
-  leftOffsetDistance: {x: -2, y: 0}
-  rightOffsetDistance: {x: -2, y: 0}
+  leftOffsetDistance: {x: -2, y: 0, z: 0}
+  rightOffsetDistance: {x: -2, y: 0, z: 0}
 --- !u!1 &1592849006
 GameObject:
   m_ObjectHideFlags: 0
@@ -67163,7 +67231,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 0
-  orthographic size: 5.8125
+  orthographic size: 6.546875
   m_Depth: 0
   m_CullingMask:
     serializedVersion: 2
@@ -68432,6 +68500,10 @@ PrefabInstance:
       value: 0.8
       objectReference: {fileID: 0}
     - target: {fileID: 1977618288197609288, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
+      propertyPath: playerXp
+      value: 
+      objectReference: {fileID: 1142544484}
+    - target: {fileID: 1977618288197609288, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
       propertyPath: playerObj
       value: 
       objectReference: {fileID: 1101597533}
@@ -68447,6 +68519,10 @@ PrefabInstance:
       propertyPath: maxHealth
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 5000325192581745762, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 5d56f40d4cf014412a7daa0a150423ac, type: 2}
     - target: {fileID: 6779903529121510193, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
       propertyPath: m_Name
       value: EnemySample (3)
@@ -69746,8 +69822,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: The gate... go through... end this...
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 57293fb32610e47c6b299e78c3ccffb5, type: 2}
-  m_sharedMaterial: {fileID: 8420855451640996527, guid: 57293fb32610e47c6b299e78c3ccffb5, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -69771,7 +69847,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 42
+  m_fontSize: 31.85
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -70313,6 +70389,7 @@ MonoBehaviour:
   wave1Enemies: {fileID: 501444415}
   wave2Enemies: {fileID: 222329377}
   wave3Enemies: {fileID: 1933073234}
+  teleportObject: {fileID: 0}
   popupDuration: 3
   timeBetweenWaves: 3
 --- !u!4 &2065359720
@@ -71007,6 +71084,10 @@ PrefabInstance:
       value: 0.8
       objectReference: {fileID: 0}
     - target: {fileID: 1977618288197609288, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
+      propertyPath: playerXp
+      value: 
+      objectReference: {fileID: 1142544484}
+    - target: {fileID: 1977618288197609288, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
       propertyPath: playerObj
       value: 
       objectReference: {fileID: 1101597533}
@@ -71022,6 +71103,10 @@ PrefabInstance:
       propertyPath: maxHealth
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 5000325192581745762, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 5d56f40d4cf014412a7daa0a150423ac, type: 2}
     - target: {fileID: 6779903529121510193, guid: 5756a68fb7059483d9a00271b4e05547, type: 3}
       propertyPath: m_Name
       value: EnemySample (9)

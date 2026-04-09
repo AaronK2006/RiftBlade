@@ -15,7 +15,7 @@ public class NPCInteraction : MonoBehaviour
     public GameObject worldBubble;
     public TextMeshProUGUI worldBubbleText;
 
-    private string[] dialogue = new string[]
+    public string[] dialogue = new string[]
     {
         "...You look just like him.",
         "Your father passed through here years ago.",

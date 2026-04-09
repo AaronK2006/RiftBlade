@@ -3,9 +3,12 @@ using TMPro;
 
 public class NPCInteraction : MonoBehaviour
 {
+    [Header("Interaction")]
     public float interactionRadius = 4f;
-    private Transform player;
-    private bool hasSpoken = false;
+
+    [Header("Dialogue")]
+    [TextArea(2, 5)]
+    [SerializeField] private string[] dialogue;  // set per-NPC in Inspector
 
     [Header("Screen Prompt")]
     public GameObject screenPrompt;
@@ -15,94 +18,90 @@ public class NPCInteraction : MonoBehaviour
     public GameObject worldBubble;
     public TextMeshProUGUI worldBubbleText;
 
-    private string[] dialogue = new string[]
-    {
-        "...You look just like him.",
-        "Your father passed through here years ago.",
-        "Time itself is fracturing. The Yarg stir in the rifts.",
-        "Follow the rifts and seal them before the Yarg merge them.",
-        "Go. Before the next loop begins."
-    };
-
-    private int currentLine = 0;
-    private bool inRange = false;
-    private bool dialogueActive = false;
-    private bool hasStarted = false; // tracks if dialogue was ever opened
-
-    [Tooltip("If empty, resolved from this object or children in Start.")]
     [SerializeField] private NPCMovement npcMovement;
 
-    void Start()
+    private Transform _player;
+    private int  _currentLine   = 0;
+    private bool _inRange       = false;
+    private bool _dialogueActive = false;
+    private bool _hasSpoken     = false;
+
+    private void Start()
     {
-        
-        GameObject playerObj = GameObject.FindWithTag("Player");
-        if (playerObj == null)
-        {
-            Debug.Log("No Player Found");
-        }
-        if (playerObj != null)
-            player = playerObj.transform;
+        _player = GameObject.FindWithTag("Player")?.transform;
 
         if (npcMovement == null)
             npcMovement = GetComponent<NPCMovement>() ?? GetComponentInChildren<NPCMovement>(true);
 
-        screenPrompt.SetActive(false);
-        worldBubble.SetActive(false);
-
-        if (screenPromptText != null)
-            screenPromptText.text = "Press E to continue";
-        
-        Debug.Log($"screenPrompt self={screenPrompt.activeSelf}, inHierarchy={screenPrompt.activeInHierarchy}", this);
-        Debug.Log($"worldBubble self={worldBubble.activeSelf}, inHierarchy={worldBubble.activeInHierarchy}", this);
+        if (screenPrompt != null) screenPrompt.SetActive(false);
+        if (worldBubble  != null) worldBubble.SetActive(false);
     }
 
-    void Update()
+    private void Update()
     {
-        if (!player || hasSpoken) return;
-        
-        float distance = Vector2.Distance(transform.position, player.position);
-        inRange = distance <= interactionRadius;
+        if (_player == null || _hasSpoken) return;
 
-        if (inRange && !dialogueActive)
+        _inRange = Vector2.Distance(transform.position, _player.position) <= interactionRadius;
+
+        // Show/hide prompt when entering/leaving range
+        if (_inRange && !_dialogueActive)
         {
-            
-            ResumeDialogue(); // resume wherever we left off
+            if (screenPrompt != null) screenPrompt.SetActive(true);
+            if (screenPromptText != null) screenPromptText.text = "Press E to talk";
         }
-        else if (!inRange && dialogueActive)
+        else if (!_inRange && !_dialogueActive)
         {
-            PauseDialogue(); // just hide, don't reset
+            if (screenPrompt != null) screenPrompt.SetActive(false);
         }
 
-        if (dialogueActive && Input.GetKeyDown(KeyCode.E))
+        // Leave range mid-dialogue — pause it
+        if (!_inRange && _dialogueActive)
         {
-            NextLine();
+            PauseDialogue();
+            return;
+        }
+
+        if (!_inRange) return;
+
+        // E to start or advance dialogue
+        if (Input.GetKeyDown(KeyCode.E))
+        {
+            if (!_dialogueActive)
+                StartDialogue();
+            else
+                NextLine();
         }
     }
 
-    void ResumeDialogue()
+    private void StartDialogue()
     {
-        dialogueActive = true;
-        hasStarted = true;
-
-        screenPromptText.text = "Press E to continue";
-        screenPrompt.SetActive(true);
-        worldBubble.SetActive(true);
-        worldBubbleText.text = dialogue[currentLine];
-    }
-
-    void PauseDialogue()
-    {
-        dialogueActive = false;
-        screenPrompt.SetActive(false);
-        worldBubble.SetActive(false);
-    }
-
-    void NextLine()
-    {
-        currentLine++;
-        if (currentLine < dialogue.Length)
+        if (dialogue == null || dialogue.Length == 0)
         {
-            worldBubbleText.text = dialogue[currentLine];
+            Debug.LogWarning($"[NPCInteraction] {name}: no dialogue lines set.");
+            return;
+        }
+
+        _currentLine    = 0;
+        _dialogueActive = true;
+
+        if (screenPromptText != null) screenPromptText.text = "Press E to continue";
+        if (worldBubble      != null) worldBubble.SetActive(true);
+        if (worldBubbleText  != null) worldBubbleText.text = dialogue[_currentLine];
+    }
+
+    private void PauseDialogue()
+    {
+        _dialogueActive = false;
+        if (screenPrompt != null) screenPrompt.SetActive(false);
+        if (worldBubble  != null) worldBubble.SetActive(false);
+    }
+
+    private void NextLine()
+    {
+        _currentLine++;
+        if (_currentLine < dialogue.Length)
+        {
+            if (worldBubbleText != null) worldBubbleText.text = dialogue[_currentLine];
         }
         else
         {
@@ -110,14 +109,20 @@ public class NPCInteraction : MonoBehaviour
         }
     }
 
-    void EndDialogue()
+    private void EndDialogue()
     {
-        dialogueActive = false;
-        hasSpoken = true;
-        screenPrompt.SetActive(false);
-        worldBubble.SetActive(false);
+        _dialogueActive = false;
+        _hasSpoken      = true;
 
-        if (npcMovement != null)
-            npcMovement.UnlockMovement();
+        if (screenPrompt != null) screenPrompt.SetActive(false);
+        if (worldBubble  != null) worldBubble.SetActive(false);
+
+        if (npcMovement != null) npcMovement.UnlockMovement();
+    }
+
+    private void OnDrawGizmosSelected()
+    {
+        Gizmos.color = Color.cyan;
+        Gizmos.DrawWireSphere(transform.position, interactionRadius);
     }
 }

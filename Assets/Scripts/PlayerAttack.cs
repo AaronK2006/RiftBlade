@@ -57,8 +57,7 @@ public class PlayerAttack : MonoBehaviour
         _hitColliders.Clear();
         _animator.SetTrigger(TriggerAttack);
         yield return new WaitForSeconds(attackCooldown);
-
-        _hitColliders.Clear();
+        
         _isAttacking = false;
     }
 

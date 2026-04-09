@@ -23,4 +23,9 @@ public class EnemyHealth : MonoBehaviour
             _animator.SetTrigger(Death);
         }
     }
+
+    private void Killed()
+    {
+        Destroy(gameObject);
+    }
 }

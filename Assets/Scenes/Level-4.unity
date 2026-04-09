@@ -1155,7 +1155,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 981850b8fec182d4db555e0a392f86b8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCInteraction
-  interactionRadius: 1
+  interactionRadius: 1.2
+  _playerMovement: {fileID: 1741360264}
   dialogue:
   - Well hello there young warrior, Scar resides over this land; the ruler of the
     yarg lies in his cabin across his field of devoted soldiers, find him and release
@@ -1163,7 +1164,7 @@ MonoBehaviour:
   screenPrompt: {fileID: 2135065811}
   screenPromptText: {fileID: 2135065810}
   worldBubble: {fileID: 1338761114}
-  worldBubbleText: {fileID: 1210235082}
+  worldBubbleText: {fileID: 1675267573}
   npcMovement: {fileID: 0}
 --- !u!1 &41652431
 GameObject:
@@ -7451,7 +7452,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 981850b8fec182d4db555e0a392f86b8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCInteraction
-  interactionRadius: 1
+  interactionRadius: 1.2
+  _playerMovement: {fileID: 1741360264}
   dialogue:
   - My life has been stolen from me, when Scar came with his army and his three yarg
     generals, my life was ruined... Now they protect him from any who dare attack
@@ -7459,7 +7461,7 @@ MonoBehaviour:
   screenPrompt: {fileID: 2135065811}
   screenPromptText: {fileID: 2135065810}
   worldBubble: {fileID: 191156155}
-  worldBubbleText: {fileID: 1210235082}
+  worldBubbleText: {fileID: 641953880}
   npcMovement: {fileID: 0}
 --- !u!114 &268175792
 MonoBehaviour:
@@ -13637,7 +13639,7 @@ Tilemap:
       - {fileID: 1673238529, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -876450702, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1895307190, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3
+      m_AnimationSpeed: 3.0000002
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 96, y: 30, z: 0}
@@ -13753,7 +13755,7 @@ Tilemap:
       - {fileID: 1589248712, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 278972270, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1973069972, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3
+      m_AnimationSpeed: 3.0000002
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 106, y: 30, z: 0}
@@ -13993,7 +13995,7 @@ Tilemap:
       - {fileID: -824211814, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -1547347500, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -1547347500, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3.0000002
+      m_AnimationSpeed: 3
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 104, y: 32, z: 0}
@@ -14005,7 +14007,7 @@ Tilemap:
       - {fileID: -824211814, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -1547347500, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -1547347500, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3
+      m_AnimationSpeed: 3.0000002
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 105, y: 32, z: 0}
@@ -14185,7 +14187,7 @@ Tilemap:
       - {fileID: -12820075, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -608699442, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1166934042, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3.0000002
+      m_AnimationSpeed: 3
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 109, y: 33, z: 0}
@@ -14473,7 +14475,7 @@ Tilemap:
       - {fileID: -1816676762, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1550535545, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 644853507, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3.0000002
+      m_AnimationSpeed: 3
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 111, y: 35, z: 0}
@@ -14569,7 +14571,7 @@ Tilemap:
       - {fileID: -1524212778, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1144353220, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -173998313, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3.0000002
+      m_AnimationSpeed: 3
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 108, y: 36, z: 0}
@@ -148188,7 +148190,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 981850b8fec182d4db555e0a392f86b8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCInteraction
-  interactionRadius: 1
+  interactionRadius: 1.2
+  _playerMovement: {fileID: 1741360264}
   dialogue:
   - Find your weapons and leave, Scar must be defeated to finally bring peace to
     the time continum. You need to venture through the bush to get to the other side...
@@ -158600,15 +158603,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 981850b8fec182d4db555e0a392f86b8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCInteraction
-  interactionRadius: 1
+  interactionRadius: 1.2
+  _playerMovement: {fileID: 1741360264}
   dialogue:
   - Well Warrior, look for pots and potions ... or maybe this level is driving me
     a little crazy. FInd your armor and steel and get out of here. Rumour has it
     there's holes in the walls...
   screenPrompt: {fileID: 2135065811}
   screenPromptText: {fileID: 2135065810}
-  worldBubble: {fileID: 191156155}
-  worldBubbleText: {fileID: 1210235082}
+  worldBubble: {fileID: 150620930}
+  worldBubbleText: {fileID: 519218772}
   npcMovement: {fileID: 0}
 --- !u!114 &2034045886
 MonoBehaviour:

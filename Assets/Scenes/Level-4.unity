@@ -1006,7 +1006,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 981850b8fec182d4db555e0a392f86b8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCInteraction
-  interactionRadius: 1
+  interactionRadius: 1.2
+  _playerMovement: {fileID: 1741360264}
   dialogue:
   - Well hello there young one! Welcome to our prison.
   - We've been here for... well we can't really remember but, I fear too long. Yet
@@ -1019,7 +1020,7 @@ MonoBehaviour:
   screenPrompt: {fileID: 2135065811}
   screenPromptText: {fileID: 2135065810}
   worldBubble: {fileID: 1338761114}
-  worldBubbleText: {fileID: 1210235082}
+  worldBubbleText: {fileID: 1675267573}
   npcMovement: {fileID: 0}
 --- !u!1 &41652431
 GameObject:
@@ -7159,13 +7160,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 981850b8fec182d4db555e0a392f86b8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCInteraction
-  interactionRadius: 1
+  interactionRadius: 1.2
+  _playerMovement: {fileID: 1741360264}
   dialogue:
   - My life has been stolen from me... what wil i do...
   screenPrompt: {fileID: 2135065811}
   screenPromptText: {fileID: 2135065810}
   worldBubble: {fileID: 191156155}
-  worldBubbleText: {fileID: 1210235082}
+  worldBubbleText: {fileID: 641953880}
   npcMovement: {fileID: 0}
 --- !u!114 &268175792
 MonoBehaviour:
@@ -12580,7 +12582,7 @@ Tilemap:
       - {fileID: 1589248712, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 278972270, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1973069972, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3.0000002
+      m_AnimationSpeed: 3
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 99, y: 30, z: 0}
@@ -12592,7 +12594,7 @@ Tilemap:
       - {fileID: -1521281165, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -254338126, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 285618632, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3.0000002
+      m_AnimationSpeed: 3
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 100, y: 30, z: 0}
@@ -12612,7 +12614,7 @@ Tilemap:
       - {fileID: 1848616284, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -151893181, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 774900924, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3
+      m_AnimationSpeed: 3.0000002
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 102, y: 30, z: 0}
@@ -12684,7 +12686,7 @@ Tilemap:
       - {fileID: 1673238529, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -876450702, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1895307190, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3
+      m_AnimationSpeed: 3.0000002
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 96, y: 31, z: 0}
@@ -12756,7 +12758,7 @@ Tilemap:
       - {fileID: -824211814, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -1547347500, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -1547347500, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3
+      m_AnimationSpeed: 3.0000002
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 104, y: 31, z: 0}
@@ -12828,7 +12830,7 @@ Tilemap:
       - {fileID: 1673238529, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -876450702, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1895307190, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3.0000002
+      m_AnimationSpeed: 3
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 96, y: 32, z: 0}
@@ -13184,7 +13186,7 @@ Tilemap:
       - {fileID: 1370704207, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1285237130, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1711485187, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3
+      m_AnimationSpeed: 3.0000002
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 101, y: 34, z: 0}
@@ -13488,7 +13490,7 @@ Tilemap:
       - {fileID: -1524212778, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1144353220, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -173998313, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3
+      m_AnimationSpeed: 3.0000002
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 109, y: 36, z: 0}
@@ -13548,7 +13550,7 @@ Tilemap:
       - {fileID: -1524212778, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1144353220, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -173998313, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3.0000002
+      m_AnimationSpeed: 3
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 105, y: 37, z: 0}
@@ -14891,24 +14893,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 532016067862848687, guid: 20dabf35391724ddf956c4711ff59e1c, type: 3}
   m_PrefabInstance: {fileID: 1741360263}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &488101951
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 488101937}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6ac3aa82ffa39374498fa399f38f7e8b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HUDManager
-  hpBarImage: {fileID: 0}
-  hpBarFrames: []
-  player: {fileID: 0}
-  screenPrompt: {fileID: 0}
-  screenPromptText: {fileID: 0}
-  currentHP: 7
 --- !u!4 &488101962 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8403028576039863277, guid: 20dabf35391724ddf956c4711ff59e1c, type: 3}
@@ -143139,7 +143123,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 981850b8fec182d4db555e0a392f86b8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCInteraction
-  interactionRadius: 1
+  interactionRadius: 1.2
+  _playerMovement: {fileID: 1741360264}
   dialogue:
   - I will not speak to peasents, no matter where I find myself!
   - Get away from me scowndrel, the grass is greener elsewhere!
@@ -144219,7 +144204,7 @@ PrefabInstance:
     - target: {fileID: 2225230159636257088, guid: 20dabf35391724ddf956c4711ff59e1c, type: 3}
       propertyPath: hudManager
       value: 
-      objectReference: {fileID: 488101951}
+      objectReference: {fileID: 1991776550}
     - target: {fileID: 3996789162377866726, guid: 20dabf35391724ddf956c4711ff59e1c, type: 3}
       propertyPath: m_Layer
       value: 7
@@ -144290,15 +144275,6 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 532016067862848687, guid: 20dabf35391724ddf956c4711ff59e1c, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 488101951}
-    - targetCorrespondingSourceObject: {fileID: 532016067862848687, guid: 20dabf35391724ddf956c4711ff59e1c, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1741360274}
-    - targetCorrespondingSourceObject: {fileID: 532016067862848687, guid: 20dabf35391724ddf956c4711ff59e1c, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1741360282}
-    - targetCorrespondingSourceObject: {fileID: 532016067862848687, guid: 20dabf35391724ddf956c4711ff59e1c, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 1741360295}
   m_SourcePrefab: {fileID: 100100000, guid: 20dabf35391724ddf956c4711ff59e1c, type: 3}
 --- !u!114 &1741360264 stripped
@@ -144312,64 +144288,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e221336d649204684b7a02164f458d9c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
---- !u!114 &1741360266 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 2225230159636257088, guid: 20dabf35391724ddf956c4711ff59e1c, type: 3}
-  m_PrefabInstance: {fileID: 1741360263}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 488101937}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 38657e53d595c4786a735d2b968f073c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
---- !u!114 &1741360267 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 7898353184246641079, guid: 20dabf35391724ddf956c4711ff59e1c, type: 3}
-  m_PrefabInstance: {fileID: 1741360263}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 488101937}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 868e61d8d630a4e7ba7083c99c132f66, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerAttack
---- !u!114 &1741360274
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 488101937}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: dda0348bf4f5b0746867a4c788c45176, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::StatModifier
-  playerHealth: {fileID: 1741360266}
-  playerAttack: {fileID: 1741360267}
-  playerMovement: {fileID: 1741360264}
---- !u!114 &1741360282
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 488101937}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 868e61d8d630a4e7ba7083c99c132f66, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerAttack
-  attackReach: 1.2
-  attackCooldown: 0.35
-  enemyLayer:
-    serializedVersion: 2
-    m_Bits: 256
-  attackPoint: {fileID: 2096284974299630845, guid: 20dabf35391724ddf956c4711ff59e1c, type: 3}
-  playerXp: {fileID: 0}
-  inventoryUI: {fileID: 0}
-  attackDamage: 10
 --- !u!95 &1741360288 stripped
 Animator:
   m_CorrespondingSourceObject: {fileID: 1439806510492556957, guid: 20dabf35391724ddf956c4711ff59e1c, type: 3}
@@ -151325,6 +151243,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 9f1629f86775b3e488897d568d23b940, type: 3}
+--- !u!114 &1991776550 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8236467531588357866, guid: fd3b652af293fbd4aa1d1301e028d8bb, type: 3}
+  m_PrefabInstance: {fileID: 2135065808}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ac3aa82ffa39374498fa399f38f7e8b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HUDManager
 --- !u!1001 &1995404508
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -152411,15 +152340,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 981850b8fec182d4db555e0a392f86b8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCInteraction
-  interactionRadius: 1
+  interactionRadius: 1.2
+  _playerMovement: {fileID: 1741360264}
   dialogue:
   - Hell Warrior, look for pots and potions ... or maybe this level is driving me
     a little crazy
   - Anyways... I'm pretty sure I heard that bush move. Something's off!
   screenPrompt: {fileID: 2135065811}
   screenPromptText: {fileID: 2135065810}
-  worldBubble: {fileID: 191156155}
-  worldBubbleText: {fileID: 1210235082}
+  worldBubble: {fileID: 150620930}
+  worldBubbleText: {fileID: 519218772}
   npcMovement: {fileID: 0}
 --- !u!114 &2034045886
 MonoBehaviour:

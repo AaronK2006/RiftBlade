@@ -5,6 +5,7 @@ public class NPCInteraction : MonoBehaviour
 {
     [Header("Interaction")]
     public float interactionRadius = 4f;
+    [SerializeField] private PlayerMovement _playerMovement;
 
     [Header("Dialogue")]
     [TextArea(2, 5)]
@@ -28,7 +29,9 @@ public class NPCInteraction : MonoBehaviour
 
     private void Start()
     {
-        _player = GameObject.FindWithTag("Player")?.transform;
+        _player = _playerMovement.transform;
+        if (!_player)
+            _player = GameObject.FindGameObjectWithTag("Player").transform;
 
         if (npcMovement == null)
             npcMovement = GetComponent<NPCMovement>() ?? GetComponentInChildren<NPCMovement>(true);
@@ -41,8 +44,11 @@ public class NPCInteraction : MonoBehaviour
     {
         if (_player == null || _hasSpoken) return;
 
-        _inRange = Vector2.Distance(transform.position, _player.position) <= interactionRadius;
-
+        float distance = Vector2.Distance(transform.position, _player.position);
+        
+        _inRange = distance <= interactionRadius;
+        Debug.Log($"dist: {distance}, interactionRadius: {interactionRadius}, inRange: {_inRange}");
+        
         // Show/hide prompt when entering/leaving range
         if (_inRange && !_dialogueActive)
         {
@@ -62,7 +68,8 @@ public class NPCInteraction : MonoBehaviour
         }
 
         if (!_inRange) return;
-
+        
+        Debug.Log("Update");
         // E to start or advance dialogue
         if (Input.GetKeyDown(KeyCode.E))
         {
@@ -112,11 +119,10 @@ public class NPCInteraction : MonoBehaviour
     private void EndDialogue()
     {
         _dialogueActive = false;
-        _hasSpoken      = true;
+        _hasSpoken = true;
 
         if (screenPrompt != null) screenPrompt.SetActive(false);
         if (worldBubble  != null) worldBubble.SetActive(false);
-
         if (npcMovement != null) npcMovement.UnlockMovement();
     }
 

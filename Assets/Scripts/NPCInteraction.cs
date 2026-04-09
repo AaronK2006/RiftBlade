@@ -15,13 +15,21 @@ public class NPCInteraction : MonoBehaviour
     public GameObject worldBubble;
     public TextMeshProUGUI worldBubbleText;
 
-    public string[] dialogue = new string[]
+    private string[] dialogue = new string[]
     {
-        "...You look just like him.",
-        "Your father passed through here years ago.",
-        "Time itself is fracturing. The Yarg stir in the rifts.",
-        "Follow the rifts and seal them before the Yarg merge them.",
-        "Go. Before the next loop begins."
+        "Impossible...",
+        "I have lived through a thousand timelines, and in every one...",
+        "..I had won.",
+        "You think you've stopped this?.." ,
+        "You've only delayed the inevitable fracture.",
+        "The rifts were never mine to control....", 
+        "they were always meant to consume everything,..",
+        "including you.",
+        "I simply chose to ride the wave rather than drown in it.",
+        "Your father understood that, in the end.",
+        "That is why I respected him enough to kill him myself.",
+        "Go ahead, seal your little maze...",
+        "but know that some cracks can never truly be closed."
     };
 
     private int currentLine = 0;

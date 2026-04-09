@@ -1156,6 +1156,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCInteraction
   interactionRadius: 1
+  _playerMovement: {fileID: 1741360264}
   dialogue:
   - Well hello there young one! Welcome to our prison.
   - We've been here for... well we can't really remember but, I fear too long. Yet
@@ -1168,7 +1169,7 @@ MonoBehaviour:
   screenPrompt: {fileID: 2135065811}
   screenPromptText: {fileID: 2135065810}
   worldBubble: {fileID: 1338761114}
-  worldBubbleText: {fileID: 1210235082}
+  worldBubbleText: {fileID: 1675267573}
   npcMovement: {fileID: 0}
 --- !u!1 &41652431
 GameObject:
@@ -7452,12 +7453,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCInteraction
   interactionRadius: 1
+  _playerMovement: {fileID: 1741360264}
   dialogue:
   - My life has been stolen from me... what wil i do...
   screenPrompt: {fileID: 2135065811}
   screenPromptText: {fileID: 2135065810}
   worldBubble: {fileID: 191156155}
-  worldBubbleText: {fileID: 1210235082}
+  worldBubbleText: {fileID: 641953880}
   npcMovement: {fileID: 0}
 --- !u!114 &268175792
 MonoBehaviour:
@@ -8153,10 +8155,8 @@ MonoBehaviour:
   attackPoint: {fileID: 0}
   attackRadius: 0.8
   playerLayer:
-    serializedVersion: 2
     m_Bits: 0
   obstacleLayer:
-    serializedVersion: 2
     m_Bits: 0
   stuckThreshold: 1.5
   phaseDuration: 1.2
@@ -13518,7 +13518,7 @@ Tilemap:
       - {fileID: 1589248712, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 278972270, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1973069972, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3.0000002
+      m_AnimationSpeed: 3
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 98, y: 30, z: 0}
@@ -13574,7 +13574,7 @@ Tilemap:
       - {fileID: 1589248712, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 278972270, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1973069972, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3
+      m_AnimationSpeed: 3.0000002
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 103, y: 30, z: 0}
@@ -13586,7 +13586,7 @@ Tilemap:
       - {fileID: 1589248712, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 278972270, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1973069972, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3
+      m_AnimationSpeed: 3.0000002
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 104, y: 30, z: 0}
@@ -13634,7 +13634,7 @@ Tilemap:
       - {fileID: 1673238529, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -876450702, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1895307190, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3
+      m_AnimationSpeed: 3.0000002
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 96, y: 31, z: 0}
@@ -13646,7 +13646,7 @@ Tilemap:
       - {fileID: -89032948, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 590992596, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -478821957, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3
+      m_AnimationSpeed: 3.0000002
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 97, y: 31, z: 0}
@@ -13850,7 +13850,7 @@ Tilemap:
       - {fileID: -824211814, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -1547347500, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -1547347500, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3
+      m_AnimationSpeed: 3.0000002
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 104, y: 32, z: 0}
@@ -13862,7 +13862,7 @@ Tilemap:
       - {fileID: -824211814, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -1547347500, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -1547347500, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3
+      m_AnimationSpeed: 3.0000002
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 105, y: 32, z: 0}
@@ -13946,7 +13946,7 @@ Tilemap:
       - {fileID: -824211814, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -1547347500, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -1547347500, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3
+      m_AnimationSpeed: 3.0000002
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 99, y: 33, z: 0}
@@ -14110,7 +14110,7 @@ Tilemap:
       - {fileID: -1524212778, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1144353220, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -173998313, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3
+      m_AnimationSpeed: 3.0000002
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 99, y: 34, z: 0}
@@ -14230,7 +14230,7 @@ Tilemap:
       - {fileID: -644466049, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -458112714, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -833642388, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3
+      m_AnimationSpeed: 3.0000002
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 100, y: 35, z: 0}
@@ -14354,7 +14354,7 @@ Tilemap:
       - {fileID: 485647468, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -127708905, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 346783237, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3.0000002
+      m_AnimationSpeed: 3
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 101, y: 36, z: 0}
@@ -14366,7 +14366,7 @@ Tilemap:
       - {fileID: -1524212778, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: 1144353220, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
       - {fileID: -173998313, guid: fd8b98ee14ffec14fa5e00725384ce1c, type: 3}
-      m_AnimationSpeed: 3.0000002
+      m_AnimationSpeed: 3
       m_AnimationTimeOffset: 0
       m_Flags: 0
   - first: {x: 102, y: 36, z: 0}
@@ -15316,10 +15316,8 @@ MonoBehaviour:
   attackPoint: {fileID: 0}
   attackRadius: 0.8
   playerLayer:
-    serializedVersion: 2
     m_Bits: 0
   obstacleLayer:
-    serializedVersion: 2
     m_Bits: 0
   stuckThreshold: 1.5
   phaseDuration: 1.2
@@ -28162,10 +28160,8 @@ MonoBehaviour:
   attackPoint: {fileID: 0}
   attackRadius: 0.8
   playerLayer:
-    serializedVersion: 2
     m_Bits: 0
   obstacleLayer:
-    serializedVersion: 2
     m_Bits: 0
   stuckThreshold: 1.5
   phaseDuration: 1.2
@@ -33528,10 +33524,8 @@ MonoBehaviour:
   attackPoint: {fileID: 0}
   attackRadius: 0.8
   playerLayer:
-    serializedVersion: 2
     m_Bits: 0
   obstacleLayer:
-    serializedVersion: 2
     m_Bits: 0
   stuckThreshold: 1.5
   phaseDuration: 1.2
@@ -35050,10 +35044,8 @@ MonoBehaviour:
   attackPoint: {fileID: 0}
   attackRadius: 0.8
   playerLayer:
-    serializedVersion: 2
     m_Bits: 0
   obstacleLayer:
-    serializedVersion: 2
     m_Bits: 0
   stuckThreshold: 1.5
   phaseDuration: 1.2
@@ -147709,6 +147701,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCInteraction
   interactionRadius: 1
+  _playerMovement: {fileID: 1741360264}
   dialogue:
   - I will not speak to peasents, no matter where I find myself!
   - Get away from me scowndrel, the grass is greener elsewhere!
@@ -150905,10 +150898,8 @@ MonoBehaviour:
   attackPoint: {fileID: 0}
   attackRadius: 0.8
   playerLayer:
-    serializedVersion: 2
     m_Bits: 0
   obstacleLayer:
-    serializedVersion: 2
     m_Bits: 0
   stuckThreshold: 1.5
   phaseDuration: 1.2
@@ -157983,14 +157974,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCInteraction
   interactionRadius: 1
+  _playerMovement: {fileID: 1741360264}
   dialogue:
   - Hell Warrior, look for pots and potions ... or maybe this level is driving me
     a little crazy
   - Anyways... I'm pretty sure I heard that bush move. Something's off!
   screenPrompt: {fileID: 2135065811}
   screenPromptText: {fileID: 2135065810}
-  worldBubble: {fileID: 191156155}
-  worldBubbleText: {fileID: 1210235082}
+  worldBubble: {fileID: 150620930}
+  worldBubbleText: {fileID: 519218772}
   npcMovement: {fileID: 0}
 --- !u!114 &2034045886
 MonoBehaviour:

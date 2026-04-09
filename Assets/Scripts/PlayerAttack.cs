@@ -51,14 +51,29 @@ public class PlayerAttack : MonoBehaviour
     }
 
     private IEnumerator AttackPattern()
+{
+    _isAttacking = true;
+    _hitColliders.Clear();
+    _animator.SetTrigger(TriggerAttack);
+    
+    yield return new WaitForSeconds(0.1f);
+    
+    Debug.Log("Checking for hits at: " + attackPoint.position + " reach: " + attackReach);
+    
+    var hits = Physics2D.OverlapCircleAll(attackPoint.position, attackReach, enemyLayer);
+    Debug.Log("Hits found: " + hits.Length);
+    
+    foreach (Collider2D hit2D in hits)
     {
-        _isAttacking = true;
-        _hitColliders.Clear();
-        _animator.SetTrigger(TriggerAttack);
-        yield return new WaitForSeconds(attackCooldown);
-        
-        _isAttacking = false;
+        Debug.Log("Hit object: " + hit2D.gameObject.name + " layer: " + hit2D.gameObject.layer);
+        var enemy = hit2D.GetComponentInParent<EnemyHealth>();
+        Debug.Log("EnemyHealth found: " + (enemy != null));
+        if (enemy != null) enemy.TakeDamage(_scaledAttackDamage);
     }
+    
+    yield return new WaitForSeconds(attackCooldown - 0.1f);
+    _isAttacking = false;
+}
 
     public void CheckForHits()
     {
@@ -72,8 +87,6 @@ public class PlayerAttack : MonoBehaviour
             var enemy = hit2D.GetComponentInParent<EnemyHealth>();
             if (enemy != null) enemy.TakeDamage(_scaledAttackDamage);
 
-            var guard = hit2D.GetComponentInParent<GuardHealth>();
-            if (guard != null) guard.TakeDamage(_scaledAttackDamage);
         }
     }
     

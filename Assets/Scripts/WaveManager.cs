@@ -17,6 +17,9 @@ public class WaveManager : MonoBehaviour
     public GameObject wave2Enemies;
     public GameObject wave3Enemies;
 
+    [Header("Teleport")]
+    public GameObject teleportObject;  // ADD THIS
+
     [Header("Settings")]
     public float popupDuration = 3f;
     public float timeBetweenWaves = 3f;
@@ -27,6 +30,8 @@ public class WaveManager : MonoBehaviour
     {
         wavePanel.SetActive(false);
         arenaPopup.SetActive(false);
+        if (teleportObject != null)
+            teleportObject.SetActive(false);
     }
 
     public void TriggerArena()
@@ -53,6 +58,9 @@ public class WaveManager : MonoBehaviour
 
         wavePanel.SetActive(false);
         Debug.Log("All waves complete!");
+
+        if (teleportObject != null)
+            teleportObject.SetActive(true);
     }
 
     IEnumerator RunWave(int waveNumber, GameObject enemyGroup, Sprite waveSprite)
@@ -60,7 +68,6 @@ public class WaveManager : MonoBehaviour
         wavePanelImage.sprite = waveSprite;
         enemyGroup.SetActive(true);
 
-        // Wait until all enemies in this group are destroyed
         yield return new WaitUntil(() => {
             foreach (Transform child in enemyGroup.transform)
             {

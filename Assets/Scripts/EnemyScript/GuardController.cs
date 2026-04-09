@@ -350,9 +350,6 @@ public class GuardController : MonoBehaviour
         _animator.SetTrigger(_useAttack2Next ? Attack2 : Attack1);
         _useAttack2Next = !_useAttack2Next;
 
-        yield return new WaitForSeconds(attackHitDelay);
-        CheckForHits();
-
         yield return new WaitForSeconds(Mathf.Max(0f, attackCooldown - attackHitDelay));
         _isAttacking = false;
     }

@@ -24,6 +24,7 @@ public class GuardHealth : MonoBehaviour
 
     public void TakeDamage(int damage)
     {
+        Debug.Log("Take Damage: " + damage);
         if (_health <= 0) return;
 
         _animator.SetTrigger(HitTrigger);
@@ -33,12 +34,12 @@ public class GuardHealth : MonoBehaviour
         {
             _health = 0;
             _animator.SetTrigger(DeadTrigger);
-
-            var col = GetComponent<Collider2D>();
-            if (col != null) col.enabled = false;
-
-            OnDeath?.Invoke();
-            Destroy(gameObject, 2f);
+            
         }
+    }
+
+    public void Death()
+    {
+        Destroy(gameObject);
     }
 }

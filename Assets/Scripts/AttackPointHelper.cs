@@ -12,7 +12,7 @@ public class AttackPointHelper : MonoBehaviour
     {
         Vector2 playerPos = player.transform.position;
         transform.position = player.GetSpriteRenderer().flipX 
-            ? playerPos + rightOffsetDistance 
-            : playerPos + leftOffsetDistance;
+            ? playerPos + leftOffsetDistance 
+            : playerPos + rightOffsetDistance;
     }
 }

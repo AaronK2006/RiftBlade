@@ -64,12 +64,14 @@ public class PlayerAttack : MonoBehaviour
     public void CheckForHits()
     {
         if (inventoryUI != null && inventoryUI.isOpen) return;
-    
+        Debug.Log("Checking for hits");
         var hits = Physics2D.OverlapCircleAll(attackPoint.position, attackReach, enemyLayer);
         foreach (Collider2D hit2D in hits)
         {
+            
             if (_hitColliders.Contains(hit2D)) continue;
             _hitColliders.Add(hit2D);
+            
             var enemy = hit2D.GetComponentInParent<EnemyHealth>();
             if (enemy != null) enemy.TakeDamage(_scaledAttackDamage);
 

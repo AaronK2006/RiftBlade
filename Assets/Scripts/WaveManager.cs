@@ -18,7 +18,7 @@ public class WaveManager : MonoBehaviour
     public GameObject wave3Enemies;
 
     [Header("Teleport")]
-    public GameObject teleportObject;  // ADD THIS
+    public GameObject teleportObject;
 
     [Header("Settings")]
     public float popupDuration = 3f;
@@ -31,7 +31,7 @@ public class WaveManager : MonoBehaviour
         wavePanel.SetActive(false);
         arenaPopup.SetActive(false);
         if (teleportObject != null)
-            teleportObject.SetActive(false);
+            teleportObject.SetActive(false);  // ADD THIS
     }
 
     public void TriggerArena()

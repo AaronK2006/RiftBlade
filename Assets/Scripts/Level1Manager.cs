@@ -22,7 +22,6 @@ public class Level1Manager : MonoBehaviour
     public TMP_Text messageText;
 
     [Header("Ending")]
-    public GameObject fatherGhost;
     public GameObject exitPortal;
 
     [Header("State")]
@@ -53,9 +52,6 @@ public class Level1Manager : MonoBehaviour
         }
 
         timeLeft = loopDuration;
-
-        if (fatherGhost != null)
-            fatherGhost.SetActive(false);
 
         if (exitPortal != null)
             exitPortal.SetActive(false);
@@ -269,11 +265,9 @@ return true;
         }
 
         chronoFixed = true;
-        UpdateObjective("The portal is open. Step through.");
+        UpdateObjective("The portal is open. You must find it before it closes.");
         ShowMessage("The Chrono Timer has been restored.");
 
-        if (fatherGhost != null)
-            fatherGhost.SetActive(true);
 
         if (exitPortal != null)
             exitPortal.SetActive(true);
